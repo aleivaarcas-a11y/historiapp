@@ -135,7 +135,22 @@ es:[
  {w:"AKHARA",t:5,d:"Gimnasio de los luchadores indios, dirigido por un gurú que regula su entrenamiento y su régimen de vida."},
  {w:"KUSHTI",t:5,d:"Lucha tradicional del norte de la India, sobre un foso de tierra humedecido con aceite y especias."},
  {w:"GADAS",t:5,d:"Mazas indias que se mueven de forma rítmica alrededor del cuerpo para ganar fuerza."},
- {w:"KABADDI",t:5,d:"Deporte de equipo indio en el que el explorador debe cantar su nombre sin respirar durante toda la jugada."}
+ {w:"KABADDI",t:5,d:"Deporte de equipo indio en el que el explorador debe cantar su nombre sin respirar durante toda la jugada."},
+ {w:"QUIPU",t:6,d:"Cordones de colores con nudos en los que las culturas andinas, sin escritura, registraban cuentas y relatos."},
+ {w:"AYLLU",t:6,d:"Comunidad de parientes que poseía en común sus tierras y pastos, base de la sociedad inca."},
+ {w:"TINKU",t:6,d:"«Encuentro», combate ritual entre los miembros de dos ayllus del norte de Potosí, en Bolivia."},
+ {w:"YUGOS",t:6,d:"Objetos de piedra de 18 a 27 kg que imitan el cinturón del jugador de pelota, aunque eran ofrendas."},
+ {w:"ACLLAS",t:6,d:"«Escogidas», niñas que vivían recluidas, tejían las telas finas y preparaban la chicha de los ritos incas."},
+ {w:"CURACA",t:6,d:"Señor local hereditario que el imperio inca mantuvo al frente de su pueblo a cambio de su obediencia."},
+ {w:"CHICHA",t:6,d:"Cerveza de maíz que preparaban las mujeres incas y las acllas para los ritos."},
+ {w:"HUACAS",t:6,d:"Lugares y objetos sagrados de los incas, como las montañas, las fuentes, las rocas o las momias."},
+ {w:"TAMBOS",t:6,d:"Edificios para el descanso y el avituallamiento a lo largo de los caminos incas."},
+ {w:"AZTLAN",t:6,d:"Lugar del norte del que, según sus relatos, salieron los mexicas, y del que viene el nombre de aztecas."},
+ {w:"CANCHA",t:6,d:"Construida solo para el juego de pelota, con un pasillo central entre dos estructuras paralelas."},
+ {w:"PATOLLI",t:6,d:"Juego de mesa más usado por los mexicas, con un tablero de 52 casillas y siempre con apuestas."},
+ {w:"CHASQUI",t:6,d:"Corredor de relevos del Inca, apostado en casetas a lo largo de los caminos."},
+ {w:"VOLADOR",t:6,d:"Danzante que se lanza atado por los tobillos desde lo alto de un palo y da 13 vueltas en su descenso."},
+ {w:"CAPORAL",t:6,d:"El quinto volador, que toca la flauta y el tambor de pie en la punta del palo."}
 ],
 en:[
  {w:"GAMES",t:1,d:"For Popplow, together with dance, the ground that supports human movement."},
@@ -244,5 +259,17 @@ en:[
  {w:"ASANAS",t:5,d:"The postural and breathing exercises of yoga, combined with meditation."},
  {w:"AKHARA",t:5,d:"The gymnasium of Indian wrestlers, run by a guru who regulates their training and way of life."},
  {w:"KUSHTI",t:5,d:"Traditional wrestling of northern India, on an earthen pit moistened with oil and spices."},
- {w:"KABADDI",t:5,d:"Indian team sport in which the raider must chant its name without breathing throughout the raid."}
+ {w:"KABADDI",t:5,d:"Indian team sport in which the raider must chant its name without breathing throughout the raid."},
+ {w:"QUIPU",t:6,d:"Coloured knotted cords on which the Andean cultures, without writing, recorded accounts and stories."},
+ {w:"AYLLU",t:6,d:"Kin community that held its lands and pastures in common, the base of Inca society."},
+ {w:"TINKU",t:6,d:"'Encounter', a ritual combat between members of two ayllus of northern Potosí, in Bolivia."},
+ {w:"YOKES",t:6,d:"Stone objects of 18 to 27 kg that imitate the ballplayer's belt, although they were offerings."},
+ {w:"ACLLAS",t:6,d:"'Chosen ones', girls who lived secluded, wove the fine cloth and prepared the chicha for Inca rites."},
+ {w:"CURACA",t:6,d:"Hereditary local lord whom the Inca empire kept at the head of his people in exchange for obedience."},
+ {w:"CHICHA",t:6,d:"Maize beer prepared by Inca women and by the acllas for the rites."},
+ {w:"TAMBOS",t:6,d:"Buildings for rest and provisioning along the Inca roads."},
+ {w:"AZTLAN",t:6,d:"Place in the north from which, according to their accounts, the Mexica came, and the origin of the name Aztec."},
+ {w:"PATOLLI",t:6,d:"The most widely played board game among the Mexica, with a board of 52 squares and always with wagers."},
+ {w:"CHASQUI",t:6,d:"The Inca's relay runner, stationed in huts along the roads."},
+ {w:"VOLADOR",t:6,d:"Dancer who launches himself, tied by the ankles, from the top of a pole and makes 13 turns in his descent."}
 ]};

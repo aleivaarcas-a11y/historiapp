@@ -172,6 +172,14 @@
       "es": "Remar",
       "en": "Rowing"
      }
+    },
+    {
+     "num": 6,
+     "f": "actividades-deportivas",
+     "t": {
+      "es": "Actividades deportivas",
+      "en": "Sporting activities"
+     }
     }
    ],
    "img": {
@@ -255,6 +263,22 @@
      "t": {
       "es": "Tōshiya",
       "en": "Tōshiya"
+     }
+    },
+    {
+     "num": 6,
+     "f": "actividades-deportivas",
+     "t": {
+      "es": "Actividades deportivas",
+      "en": "Sporting activities"
+     }
+    },
+    {
+     "num": 6,
+     "f": "huarachico",
+     "t": {
+      "es": "Huarachico",
+      "en": "Huarachico"
      }
     }
    ],
@@ -487,6 +511,22 @@
      "t": {
       "es": "El atletismo en Roma",
       "en": "Athletics in Rome"
+     }
+    },
+    {
+     "num": 6,
+     "f": "chasquis",
+     "t": {
+      "es": "Chasquis",
+      "en": "Chasquis"
+     }
+    },
+    {
+     "num": 6,
+     "f": "huarachico",
+     "t": {
+      "es": "Huarachico",
+      "en": "Huarachico"
      }
     }
    ],
@@ -4218,7 +4258,32 @@
      "Missionaries regarded it as idolatry and the highland courts had been destroyed by around 1585 (Chick, 1999, p. 252), although the game did not disappear at once. In 1528 Cortés took players to the court of Charles V, where Christoph Weiditz drew them, and the game survived in western and north-western Mexico, regions little colonised by the Spaniards, with a function that was by then mainly recreational (Leyenaar, 1992, pp. 125, 148). Between 1969 and 1974 Leyenaar documented in Sinaloa hip-ulama and arm-ulama, the latter played on an earthen court, the *taste*, one hundred metres long and 1.4 wide, with a solid ball of about 500 grams, and he recorded a revival of the game in the 1980s (Leyenaar, 1992, pp. 115, 132). There is no international federation."
     ]
    },
-   "tema": [],
+   "tema": [
+    {
+     "num": 6,
+     "f": "el-juego-de-pelota",
+     "t": {
+      "es": "El juego de pelota",
+      "en": "The ballgame"
+     }
+    },
+    {
+     "num": 6,
+     "f": "las-reglas",
+     "t": {
+      "es": "Las reglas",
+      "en": "The rules"
+     }
+    },
+    {
+     "num": 6,
+     "f": "tlachtli",
+     "t": {
+      "es": "Tlachtli",
+      "en": "Tlachtli"
+     }
+    }
+   ],
    "img": {
     "src": "img/enc/ulama.jpg",
     "pie": {
@@ -4343,6 +4408,14 @@
      "t": {
       "es": "Otros juegos",
       "en": "Other games"
+     }
+    },
+    {
+     "num": 6,
+     "f": "gayado-q-asuy",
+     "t": {
+      "es": "Gayado Q'asuy",
+      "en": "Gayado Q'asuy"
      }
     }
    ],
@@ -6153,6 +6226,14 @@
      "t": {
       "es": "Venationes",
       "en": "Venationes"
+     }
+    },
+    {
+     "num": 6,
+     "f": "actividades-deportivas",
+     "t": {
+      "es": "Actividades deportivas",
+      "en": "Sporting activities"
      }
     }
    ],
@@ -10836,6 +10917,14 @@
      "t": {
       "es": "Actividades acuáticas",
       "en": "Aquatic activities"
+     }
+    },
+    {
+     "num": 6,
+     "f": "actividades-deportivas",
+     "t": {
+      "es": "Actividades deportivas",
+      "en": "Sporting activities"
      }
     }
    ],
@@ -17379,7 +17468,16 @@
      "The blood shed is understood as an offering to the Pachamama to secure good harvests, and the fight reaffirms each year the access of every *ayllu* to its territory, so that the deaths that sometimes occur are interpreted within that sacrificial logic (Rodríguez Rodríguez, 2023, pp. 50, 56, 58). That function now clashes with the state, since the use of pepper spray without the agreement of the indigenous authorities and the paving of the plaza, which prevents the blood from reaching the earth, are experienced as intrusions, to which are added the intervention of the Ministry of Cultures and the pressure of tourism (Rodríguez Rodríguez, 2023, p. 57). The ritual fight should not be confused with the *tinku* folk dance, a twentieth-century creation (Fernández Truan, n.d., p. 561)."
     ]
    },
-   "tema": [],
+   "tema": [
+    {
+     "num": 6,
+     "f": "tinku",
+     "t": {
+      "es": "Tinku",
+      "en": "Tinku"
+     }
+    }
+   ],
    "img": {
     "src": "img/enc/tinku.jpg",
     "pie": {
@@ -18486,7 +18584,16 @@
      "Unlike other pre-Hispanic games and rites, the dance of the voladores did not disappear. It is performed by several ethnic groups in Mexico and Central America, especially the Totonac of the state of Veracruz (UNESCO, n.d.), and the Totonacapan region, with the highest concentration of groups and poles, has made Papantla the modern cradle of the ceremony (Tuzi, 2017). In 2009 UNESCO inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity (UNESCO, n.d.). For the dancers and for those who share in its spirituality as observers, the ceremony encourages pride in and respect for one's cultural heritage and identity (UNESCO, n.d.), so its legacy is that of an indigenous bodily practice that survived the conquest by adapting."
     ]
    },
-   "tema": [],
+   "tema": [
+    {
+     "num": 6,
+     "f": "los-voladores",
+     "t": {
+      "es": "Los voladores",
+      "en": "The voladores"
+     }
+    }
+   ],
    "img": {
     "src": "img/enc/palo-volador.jpg",
     "pie": {
@@ -20258,7 +20365,16 @@
      "The game survives in the four P'urhépecha regions of Michoacán, from the shores of Lake Pátzcuaro to the highland Meseta, with communities such as Angahuan, and it has spread to other Mexican states (CONADE, n.d.). Stoll and Anderson (2017, pp. 228-229) report that the burning-ball game, known in Sinaloa as *quicha*, is played in Jalisco and Sinaloa as a tradition “rescued” by the state's Federation of Indigenous and Traditional Sports, with a ball of maguey roots soaked in petroleum and set alight, and that it represents the struggle between the old sun and the new sun. There is no international federation."
     ]
    },
-   "tema": [],
+   "tema": [
+    {
+     "num": 6,
+     "f": "otras-actividades",
+     "t": {
+      "es": "Otras actividades",
+      "en": "Other activities"
+     }
+    }
+   ],
    "img": {
     "src": "img/enc/pelota-purepecha.jpg",
     "pie": {

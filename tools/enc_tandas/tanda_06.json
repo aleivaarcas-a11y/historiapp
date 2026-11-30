@@ -436,7 +436,32 @@
     "Missionaries regarded it as idolatry and the highland courts had been destroyed by around 1585 (Chick, 1999, p. 252), although the game did not disappear at once. In 1528 Cortés took players to the court of Charles V, where Christoph Weiditz drew them, and the game survived in western and north-western Mexico, regions little colonised by the Spaniards, with a function that was by then mainly recreational (Leyenaar, 1992, pp. 125, 148). Between 1969 and 1974 Leyenaar documented in Sinaloa hip-ulama and arm-ulama, the latter played on an earthen court, the *taste*, one hundred metres long and 1.4 wide, with a solid ball of about 500 grams, and he recorded a revival of the game in the 1980s (Leyenaar, 1992, pp. 115, 132). There is no international federation."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 6,
+    "f": "el-juego-de-pelota",
+    "t": {
+     "es": "El juego de pelota",
+     "en": "The ballgame"
+    }
+   },
+   {
+    "num": 6,
+    "f": "las-reglas",
+    "t": {
+     "es": "Las reglas",
+     "en": "The rules"
+    }
+   },
+   {
+    "num": 6,
+    "f": "tlachtli",
+    "t": {
+     "es": "Tlachtli",
+     "en": "Tlachtli"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/ulama.jpg",
    "pie": {
@@ -551,6 +576,14 @@
     "t": {
      "es": "Otros juegos",
      "en": "Other games"
+    }
+   },
+   {
+    "num": 6,
+    "f": "gayado-q-asuy",
+    "t": {
+     "es": "Gayado Q'asuy",
+     "en": "Gayado Q'asuy"
     }
    }
   ],

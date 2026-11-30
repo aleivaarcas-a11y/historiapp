@@ -40,7 +40,7 @@ El reto del día, el buscador global, las medallas por modo, los logros y la pan
 ## 4. Palabra del día (wordle)
 
 1. Sacar el texto del PPT (`~/enc/ppt/` en la VM o el extraído en el paso 1) y listar las palabras de cinco letras.
-2. Elegir solo términos que aparezcan en las diapositivas del tema: entre 12 y 18 en castellano (sin tildes en la palabra) y entre 10 y 12 en inglés, también de cinco letras y del mismo contenido. Nada de términos que no estén en el PPT.
+2. Elegir solo términos de cinco, seis o siete letras (la app solo usa esas longitudes, `WD_LENS`) que aparezcan en las diapositivas del tema: entre 12 y 18 en castellano (sin tildes en la palabra) y entre 10 y 12 en inglés, también de cinco letras y del mismo contenido. Nada de términos que no estén en el PPT.
 3. Escribir cada palabra con su definición breve, sacada de lo que dice la diapositiva, en `tools/wordle_palabras.js`, con `t:N`.
 4. Volcar la lista en `index.html` sustituyendo el bloque `const WORDS={ … ]};` (el script que se usó está en el registro del 30-09; basta con un reemplazo del bloque entre `const WORDS={` y el primer `]};`).
 5. Dar a Alex la lista en el chat para que la apruebe.
@@ -80,3 +80,7 @@ Si el tema trae hechos con fecha exacta (día y mes) y fuente, se puede proponer
 1. Alex publica con `bash "/Users/leiva/Mi unidad /UCAM/ASIGNATURAS/Claude outputs/Historiapp/subir.sh"`.
 2. Añadir dos o tres líneas a `HISTORIA DEL DEPORTE/REGISTRO DE SESIONES.md` y al apartado 8 de la «HOJA DE RELEVO.md», y actualizar sus pendientes.
 3. Decirle a Alex qué hay que revisar a mano (palabras del wordle, imágenes dudosas, discrepancias con las diapositivas).
+
+## 11. Modelo vigente (Tema 6, 30-11-2026)
+
+Desde el Tema 5 las fichas salen del texto de pantalla de los dos PPT (castellano de TEMAS NUEVOS, inglés de HISTORY OF SPORTS/NEW TOPICS), sin notas del orador, y no de `construir_fichas.py`. El Tema 6 se hizo con estos scripts, en este orden, y sirven de plantilla para el 7: `tools/extraer_ppt.py` (a `tools/fuentes/t6_slides.json` y `_en.json`), `t6_imagenes.py` (imágenes elegidas en `t6_imgsel.json`, también las de los marcadores de posición, que `extraer_ppt.py` no saca, y los gráficos con texto en `_en.jpg`), `t6_fichas.py`, `t6_modos_build.py` (modos, mapa y Línea; las explicaciones copian los párrafos de las diapositivas en las dos lenguas), `t6_integrar.py` (con las comprobaciones), `patch_t6.py` (portada, colores y Línea, temas.json), `wordle_t6.py` y `t6_enc_enlaces.py`. Vídeos y pódcast se añaden aparte cuando existen (`t6_videos_integrar.py`, `t6_podcast_integrar.py`). Los juegos de la sala solo se enlazan con un tema cuando traen preguntas de él.

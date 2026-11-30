@@ -180,7 +180,16 @@
     "The game survives in the four P'urhépecha regions of Michoacán, from the shores of Lake Pátzcuaro to the highland Meseta, with communities such as Angahuan, and it has spread to other Mexican states (CONADE, n.d.). Stoll and Anderson (2017, pp. 228-229) report that the burning-ball game, known in Sinaloa as *quicha*, is played in Jalisco and Sinaloa as a tradition “rescued” by the state's Federation of Indigenous and Traditional Sports, with a ball of maguey roots soaked in petroleum and set alight, and that it represents the struggle between the old sun and the new sun. There is no international federation."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 6,
+    "f": "otras-actividades",
+    "t": {
+     "es": "Otras actividades",
+     "en": "Other activities"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/pelota-purepecha.jpg",
    "pie": {

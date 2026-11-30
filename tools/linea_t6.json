@@ -1,0 +1,665 @@
+{
+ "civs": [
+  {
+   "id": "mes",
+   "name": {
+    "es": "Mesoamérica",
+    "en": "Mesoamerica"
+   }
+  },
+  {
+   "id": "mex",
+   "name": {
+    "es": "Mexicas",
+    "en": "Mexica"
+   }
+  },
+  {
+   "id": "inc",
+   "name": {
+    "es": "Incas",
+    "en": "Incas"
+   }
+  }
+ ],
+ "eras": [
+  {
+   "tema": 6,
+   "civ": "mes",
+   "from": -1650,
+   "to": 1550,
+   "n": {
+    "es": "Juego de pelota mesoamericano",
+    "en": "Mesoamerican ballgame"
+   },
+   "f": {
+    "es": "h. 1650 a. C.-siglo XVI d. C.",
+    "en": "c. 1650 BC-16th century AD"
+   },
+   "inter": 0
+  },
+  {
+   "tema": 6,
+   "civ": "mex",
+   "from": 1325,
+   "to": 1428,
+   "n": {
+    "es": "Pueblo sometido",
+    "en": "Subject people"
+   },
+   "f": {
+    "es": "1325-1428",
+    "en": "1325-1428"
+   },
+   "inter": 0
+  },
+  {
+   "tema": 6,
+   "civ": "mex",
+   "from": 1428,
+   "to": 1521,
+   "n": {
+    "es": "Imperio de la Triple Alianza",
+    "en": "Empire of the Triple Alliance"
+   },
+   "f": {
+    "es": "1428-1521",
+    "en": "1428-1521"
+   },
+   "inter": 0
+  },
+  {
+   "tema": 6,
+   "civ": "inc",
+   "from": 1438,
+   "to": 1533,
+   "n": {
+    "es": "Tawantinsuyu",
+    "en": "Tawantinsuyu"
+   },
+   "f": {
+    "es": "h. 1438-1533",
+    "en": "c. 1438-1533"
+   },
+   "inter": 0
+  }
+ ],
+ "hitos": [
+  {
+   "id": "mes-maiz",
+   "tema": 6,
+   "civ": "mes",
+   "k": "h",
+   "y": -2000,
+   "sl": 3,
+   "es": {
+    "d": "h. 2000 a. C.",
+    "t": "El maíz permite la vida aldeana",
+    "x": "Durante milenios aquellos grupos vivieron de la caza y la recolección, hasta que el cultivo del maíz permitió en Mesoamérica, hacia el 2000 a. C., una vida aldeana sedentaria durante todo el año, que es la base de las civilizaciones posteriores.",
+    "q": "¿Qué permitió en Mesoamérica una vida aldeana sedentaria durante todo el año?",
+    "o": [
+     "El cultivo del maíz",
+     "La domesticación del caballo",
+     "El comercio con los Andes",
+     "La pesca en los lagos"
+    ]
+   },
+   "en": {
+    "d": "c. 2000 BC",
+    "t": "Maize makes village life possible",
+    "x": "For millennia those groups lived by hunting and gathering, until the cultivation of maize made possible in Mesoamerica, around 2000 BC, a sedentary village life throughout the year, which is the basis of the later civilisations.",
+    "q": "What made sedentary village life throughout the year possible in Mesoamerica?",
+    "o": [
+     "The cultivation of maize",
+     "The domestication of the horse",
+     "Trade with the Andes",
+     "Fishing in the lakes"
+    ]
+   }
+  },
+  {
+   "id": "mes-paso",
+   "tema": 6,
+   "civ": "mes",
+   "k": "d",
+   "y": -1650,
+   "sl": 8,
+   "es": {
+    "d": "h. 1650 a. C.",
+    "t": "La cancha de Paso de la Amada",
+    "x": "Las canchas son la prueba más segura de que se jugaba, y hoy se conocen más de 2.000, aunque solo se ha excavado una pequeña parte. La más antigua se construyó hacia 1650 a. C. en Paso de la Amada, en la costa del Pacífico de Chiapas, y la de Etlatongo, en las montañas de Oaxaca, hacia 1374 a. C., de modo que el juego se practicaba ya en regiones muy distintas.",
+    "q": "¿Dónde está la cancha de juego de pelota más antigua conocida?",
+    "o": [
+     "En Paso de la Amada, en la costa del Pacífico de Chiapas",
+     "En Etlatongo, en las montañas de Oaxaca",
+     "En Tenochtitlan, ante el templo mayor",
+     "En Cuzco, junto a la plaza de Haucaypata"
+    ]
+   },
+   "en": {
+    "d": "c. 1650 BC",
+    "t": "The court at Paso de la Amada",
+    "x": "Courts are the most reliable evidence that the game was played, and more than 2,000 are known today, although only a small proportion have been excavated. The oldest was built around 1650 BC at Paso de la Amada, on the Pacific coast of Chiapas, and the one at Etlatongo, in the mountains of Oaxaca, around 1374 BC, so the game was already being played in very different regions.",
+    "q": "Where is the oldest known ballcourt?",
+    "o": [
+     "At Paso de la Amada, on the Pacific coast of Chiapas",
+     "At Etlatongo, in the mountains of Oaxaca",
+     "At Tenochtitlan, in front of the great temple",
+     "At Cuzco, next to the plaza of Haucaypata"
+    ]
+   }
+  },
+  {
+   "id": "mes-manati",
+   "tema": 6,
+   "civ": "mes",
+   "k": "d",
+   "y": -1600,
+   "sl": 8,
+   "es": {
+    "d": "h. 1600 a. C.",
+    "t": "Pelotas de hule de El Manatí",
+    "x": "Las pelotas de hule (caucho) más antiguas, halladas como ofrendas en El Manatí (Veracruz), datan hacia 1600 a. C. Para fabricarlas se mezclaba el látex de un árbol con el jugo de una enredadera, que daba a la pelota su rebote, una técnica que el laboratorio ha podido reconstruir.",
+    "q": "¿Con qué se mezclaba el látex para dar rebote a la pelota?",
+    "o": [
+     "Con el jugo de una enredadera",
+     "Con resina de pino",
+     "Con cera de abeja",
+     "Con ceniza de maíz"
+    ]
+   },
+   "en": {
+    "d": "c. 1600 BC",
+    "t": "Rubber balls from El Manatí",
+    "x": "The oldest rubber balls, found as offerings at El Manatí (Veracruz), date from around 1600 BC. To make them, the latex of a tree was mixed with the juice of a vine, which gave the ball its bounce, a technique that has been reconstructed in the laboratory.",
+    "q": "What was latex mixed with to give the ball its bounce?",
+    "o": [
+     "The juice of a vine",
+     "Pine resin",
+     "Beeswax",
+     "Maize ash"
+    ]
+   }
+  },
+  {
+   "id": "mes-tepantitla",
+   "tema": 6,
+   "civ": "mes",
+   "k": "d",
+   "y": 450,
+   "sl": 31,
+   "es": {
+    "d": "h. 450-650 d. C.",
+    "t": "Los murales de Tepantitla",
+    "x": "Los murales de Tepantitla, en Teotihuacan (hacia 450-650 d. C.), muestran un juego de pelota con bastones, distinto del juego de cadera, que se jugaba al aire libre y con marcadores móviles. Para la historiadora del arte María Teresa Uriarte, la escena prueba el origen prehispánico del juego con bastón, que pervive en Michoacán, donde los purépechas lo llaman pasiri a kuri. Existe además una variante con fuego, en la que la pelota, de tiras de algodón empapadas en combustible, se enciende y se juega de noche.",
+    "q": "¿Qué juego muestran los murales de Tepantitla?",
+    "o": [
+     "Un juego de pelota con bastones",
+     "El patolli sobre una estera",
+     "La danza de los voladores",
+     "El combate gladiatorio"
+    ]
+   },
+   "en": {
+    "d": "c. AD 450-650",
+    "t": "The Tepantitla murals",
+    "x": "The murals of Tepantitla, at Teotihuacan (c. AD 450-650), show a ballgame played with sticks, different from the hip game, which was played in the open air and with movable markers. For the art historian María Teresa Uriarte, the scene proves the pre-Hispanic origin of the stick game, which survives in Michoacán, where the Purépecha call it pasiri a kuri. There is also a variant with fire, in which the ball, made of cotton strips soaked in fuel, is set alight and played at night.",
+    "q": "What game do the Tepantitla murals show?",
+    "o": [
+     "A ballgame played with sticks",
+     "Patolli on a mat",
+     "The dance of the voladores",
+     "Gladiatorial combat"
+    ]
+   }
+  },
+  {
+   "id": "mes-anillos",
+   "tema": 6,
+   "civ": "mes",
+   "k": "d",
+   "y": 1100,
+   "sl": 9,
+   "es": {
+    "d": "1100 d. C.",
+    "t": "Hasta entonces, anillos de piedra raros",
+    "x": "La manera de puntuar. Los anillos de piedra, que suelen imaginarse en todas las canchas, son raros antes del 1100 d. C., de modo que durante siglos se puntuó sobre todo golpeando marcadores de piedra situados en el suelo y en los muros.",
+    "q": "Antes del 1100 d. C., ¿cómo se puntuaba sobre todo?",
+    "o": [
+     "Golpeando marcadores de piedra en el suelo y en los muros",
+     "Pasando la pelota por un anillo de piedra",
+     "Atrapando la pelota con las manos",
+     "Lanzando la pelota fuera de la cancha"
+    ]
+   },
+   "en": {
+    "d": "AD 1100",
+    "t": "Until then, stone rings are rare",
+    "x": "The way of scoring. The stone rings, usually imagined on every court, are rare before AD 1100, so for centuries points were scored mainly by striking stone markers set in the floor and in the walls.",
+    "q": "Before AD 1100, how were points mainly scored?",
+    "o": [
+     "By striking stone markers in the floor and walls",
+     "By passing the ball through a stone ring",
+     "By catching the ball with the hands",
+     "By hitting the ball out of the court"
+    ]
+   }
+  },
+  {
+   "id": "mes-kirchhoff",
+   "tema": 6,
+   "civ": "mes",
+   "k": "h",
+   "y": 1943,
+   "sl": 4,
+   "es": {
+    "d": "1943",
+    "t": "Kirchhoff define Mesoamérica",
+    "x": "Mesoamérica es el nombre que el antropólogo Paul Kirchhoff dio en 1943 al conjunto de pueblos del centro y el sur de México y de buena parte de Centroamérica que compartían una misma base cultural a la llegada de los españoles. Entre sus rasgos comunes destacan el cultivo del maíz, un año de 18 meses de 20 días más otros 5, la escritura jeroglífica, los libros pintados o códices, el sacrificio humano y las canchas del juego de pelota.",
+    "q": "¿Qué rasgo común de Mesoamérica cita Kirchhoff, entre otros?",
+    "o": [
+     "Las canchas del juego de pelota",
+     "Los quipus",
+     "El caballo de guerra",
+     "Los caminos con tambos"
+    ]
+   },
+   "en": {
+    "d": "1943",
+    "t": "Kirchhoff defines Mesoamerica",
+    "x": "Mesoamerica is the name that the anthropologist Paul Kirchhoff gave in 1943 to the peoples of central and southern Mexico and much of Central America who shared a common cultural basis when the Spaniards arrived. Their common features include the cultivation of maize, a year of 18 months of 20 days plus another 5, hieroglyphic writing, painted books or codices, human sacrifice and the courts of the ballgame.",
+    "q": "Which common feature of Mesoamerica does Kirchhoff list, among others?",
+    "o": [
+     "The courts of the ballgame",
+     "Quipus",
+     "The war horse",
+     "Roads with tambos"
+    ]
+   }
+  },
+  {
+   "id": "mex-1325",
+   "tema": 6,
+   "civ": "mex",
+   "k": "h",
+   "y": 1325,
+   "sl": 19,
+   "es": {
+    "d": "1325",
+    "t": "Fundación de Tenochtitlan",
+    "x": "Los mexicas eran uno de los pueblos de lengua náhuatl que, según sus propios relatos, salieron de un lugar del norte llamado Aztlan y emigraron durante generaciones hasta el valle de México. Allí fundaron Tenochtitlan en 1325, sobre un islote del lago de Texcoco. Hoy se les llama también aztecas, por Aztlan, aunque ellos se llamaban a sí mismos mexicas.",
+    "q": "¿Por qué se llama aztecas a los mexicas?",
+    "o": [
+     "Por Aztlan, el lugar del norte del que decían haber salido",
+     "Porque así se llamaban a sí mismos",
+     "Por el nombre de su primer rey",
+     "Por el lago de Texcoco"
+    ]
+   },
+   "en": {
+    "d": "1325",
+    "t": "Founding of Tenochtitlan",
+    "x": "The Mexica were one of the Nahuatl-speaking peoples who, according to their own accounts, left a place in the north called Aztlan and migrated for generations until they reached the Valley of Mexico. There they founded Tenochtitlan in 1325, on an islet in Lake Texcoco. Today they are also called Aztecs, after Aztlan, although they called themselves Mexica.",
+    "q": "Why are the Mexica called Aztecs?",
+    "o": [
+     "After Aztlan, the place in the north they said they came from",
+     "Because that is what they called themselves",
+     "After the name of their first king",
+     "After Lake Texcoco"
+    ]
+   }
+  },
+  {
+   "id": "mex-1428",
+   "tema": 6,
+   "civ": "mex",
+   "k": "h",
+   "y": 1428,
+   "sl": 19,
+   "es": {
+    "d": "1428",
+    "t": "La Triple Alianza",
+    "x": "Durante un siglo fueron un pueblo sometido a los señoríos vecinos, hasta que en 1428, aliados con Texcoco y Tlacopan en la Triple Alianza, vencieron a sus antiguos señores y empezaron a construir un imperio que, a la llegada de los españoles, cobraba tributo a buena parte del centro y el sur de México.",
+    "q": "¿Con qué ciudades se aliaron los mexicas en 1428?",
+    "o": [
+     "Con Texcoco y Tlacopan",
+     "Con Tlaxcala y Cuitláhuac",
+     "Con Xochimilco y Papantla",
+     "Con Tlaxcala y Xochimilco"
+    ]
+   },
+   "en": {
+    "d": "1428",
+    "t": "The Triple Alliance",
+    "x": "For a century they were a people subject to the neighbouring lordships, until in 1428, allied with Texcoco and Tlacopan in the Triple Alliance, they defeated their former overlords and began to build an empire which, when the Spaniards arrived, collected tribute from much of central and southern Mexico.",
+    "q": "Which cities did the Mexica ally with in 1428?",
+    "o": [
+     "Texcoco and Tlacopan",
+     "Tlaxcala and Cuitláhuac",
+     "Xochimilco and Papantla",
+     "Tlaxcala and Xochimilco"
+    ]
+   }
+  },
+  {
+   "id": "mex-1497",
+   "tema": 6,
+   "civ": "mex",
+   "k": "d",
+   "y": 1497,
+   "sl": 25,
+   "es": {
+    "d": "1497",
+    "t": "Nace Tlahuicole",
+    "x": "Mató a ocho de los mejores soldados aztecas e hirió a otros veinte. Finalmente fue derrotado y sacrificado.",
+    "q": "¿Qué hizo Tlahuicole en la piedra del sacrificio gladiatorio?",
+    "o": [
+     "Mató a ocho soldados aztecas e hirió a otros veinte",
+     "Venció y recuperó la libertad",
+     "Se negó a luchar",
+     "Huyó a Tlaxcala"
+    ]
+   },
+   "en": {
+    "d": "1497",
+    "t": "Tlahuicole is born",
+    "x": "He killed eight of the best Aztec soldiers and wounded another twenty. In the end he was defeated and sacrificed.",
+    "q": "What did Tlahuicole do on the stone of gladiatorial sacrifice?",
+    "o": [
+     "He killed eight Aztec soldiers and wounded another twenty",
+     "He won and regained his freedom",
+     "He refused to fight",
+     "He fled to Tlaxcala"
+    ]
+   }
+  },
+  {
+   "id": "mex-1519",
+   "tema": 6,
+   "civ": "mex",
+   "k": "h",
+   "y": 1519,
+   "sl": 21,
+   "es": {
+    "d": "h. 1519",
+    "t": "Un millón de habitantes en el valle",
+    "x": "La base de la economía era la agricultura del maíz. En los lagos del sur del valle se cultivaba en chinampas, huertos levantados sobre el agua con lodo y plantas, muy productivos, que ayudaban a alimentar al millón de habitantes que vivía en el valle de México hacia 1519.",
+    "q": "¿Qué eran las chinampas?",
+    "o": [
+     "Huertos levantados sobre el agua con lodo y plantas",
+     "Canoas de un tronco vaciado",
+     "Calzadas que cruzaban el lago",
+     "Almacenes de maíz del palacio"
+    ]
+   },
+   "en": {
+    "d": "c. 1519",
+    "t": "A million inhabitants in the valley",
+    "x": "The basis of the economy was the cultivation of maize. In the lakes of the southern valley crops were grown on chinampas, highly productive gardens raised above the water with mud and plants, which helped to feed the million inhabitants living in the Valley of Mexico around 1519.",
+    "q": "What were chinampas?",
+    "o": [
+     "Gardens raised above the water with mud and plants",
+     "Canoes made from a hollowed trunk",
+     "Causeways across the lake",
+     "Maize storehouses of the palace"
+    ]
+   }
+  },
+  {
+   "id": "mex-1521",
+   "tema": 6,
+   "civ": "mex",
+   "k": "h",
+   "y": 1521,
+   "sl": 19,
+   "es": {
+    "d": "1521",
+    "t": "Cortés conquista Tenochtitlan",
+    "x": "Tenochtitlan llegó a tener unos 200.000 habitantes y fue la mayor ciudad de la América antigua, hasta que Hernán Cortés, con miles de aliados indígenas enemigos de los mexicas, la conquistó en 1521.",
+    "q": "¿Cuántos habitantes llegó a tener Tenochtitlan?",
+    "o": [
+     "Unos 200.000",
+     "Unos 20.000",
+     "Unos dos millones",
+     "Unos 5.000"
+    ]
+   },
+   "en": {
+    "d": "1521",
+    "t": "Cortés conquers Tenochtitlan",
+    "x": "Tenochtitlan came to have some 200,000 inhabitants and was the largest city of ancient America, until Hernán Cortés, with thousands of indigenous allies who were enemies of the Mexica, conquered it in 1521.",
+    "q": "How many inhabitants did Tenochtitlan come to have?",
+    "o": [
+     "Some 200,000",
+     "Some 20,000",
+     "Some two million",
+     "Some 5,000"
+    ]
+   }
+  },
+  {
+   "id": "mex-1529",
+   "tema": 6,
+   "civ": "mex",
+   "k": "d",
+   "y": 1529,
+   "sl": 28,
+   "es": {
+    "d": "1529",
+    "t": "Weiditz dibuja a un malabarista mexica",
+    "x": "Durán describe también a los malabaristas que, tumbados de espaldas, hacían girar con los pies un tronco rollizo con tal destreza que algunos lo atribuían al demonio. Él, que dice haberlo visto, lo llamó «juego de pies», a semejanza del juego de manos español, y hoy se conoce con el nombre náhuatl de xocuahpatollin.",
+    "q": "¿Cómo llamó Durán a la habilidad de estos malabaristas?",
+    "o": [
+     "«Juego de pies»",
+     "«Juego de hércules»",
+     "«Empresa»",
+     "«Flor divina»"
+    ]
+   },
+   "en": {
+    "d": "1529",
+    "t": "Weiditz draws a Mexica juggler",
+    "x": "Durán also describes jugglers who, lying on their backs, spun a round log with their feet with such skill that some attributed it to the devil. Durán, who says he saw it, called it 'foot play', by analogy with the Spanish juego de manos, or sleight of hand, and today it is known by the Nahuatl name xocuahpatollin.",
+    "q": "What did Durán call these jugglers' skill?",
+    "o": [
+     "'Foot play'",
+     "'Game of Hercules'",
+     "'Empresa'",
+     "'Divine flower'"
+    ]
+   }
+  },
+  {
+   "id": "mex-1569",
+   "tema": 6,
+   "civ": "mex",
+   "k": "d",
+   "y": 1569,
+   "sl": 30,
+   "es": {
+    "d": "1569",
+    "t": "Jugadores de patolli en el Códice Florentino",
+    "x": "El patolli era el juego de mesa más usado por los mexicas. Se jugaba sobre una estera con una gran aspa pintada de esquina a esquina y dividida en casillas, con doce piedrecillas, seis rojas y seis azules, y con frijoles marcados con agujeros blancos que hacían de dados.",
+    "q": "¿Qué hacía de dados en el patolli?",
+    "o": [
+     "Frijoles marcados con agujeros blancos",
+     "Huesos de venado",
+     "Piedrecillas rojas y azules",
+     "Semillas de cacao"
+    ]
+   },
+   "en": {
+    "d": "1569",
+    "t": "Patolli players in the Florentine Codex",
+    "x": "Patolli was the most widely played board game among the Mexica. It was played on a mat with a large X-shaped cross painted from corner to corner and divided into squares, with twelve small stones, six red and six blue, and with beans marked with white holes that served as dice.",
+    "q": "What served as dice in patolli?",
+    "o": [
+     "Beans marked with white holes",
+     "Deer bones",
+     "Small red and blue stones",
+     "Cacao seeds"
+    ]
+   }
+  },
+  {
+   "id": "mex-2009",
+   "tema": 6,
+   "civ": "mex",
+   "k": "d",
+   "y": 2009,
+   "sl": 29,
+   "es": {
+    "d": "2009",
+    "t": "Los voladores, Patrimonio Cultural Inmaterial",
+    "x": "Su sentido varía según la comunidad, y se ha leído como una danza de aves que acompañan al Sol, como una petición de lluvia, que cae desde los cuatro puntos cardinales, y de buenas cosechas o como el vuelo de los vientos. Hoy forma parte de la fiesta patronal de Papantla, y la UNESCO la declaró Patrimonio Cultural Inmaterial en 2009.",
+    "q": "¿Qué fiesta incluye hoy la danza de los voladores en Papantla?",
+    "o": [
+     "La fiesta patronal",
+     "La fiesta del Fuego Nuevo",
+     "La fiesta de Quecholli",
+     "La fiesta de Títitl"
+    ]
+   },
+   "en": {
+    "d": "2009",
+    "t": "The voladores, Intangible Cultural Heritage",
+    "x": "Its meaning varies from one community to another, and it has been read as a dance of birds accompanying the Sun, as a plea for rain, which falls from the four cardinal points, and for good harvests, or as the flight of the winds. Today it forms part of the patron saint's festival of Papantla, and UNESCO declared it Intangible Cultural Heritage in 2009.",
+    "q": "Which festival includes the dance of the voladores in Papantla today?",
+    "o": [
+     "The patron saint's festival",
+     "The New Fire festival",
+     "The festival of Quecholli",
+     "The festival of Títitl"
+    ]
+   }
+  },
+  {
+   "id": "inc-1438",
+   "tema": 6,
+   "civ": "inc",
+   "k": "h",
+   "y": 1438,
+   "sl": 33,
+   "es": {
+    "d": "h. 1438",
+    "t": "Comienza la expansión inca",
+    "x": "Su expansión fue muy rápida y tardía. Según la cronología que propuso el clérigo Miguel Cabello Valboa en 1586, comenzó hacia 1438, cuando los incas rechazaron un ataque de sus vecinos, los chancas, si bien hoy muchos especialistas dudan de esa fecha y de ese relato, que pudo componerse después para engrandecer al vencedor, el Inca Pachacútec.",
+    "q": "¿Por qué dudan hoy muchos especialistas de esa fecha y de ese relato?",
+    "o": [
+     "Porque pudo componerse después para engrandecer a Pachacútec",
+     "Porque los incas no tenían calendario",
+     "Porque lo inventaron los españoles en 1532",
+     "Porque los chancas nunca existieron"
+    ]
+   },
+   "en": {
+    "d": "c. 1438",
+    "t": "Inca expansion begins",
+    "x": "Its expansion was very rapid and late. According to the chronology proposed by the cleric Miguel Cabello Valboa in 1586, it began around 1438, when the Incas repelled an attack by their neighbours, the Chancas, although many specialists now doubt that date and that account, which may have been composed later to glorify the victor, the Inca Pachacútec.",
+    "q": "Why do many specialists now doubt that date and that account?",
+    "o": [
+     "Because it may have been composed later to glorify Pachacútec",
+     "Because the Incas had no calendar",
+     "Because the Spaniards invented it in 1532",
+     "Because the Chancas never existed"
+    ]
+   }
+  },
+  {
+   "id": "inc-1532",
+   "tema": 6,
+   "civ": "inc",
+   "k": "h",
+   "y": 1532,
+   "sl": 33,
+   "es": {
+    "d": "1532",
+    "t": "Pizarro captura a Atahualpa",
+    "x": "En la cúspide estaba el Inca, que se presentaba como hijo del Sol y reunía el mando político, religioso y militar. El imperio cayó en apenas un año, cuando Francisco Pizarro, con 168 españoles, capturó al Inca Atahualpa en Cajamarca en noviembre de 1532 y lo hizo ejecutar en julio de 1533, en plena guerra civil entre Atahualpa y su hermano Huáscar.",
+    "q": "¿Qué guerra vivía el imperio inca cuando llegó Pizarro?",
+    "o": [
+     "Una guerra civil entre Atahualpa y su hermano Huáscar",
+     "Una guerra contra los chancas",
+     "Una guerra contra los mexicas",
+     "Una rebelión de los curacas de Chile"
+    ]
+   },
+   "en": {
+    "d": "1532",
+    "t": "Pizarro captures Atahualpa",
+    "x": "At the top was the Inca, who presented himself as the son of the Sun and combined political, religious and military command. The empire fell in barely a year, when Francisco Pizarro, with 168 Spaniards, captured the Inca Atahualpa at Cajamarca in November 1532 and had him executed in July 1533, in the midst of the civil war between Atahualpa and his brother Huáscar.",
+    "q": "What war was the Inca empire going through when Pizarro arrived?",
+    "o": [
+     "A civil war between Atahualpa and his brother Huáscar",
+     "A war against the Chancas",
+     "A war against the Mexica",
+     "A rebellion of the curacas of Chile"
+    ]
+   }
+  },
+  {
+   "id": "inc-1615",
+   "tema": 6,
+   "civ": "inc",
+   "k": "d",
+   "y": 1615,
+   "sl": 43,
+   "es": {
+    "d": "1615",
+    "t": "Guaman Poma dibuja al chasqui",
+    "x": "Los chasquis eran los corredores de relevos del Inca, apostados en casetas a lo largo de los caminos cada pocos kilómetros, que se pasaban de uno a otro los mensajes orales, a menudo acompañados de un quipu, y también objetos, como el pescado fresco que llegaba de la costa a Cuzco.",
+    "q": "¿Qué llevaban los chasquis, además de mensajes orales?",
+    "o": [
+     "Quipus y objetos, como pescado fresco de la costa",
+     "Oro para los curacas",
+     "Cartas escritas en papel",
+     "Armas para el ejército"
+    ]
+   },
+   "en": {
+    "d": "1615",
+    "t": "Guaman Poma draws the chasqui",
+    "x": "Chasquis were the Inca's relay runners, stationed in huts along the roads every few kilometres, who passed oral messages from one to another, often accompanied by a quipu, as well as objects, such as the fresh fish that came from the coast to Cuzco.",
+    "q": "What did the chasquis carry besides oral messages?",
+    "o": [
+     "Quipus and objects, such as fresh fish from the coast",
+     "Gold for the curacas",
+     "Letters written on paper",
+     "Weapons for the army"
+    ]
+   }
+  },
+  {
+   "id": "inc-1944",
+   "tema": 6,
+   "civ": "inc",
+   "k": "d",
+   "y": 1944,
+   "sl": 41,
+   "es": {
+    "d": "1944",
+    "t": "Primera recreación del Inti Raymi",
+    "x": "Desde 1944 se representa cada año en la explanada de Sacsayhuamán una recreación del Inti Raymi, que un grupo de intelectuales cusqueños creó junto con un nuevo Día del Cusco, con la intención declarada de atraer turismo a la ciudad.",
+    "q": "¿Con qué intención declarada se creó la recreación del Inti Raymi?",
+    "o": [
+     "Atraer turismo a Cusco",
+     "Restaurar el culto al Sol",
+     "Celebrar la independencia del Perú",
+     "Recordar la llegada de Pizarro"
+    ]
+   },
+   "en": {
+    "d": "1944",
+    "t": "First re-enactment of Inti Raymi",
+    "x": "Since 1944 a re-enactment of Inti Raymi has been staged every year on the esplanade of Sacsayhuamán, created by a group of Cusco intellectuals together with a new Day of Cusco, with the declared intention of attracting tourism to the city.",
+    "q": "With what declared intention was the Inti Raymi re-enactment created?",
+    "o": [
+     "To attract tourism to Cusco",
+     "To restore the cult of the Sun",
+     "To celebrate Peru's independence",
+     "To commemorate Pizarro's arrival"
+    ]
+   }
+  }
+ ]
+}
