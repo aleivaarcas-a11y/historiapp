@@ -3087,7 +3087,638 @@
    "sec": "6.4"
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "id": "t6_01",
+   "sec": "6.2",
+   "title": {
+    "es": "Más de dos mil canchas",
+    "en": "More than two thousand courts"
+   },
+   "src": {
+    "es": "videos/t6/t6_01_es.mp4?m=t6a",
+    "en": "videos/t6/t6_01_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_01_es.jpg?m=t6a",
+    "en": "videos/t6/t6_01_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "El arqueólogo Eric Taladoire clasificó las canchas en trece tipos, desde las abiertas del Preclásico hasta las cerradas en forma de doble T del Posclásico, aunque la forma más común era la de H alargada. Su tamaño guardaba relación con el número de jugadores y con el reparto del poder, de modo que la Gran Cancha de Chichén Itzá, de 146 por 37 metros, corresponde a una ciudad gobernada por varias familias, con equipos más numerosos (Taladoire, 2017; Weaver, 1993).",
+    "en": "The archaeologist Eric Taladoire classified the courts into thirteen types, from the open courts of the Preclassic to the closed double-T courts of the Postclassic, although the most common shape was an elongated H. Their size was related to the number of players and to the distribution of power, so the Great Ballcourt of Chichén Itzá, 146 by 37 metres, belongs to a city ruled by several families, with larger teams (Taladoire, 2017; Weaver, 1993)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Cuántas canchas de juego de pelota se conocen hoy?",
+     "opts": [
+      "Unas 13",
+      "Más de 2.000",
+      "Unas 200",
+      "Más de 20.000"
+     ],
+     "a": 1
+    },
+    "en": {
+     "q": "How many ballcourts are known today?",
+     "opts": [
+      "About 13",
+      "More than 2,000",
+      "About 200",
+      "More than 20,000"
+     ],
+     "a": 1
+    }
+   }
+  },
+  {
+   "id": "t6_02",
+   "sec": "6.2",
+   "title": {
+    "es": "Ni con las manos ni con los pies",
+    "en": "Neither hands nor feet"
+   },
+   "src": {
+    "es": "videos/t6/t6_02_es.mp4?m=t6a",
+    "en": "videos/t6/t6_02_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_02_es.jpg?m=t6a",
+    "en": "videos/t6/t6_02_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Se perdía la posesión, o se daba punto al rival, cuando la pelota salía del recinto, cuando no pasaba la raya pintada en el suelo a la altura de los anillos o cuando se golpeaba con una parte no autorizada. En los recintos pequeños se llevaba un tanteo por rayas, y en otras versiones sin aros se trataba de mantener la pelota en el aire. Los yugos de piedra que se conservan, de 18 a 27 kg, imitan el cinturón del jugador, aunque eran objetos de ofrenda (Durán, 1867-1880; Weaver, 1993).",
+    "en": "Possession was lost, or a point was given to the opponents, when the ball left the court, when it did not cross the line painted on the ground level with the rings, or when it was struck with a forbidden part of the body. On the small courts the score was kept in ‘lines’, and in other versions without rings the aim was to keep the ball in the air. The surviving stone yokes, weighing 18 to 27 kg, imitate the player’s belt, although they were offerings (Durán, 1867-1880; Weaver, 1993)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Con qué no se podía golpear la pelota?",
+     "opts": [
+      "Con la cadera",
+      "Con los codos",
+      "Con las manos y los pies",
+      "Con las rodillas"
+     ],
+     "a": 2
+    },
+    "en": {
+     "q": "What could the ball not be struck with?",
+     "opts": [
+      "The hip",
+      "The elbows",
+      "The hands and the feet",
+      "The knees"
+     ],
+     "a": 2
+    }
+   }
+  },
+  {
+   "id": "t6_03",
+   "sec": "6.2",
+   "title": {
+    "es": "Juego y sacrificio",
+    "en": "Game and sacrifice"
+   },
+   "src": {
+    "es": "videos/t6/t6_03_es.mp4?m=t6a",
+    "en": "videos/t6/t6_03_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_03_es.jpg?m=t6a",
+    "en": "videos/t6/t6_03_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Algunos autores han propuesto incluso que el vencido era atado en forma de pelota y arrojado escaleras abajo. La sangre y la cabeza cortada se asociaban también al renacer de la vegetación, como muestran las serpientes y la rama con frutos y flores del relieve de Chichén Itzá. La decapitación es, además, uno de los rasgos que variaban según la época y la cultura (Huera Cabeza, 1993; Knauth, 1961).",
+    "en": "Some authors have even suggested that the loser was tied up in the shape of a ball and thrown down a flight of steps. The blood and the severed head were also linked to the rebirth of vegetation, as the serpents and the branch of fruit and flowers on the Chichén Itzá relief show. Decapitation was, moreover, one of the features that varied with period and culture (Huera Cabeza, 1993; Knauth, 1961)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Con qué se asociaban la sangre y la cabeza cortada en el juego de pelota?",
+     "opts": [
+      "Con la fertilidad de la tierra",
+      "Con la guerra contra los vecinos",
+      "Con el pago de tributos",
+      "Con el castigo de los tramposos"
+     ],
+     "a": 0
+    },
+    "en": {
+     "q": "What were the blood and the severed head linked to in the ballgame?",
+     "opts": [
+      "The fertility of the earth",
+      "War against the neighbours",
+      "The payment of tribute",
+      "The punishment of cheats"
+     ],
+     "a": 0
+    }
+   }
+  },
+  {
+   "id": "t6_04",
+   "sec": "6.2",
+   "title": {
+    "es": "La Casa del Sol",
+    "en": "The House of the Sun"
+   },
+   "src": {
+    "es": "videos/t6/t6_04_es.mp4?m=t6a",
+    "en": "videos/t6/t6_04_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_04_es.jpg?m=t6a",
+    "en": "videos/t6/t6_04_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "El autosacrificio era la ofrenda de cada uno, y las víctimas humanas, las ofrendas más preciadas, eran la de la comunidad. La víctima no valía siempre lo mismo, de modo que cada fiesta pedía la suya, como los niños para los dioses de la lluvia. A la Casa del Sol iban los guerreros muertos en combate, los cautivos sacrificados y las mujeres muertas en su primer parto (González Torres, 1985; Graulich, 2016; Sahagún, 1829-1830).",
+    "en": "Self-sacrifice was each person’s offering, and human victims, the most precious offerings, were the community’s. The victim was not always of the same value, so each festival required its own, such as children for the rain gods. To the House of the Sun went warriors killed in battle, sacrificed captives and women who died in their first childbirth (González Torres, 1985; Graulich, 2016; Sahagún, 1829-1830)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Qué víctima tenía mayor prestigio en las fiestas mexicas?",
+     "opts": [
+      "Un niño",
+      "Un esclavo comprado",
+      "Un sacerdote",
+      "El guerrero enemigo capturado en combate"
+     ],
+     "a": 3
+    },
+    "en": {
+     "q": "Which victim had the greatest prestige in Mexica festivals?",
+     "opts": [
+      "A child",
+      "A purchased slave",
+      "A priest",
+      "The enemy warrior captured in battle"
+     ],
+     "a": 3
+    }
+   }
+  },
+  {
+   "id": "t6_05",
+   "sec": "6.3",
+   "title": {
+    "es": "Telpochcalli y calmécac",
+    "en": "Telpochcalli and calmécac"
+   },
+   "src": {
+    "es": "videos/t6/t6_05_es.mp4?m=t6a",
+    "en": "videos/t6/t6_05_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_05_es.jpg?m=t6a",
+    "en": "videos/t6/t6_05_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "En las dos escuelas se aprendía a cantar y danzar, y el juego formaba parte del adiestramiento, de modo que a los jóvenes se les acostumbraba también a dormir mal y comer poco. Esa formación se ha resumido en cinco pilares, musical, médica, militar, física y psíquica, con la espada, la macana, el arco, la cerbatana, el atlatl y la lucha cuerpo a cuerpo en la parte militar, y con la resistencia al dolor, los baños de agua fría, los ayunos, las vigilias y los autosacrificios en la psíquica (López Austin, 1967; Smith, 2012).",
+    "en": "In both schools pupils learned to sing and dance, and games were part of the training, so the young were also accustomed to sleeping badly and eating little. This education has been summed up in five pillars, musical, medical, military, physical and mental, with the sword, the macana, the bow, the blowpipe, the atlatl and hand-to-hand fighting on the military side, and endurance of pain, cold baths, fasts, vigils and self-sacrifice on the mental side (López Austin, 1967; Smith, 2012)."
+   },
+   "q": {
+    "es": {
+     "q": "¿A qué escuela iban los hijos del pueblo llano?",
+     "opts": [
+      "Al calmécac",
+      "Al temazcal",
+      "Al telpochcalli",
+      "Al tlachtli"
+     ],
+     "a": 2
+    },
+    "en": {
+     "q": "Which school did commoners’ children attend?",
+     "opts": [
+      "The calmécac",
+      "The temazcal",
+      "The telpochcalli",
+      "The tlachtli"
+     ],
+     "a": 2
+    }
+   }
+  },
+  {
+   "id": "t6_06",
+   "sec": "6.3",
+   "title": {
+    "es": "Atado a la piedra",
+    "en": "Tied to the stone"
+   },
+   "src": {
+    "es": "videos/t6/t6_06_es.mp4?m=t6a",
+    "en": "videos/t6/t6_06_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_06_es.jpg?m=t6a",
+    "en": "videos/t6/t6_06_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Durán añade que algunos cautivos eran tan diestros que cansaban a dos o tres adversarios antes de ser heridos. El combate se celebraba en la fiesta de Tlacaxipehualiztli, en Tenochtitlan. Los mexicas llamaban guerras floridas a ciertas batallas con sus vecinos de Tlaxcala, que presentaban como un ejercicio para los guerreros, si bien Smith (2012) cree que era propaganda para justificar que no lograban conquistarlos (Bueno Bravo, 2009; Durán, 1867-1880).",
+    "en": "Durán adds that some captives were so skilful that they wore out two or three opponents before being wounded. The combat was held at the festival of Tlacaxipehualiztli, in Tenochtitlan. The Mexica called certain battles with their neighbours of Tlaxcala flowery wars, which they presented as an exercise for warriors, although Smith (2012) believes this was propaganda to justify their failure to conquer them (Bueno Bravo, 2009; Durán, 1867-1880)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Cuántos guerreros salían por turno contra el cautivo antes del quinto, zurdo?",
+     "opts": [
+      "Cuatro",
+      "Dos",
+      "Tres",
+      "Ocho"
+     ],
+     "a": 0
+    },
+    "en": {
+     "q": "How many warriors faced the captive in turn before the fifth, left-handed one?",
+     "opts": [
+      "Four",
+      "Two",
+      "Three",
+      "Eight"
+     ],
+     "a": 0
+    }
+   }
+  },
+  {
+   "id": "t6_07",
+   "sec": "6.3",
+   "title": {
+    "es": "Tlahuicole de Tlaxcala",
+    "en": "Tlahuicole of Tlaxcala"
+   },
+   "src": {
+    "es": "videos/t6/t6_07_es.mp4?m=t6a",
+    "en": "videos/t6/t6_07_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_07_es.jpg?m=t6a",
+    "en": "videos/t6/t6_07_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Tlahuicole era tlaxcalteca, y Tlaxcala era el señorío con el que los mexicas libraban las guerras floridas. Su historia la recoge la crónica de Hernando Alvarado Tezozómoc, nieto de Moctezuma, y el historiador Michel Graulich la estudió como la de un héroe tlaxcalteca controvertido, a medio camino entre el mito y la historia (Alvarado Tezozómoc, 1878; Graulich, 2000).",
+    "en": "Tlahuicole was from Tlaxcala, the lordship against which the Mexica waged the flowery wars. His story is told in the chronicle of Hernando Alvarado Tezozómoc, Moctezuma’s grandson, and the historian Michel Graulich studied it as that of a controversial Tlaxcalan hero, halfway between myth and history (Alvarado Tezozómoc, 1878; Graulich, 2000)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Cuántos soldados mató Tlahuicole en la piedra del sacrificio gladiatorio?",
+     "opts": [
+      "Cuatro",
+      "Ocho",
+      "Doce",
+      "Veinte"
+     ],
+     "a": 1
+    },
+    "en": {
+     "q": "How many soldiers did Tlahuicole kill on the gladiatorial stone?",
+     "opts": [
+      "Four",
+      "Eight",
+      "Twelve",
+      "Twenty"
+     ],
+     "a": 1
+    }
+   }
+  },
+  {
+   "id": "t6_08",
+   "sec": "6.3",
+   "title": {
+    "es": "Ciudades en juego",
+    "en": "Cities at stake"
+   },
+   "src": {
+    "es": "videos/t6/t6_08_es.mp4?m=t6a",
+    "en": "videos/t6/t6_08_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_08_es.jpg?m=t6a",
+    "en": "videos/t6/t6_08_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "El rey supervisaba el juego entre sus muchas obligaciones, y las grandes pelotas de hule figuraban entre las riquezas del palacio de Moctezuma. Se daban premios a los ganadores, de modo que el juego no siempre era un acto ritual con sacrificio. Los grandes señores, según Durán, jugaban más por recreo que por ganar, y en la partida del augurio Nezahualpilli ganó las tres rayas (Durán, 1867-1880; Torquemada, 1723).",
+    "en": "The king oversaw the game among his many duties, and the great rubber balls were among the treasures of Moctezuma’s palace. Prizes were given to the winners, so the game was not always a ritual act with sacrifice. The great lords, according to Durán, played more for recreation than to win, and in the match of the prophecy Nezahualpilli won all three points (Durán, 1867-1880; Torquemada, 1723)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Qué se jugó Axayácatl contra el señor de Xochimilco, según Torquemada?",
+     "opts": [
+      "Su corona y su palacio",
+      "Cien guerreros cautivos",
+      "Las pelotas de hule del palacio",
+      "Las rentas de un año y varias ciudades"
+     ],
+     "a": 3
+    },
+    "en": {
+     "q": "What did Axayácatl wager against the lord of Xochimilco, according to Torquemada?",
+     "opts": [
+      "His crown and his palace",
+      "A hundred captive warriors",
+      "The rubber balls of the palace",
+      "A year’s revenues and several cities"
+     ],
+     "a": 3
+    }
+   }
+  },
+  {
+   "id": "t6_09",
+   "sec": "6.3",
+   "title": {
+    "es": "Cincuenta y dos vueltas",
+    "en": "Fifty-two turns"
+   },
+   "src": {
+    "es": "videos/t6/t6_09_es.mp4?m=t6a",
+    "en": "videos/t6/t6_09_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_09_es.jpg?m=t6a",
+    "en": "videos/t6/t6_09_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "La danza es un rito de gran destreza y valor. Su sentido varía según la comunidad, y se ha leído también como una petición de lluvia que cae desde los cuatro puntos cardinales, como una petición de buenas cosechas o como el vuelo de los vientos. Hoy forma parte de la fiesta patronal de Papantla, y Torquemada explicó la suma de las 52 vueltas a comienzos del siglo XVII (Contreras Vizcaíno y Ramírez Herrera, 2024; Villani, 2018).",
+    "en": "The dance is a rite of great skill and courage. Its meaning varies from one community to another, and it has also been read as a prayer for rain falling from the four cardinal points, as a prayer for good harvests or as the flight of the winds. Today it is part of the patron saint’s festival of Papantla, and Torquemada explained the sum of the 52 turns in the early 17th century (Contreras Vizcaíno and Ramírez Herrera, 2024; Villani, 2018)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Cuántas vueltas da cada volador en su descenso?",
+     "opts": [
+      "4",
+      "18",
+      "13",
+      "52"
+     ],
+     "a": 2
+    },
+    "en": {
+     "q": "How many turns does each volador make in his descent?",
+     "opts": [
+      "4",
+      "18",
+      "13",
+      "52"
+     ],
+     "a": 2
+    }
+   }
+  },
+  {
+   "id": "t6_10",
+   "sec": "6.3",
+   "title": {
+    "es": "Frijoles por dados",
+    "en": "Beans for dice"
+   },
+   "src": {
+    "es": "videos/t6/t6_10_es.mp4?m=t6a",
+    "en": "videos/t6/t6_10_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_10_es.jpg?m=t6a",
+    "en": "videos/t6/t6_10_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "El aspa del patolli iba pintada de esquina a esquina de la estera y dividida en casillas. El cocoyocpatolli era una especie de canicas con frijoles, y en las chichinadas cada jugador intentaba golpear y capturar las seis esferas del contrario. El mural de Tepantitla, en Teotihuacan, se fecha hacia 450-650 d. C. (Depaulis, 2018; Durán, 1867-1880).",
+    "en": "The patolli cross was painted from corner to corner of the mat and divided into squares. Cocoyocpatolli was a kind of marbles played with beans, and in chichinadas each player tried to strike and capture the opponent’s six balls. The Tepantitla mural, at Teotihuacan, is dated c. AD 450-650 (Depaulis, 2018; Durán, 1867-1880)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Qué hacía de dados en el patolli?",
+     "opts": [
+      "Frijoles marcados con agujeros blancos",
+      "Huesos de venado",
+      "Piedrecillas rojas y azules",
+      "Semillas de cacao"
+     ],
+     "a": 0
+    },
+    "en": {
+     "q": "What served as dice in patolli?",
+     "opts": [
+      "Beans marked with white holes",
+      "Deer bones",
+      "Red and blue pebbles",
+      "Cacao beans"
+     ],
+     "a": 0
+    }
+   }
+  },
+  {
+   "id": "t6_11",
+   "sec": "6.4",
+   "title": {
+    "es": "Gayado q'asuy",
+    "en": "Gayado q'asuy"
+   },
+   "src": {
+    "es": "videos/t6/t6_11_es.mp4?m=t6a",
+    "en": "videos/t6/t6_11_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_11_es.jpg?m=t6a",
+    "en": "videos/t6/t6_11_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "En Quiquijana, los comuneros realizan antes del juego, de madrugada, sus faenas comunales. La pelota tiene tres tamaños según los participantes, y en Cusipata se organizan campeonatos entre comunidades hasta la Bajada de Reyes. El juego no figura tampoco en los estudios sobre los incas consultados para el tema (Diario Correo, 2017; Gonzales Obando, 2025).",
+    "en": "In Quiquijana, the community members first do their communal work before dawn. The ball comes in three sizes depending on the players, and in Cusipata championships between communities are held until Epiphany. Nor does the game appear in the studies of the Incas consulted for this topic (Diario Correo, 2017; Gonzales Obando, 2025)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Quiénes tenían derecho a jugar al gayado q'asuy?",
+     "opts": [
+      "Solo los varones solteros",
+      "Los descendientes de los incas",
+      "Quienes habían participado en las faenas agrícolas",
+      "Los ganadores del año anterior"
+     ],
+     "a": 2
+    },
+    "en": {
+     "q": "Who had the right to play gayado q'asuy?",
+     "opts": [
+      "Only unmarried men",
+      "The descendants of the Incas",
+      "Those who had taken part in the farm work",
+      "The previous year’s winners"
+     ],
+     "a": 2
+    }
+   }
+  },
+  {
+   "id": "t6_12",
+   "sec": "6.4",
+   "title": {
+    "es": "Tinku, el encuentro",
+    "en": "Tinku, the encounter"
+   },
+   "src": {
+    "es": "videos/t6/t6_12_es.mp4?m=t6a",
+    "en": "videos/t6/t6_12_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_12_es.jpg?m=t6a",
+    "en": "videos/t6/t6_12_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "El tinku se celebra en fiestas como la de la Cruz, el 3 de mayo, o la de San Miguel, en septiembre, en las que se enfrentan, por ejemplo, los ayllus de Macha y Pocoata. La pelea, estimulada por el alcohol, sirve también para resolver disputas entre los participantes. El antiguo campeón que lo consideraba una costumbre española fue entrevistado a finales del siglo XX (Juan San Martín, 2002; Van Vleet, 2010).",
+    "en": "Tinku is held at festivals such as that of the Cross, on 3 May, or of San Miguel, in September, when, for example, the ayllus of Macha and Pocoata face each other. The fight, fuelled by alcohol, also serves to settle disputes between the participants. The former champion who considered it a Spanish custom was interviewed in the late 20th century (Juan San Martín, 2002; Van Vleet, 2010)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Cómo se emparejan los combatientes del tinku?",
+     "opts": [
+      "Por sorteo",
+      "Por peso",
+      "Por comunidad de origen",
+      "Por edad"
+     ],
+     "a": 3
+    },
+    "en": {
+     "q": "How are tinku fighters paired?",
+     "opts": [
+      "By lot",
+      "By weight",
+      "By home community",
+      "By age"
+     ],
+     "a": 3
+    }
+   }
+  },
+  {
+   "id": "t6_13",
+   "sec": "6.4",
+   "title": {
+    "es": "La fiesta del Sol",
+    "en": "The festival of the Sun"
+   },
+   "src": {
+    "es": "videos/t6/t6_13_es.mp4?m=t6a",
+    "en": "videos/t6/t6_13_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_13_es.jpg?m=t6a",
+    "en": "videos/t6/t6_13_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Según Garcilaso de la Vega, los curacas llegaban con sus mejores galas, unos con vestidos chapados de oro y plata, y todos con sus armas, sus músicos y las hazañas de su gente pintadas. El solsticio de junio es el de invierno en el hemisferio sur, y el Inca se presentaba como hijo del Sol, el dios al que se rendía el culto principal (Calvo Calvo, 2015; Garcilaso de la Vega, 1976).",
+    "en": "According to Garcilaso de la Vega, the curacas arrived in their finest attire, some in garments plated with gold and silver, and all with their weapons, their musicians and the deeds of their people painted. The June solstice is the winter solstice in the southern hemisphere, and the Inca presented himself as the son of the Sun, the god who received the main cult (Calvo Calvo, 2015; Garcilaso de la Vega, 1976)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Desde qué año se representa la recreación del Inti Raymi en Sacsayhuamán?",
+     "opts": [
+      "Desde 1532",
+      "Desde 1944",
+      "Desde 1911",
+      "Desde 2009"
+     ],
+     "a": 1
+    },
+    "en": {
+     "q": "Since what year has the Inti Raymi re-enactment been staged at Sacsayhuamán?",
+     "opts": [
+      "Since 1532",
+      "Since 1944",
+      "Since 1911",
+      "Since 2009"
+     ],
+     "a": 1
+    }
+   }
+  },
+  {
+   "id": "t6_14",
+   "sec": "6.4",
+   "title": {
+    "es": "Armar caballero",
+    "en": "To arm a knight"
+   },
+   "src": {
+    "es": "videos/t6/t6_14_es.mp4?m=t6a",
+    "en": "videos/t6/t6_14_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_14_es.jpg?m=t6a",
+    "en": "videos/t6/t6_14_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Tras la carrera, los jóvenes asaltaban y defendían la fortaleza en dos bandos, durante dos días. Las vigilias duraban diez o doce noches, los aspirantes fabricaban sus propias armas y sandalias, y sus familias guardaban también el ayuno. Al final, sus madres y hermanas les calzaban las sandalias del aprobado (Garcilaso de la Vega, 1976; Molina, 2010).",
+    "en": "After the race, the young men attacked and defended the fortress in two sides, over two days. The vigils lasted ten or twelve nights, the candidates made their own weapons and sandals, and their families kept the fast as well. At the end, their mothers and sisters put on them the sandals of those who had passed (Garcilaso de la Vega, 1976; Molina, 2010)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Qué hacía el Inca en persona al final del huarachico?",
+     "opts": [
+      "Les daba una honda de oro",
+      "Les entregaba una esposa",
+      "Les nombraba curacas",
+      "Les horadaba las orejas"
+     ],
+     "a": 3
+    },
+    "en": {
+     "q": "What did the Inca himself do at the end of the huarachico?",
+     "opts": [
+      "He gave them a gold sling",
+      "He gave them a wife",
+      "He made them curacas",
+      "He pierced their ears"
+     ],
+     "a": 3
+    }
+   }
+  },
+  {
+   "id": "t6_15",
+   "sec": "6.4",
+   "title": {
+    "es": "Los corredores del Inca",
+    "en": "The Inca’s runners"
+   },
+   "src": {
+    "es": "videos/t6/t6_15_es.mp4?m=t6a",
+    "en": "videos/t6/t6_15_en.mp4?m=t6a"
+   },
+   "poster": {
+    "es": "videos/t6/t6_15_es.jpg?m=t6a",
+    "en": "videos/t6/t6_15_en.jpg?m=t6a"
+   },
+   "more": {
+    "es": "Para los avisos urgentes, como una rebelión, se encendían además señales de humo y fuego de una caseta a otra. El oficio pasaba de padres a hijos, los corredores seguían una dieta que los mantenía delgados y en cada caseta esperaban varios para relevarse día y noche. El Estado los abastecía desde los depósitos repartidos a lo largo del Qhapaq Ñan (D'Altroy, 2015; Garcilaso de la Vega, 1976; Murúa, 2018).",
+    "en": "For urgent warnings, such as a rebellion, smoke and fire signals were also lit from one hut to the next. The job passed from father to son, the runners followed a diet that kept them lean, and several waited at each hut to take turns day and night. The state supplied them from the storehouses spread along the Qhapaq Ñan (D'Altroy, 2015; Garcilaso de la Vega, 1976; Murúa, 2018)."
+   },
+   "q": {
+    "es": {
+     "q": "¿Qué significaba chasqui según Garcilaso de la Vega?",
+     "opts": [
+      "«Corredor del Sol»",
+      "«Trocar» o «dar y tomar»",
+      "«Mensajero del Inca»",
+      "«Camino real»"
+     ],
+     "a": 1
+    },
+    "en": {
+     "q": "What did chasqui mean according to Garcilaso de la Vega?",
+     "opts": [
+      "‘Runner of the Sun’",
+      "‘To exchange’ or ‘to give and take’",
+      "‘Messenger of the Inca’",
+      "‘Royal road’"
+     ],
+     "a": 1
+    }
+   }
+  }
+ ],
  "intro": {
   "es": [
    "El tema estudia la actividad física en la América precolombina a través de dos grandes áreas culturales, Mesoamérica y los Andes, desde las primeras canchas del juego de pelota, hacia 1650 a. C., hasta la conquista española del siglo XVI. Abre el recorrido el juego de pelota mesoamericano, a la vez deporte, apuesta y rito; sigue el imperio mexica, donde la educación, la guerra, el sacrificio y la fiesta daban sentido a carreras, combates, acrobacias y juegos de azar, y termina en el imperio inca, con sus plazas y kallankas, el huarachico de los jóvenes nobles y los chasquis. El hilo es la pregunta de siempre en la asignatura, quién podía ejercitarse, para qué y ante quién, y con qué fuentes lo sabemos, puesto que casi todo procede de canchas, imágenes y cronistas que escribieron después de la conquista."
