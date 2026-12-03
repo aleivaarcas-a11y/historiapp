@@ -851,7 +851,106 @@ main.atmain{padding:0;overflow:hidden;gap:0}
 #atFr{position:fixed;left:0;right:0;width:100%;height:auto;border:0;background:#0e2a35;z-index:5}
 </style>
 <style>/* 13-10-2026: tamaño de letra fijo al girar (iPhone) y campos de 16 px para que no amplíe la pantalla */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}@media (pointer:coarse){input,select,textarea{font-size:16px!important}}</style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}@media (pointer:coarse){input,select,textarea{font-size:16px!important}}
+/* --- 03-12-2026 pulido Hallmark: rótulos sin versalitas, iconos de línea, foco visible, barra de cinco --- */
+html,body{overflow-x:clip}
+:where(button,a,[role=button],input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.section-title,
+.gl-term .k,
+.vmore h3,.vtest h3,
+.mroot .k,
+.essay b,
+#splash small,
+.ig h4,
+.mxh,
+.mxk,
+.encday small,
+.enc-blq,
+.wd-t,
+.wd-end small,
+.lg-lv small,
+.cur-i small,
+.lvm-top small,
+.lvm-era,
+.enc-que b,
+.cont small,
+.hoy .card small,
+.mode.game .ggen,
+.tcard .tx small,
+.efe-date,
+.ln-colhd,
+.ln-tag,
+#lnSh .qbox h3,
+.pdhero .k,
+#pdFull .top{text-transform:none;letter-spacing:normal}
+.section-title{font-size:16px;color:var(--ink);font-weight:800;margin:10px 4px 0}
+.hoy .card small{font-size:12.5px;font-weight:700}
+.tcard .tx small{font-size:12.5px;font-weight:700}
+.mtile{transition:border-color .15s,background-color .15s,color .15s,box-shadow .15s,transform .15s}
+.toast{transition:opacity .3s,transform .3s}
+.ico{display:block;flex:none}
+.top .srch{color:#fff}
+.top .xp{display:flex;align-items:baseline;gap:8px}
+.top .xp span{opacity:.8;font-weight:400}
+.strip .st{gap:5px}
+.strip .st .ico{color:var(--tp)}
+.hoy .reto .ic{color:#3A2A00}
+.hoy .rkc .ic,.hoy .rpc .ic{color:#fff}
+.hoy .reto .tx b{font-size:17px}
+.hoy .reto .tx span{font-size:13.5px;line-height:1.35}
+.hoy .wdc .tx span{font-size:13.5px;color:var(--ink);line-height:1.35}
+.tcard .lk{display:flex;align-items:center;justify-content:center}
+#tabbar button{font-size:11.5px;letter-spacing:normal;gap:3px}
+#tabbar button .i{font-size:inherit;filter:none;opacity:1;line-height:0}
+#tabbar button .i .ico{width:24px;height:24px}
+#masSheet{position:fixed;inset:0;z-index:29}
+#masSheet .mas-bg{position:absolute;inset:0;background:rgba(0,20,50,.35)}
+#masSheet .mas-in{position:absolute;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;background:var(--paper);border-radius:22px 22px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.18);padding:10px 12px calc(84px + var(--safe-bottom));display:flex;flex-direction:column}
+#masSheet .mas-in button{display:flex;align-items:center;gap:14px;min-height:52px;padding:8px 12px;border:0;border-radius:12px;background:none;color:var(--tp2);font-size:17px;font-weight:700;text-align:left}
+#masSheet .mas-in button .ico{color:var(--tp)}
+#masSheet .mas-in button.on{background:var(--soft)}
+@media (prefers-reduced-motion:no-preference){#masSheet .mas-in{animation:masUp .22s cubic-bezier(.2,.8,.2,1)}@keyframes masUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}}
+
+/* --- 03-12-2026 reestilo Hallmark de la portada: el reto del día como primera pantalla --- */
+@font-face{font-family:"Literata";src:url("fonts/Literata-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url("fonts/Literata-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cinzel";src:url("fonts/Cinzel-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+:root{--serif:"Literata",Georgia,serif;--deep:#002060;--hair:#DCE3EB;--hero-ink:#D6E2EF}
+.top.rh{background:var(--deep);box-shadow:none}
+.top.rh .ttl{font-family:"Cinzel",Georgia,serif;font-weight:600;letter-spacing:.02em;text-shadow:none}
+main.rhome{padding-top:0!important;padding-left:0!important;padding-right:0!important;gap:0;background:#FBFAF7}
+main.rhome>*:not(.rh-hero){margin-left:16px;margin-right:16px;width:auto;align-self:stretch}
+.rh-hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:22px 20px 28px;display:flex;flex-direction:column;gap:10px}
+.rh-hero .rh-wm{position:absolute;right:-48px;top:-6px;width:230px;opacity:.10;pointer-events:none}
+.rh-hero h1{position:relative;margin:0;font-family:var(--serif);font-weight:600;font-size:36px;line-height:1.05;overflow-wrap:break-word;min-width:0}
+.rh-hero p{position:relative;margin:0;font-size:17px;line-height:1.4;color:var(--hero-ink);max-width:30ch}
+.rh-act{position:relative;display:flex;align-items:center;gap:14px;padding-top:8px}
+.rh-cta{min-height:48px;padding:0 22px;border:0;border-radius:12px;background:var(--accent);color:#1d1500;font-size:17px;font-weight:700;cursor:pointer;transition:transform .12s,background-color .15s}
+.rh-cta:active{transform:scale(.97)}
+.rh-x2{font-size:15px;font-weight:700;color:#FBD27A}
+.rh-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;padding:18px 0 4px;cursor:pointer}
+.rh-n{display:flex;flex-direction:column;min-width:0}
+.rh-n b{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.05;color:var(--deep)}
+.rh-n span{font-size:14px;color:#55606c}
+.rh-lv{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-top:10px;font-size:14px;color:#55606c}
+.rh-lv .bar{flex:1;height:6px;border-radius:3px;background:var(--hair);overflow:hidden}
+.rh-lv .bar i{display:block;height:100%;background:var(--primary);border-radius:3px}
+.rh-h{margin-top:22px;margin-bottom:4px;font-family:var(--serif);font-weight:600;font-size:21px;color:var(--deep)}
+.rh-list{display:flex;flex-direction:column}
+.rh-list .card{display:flex;flex-direction:row;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 2px;margin:0;background:none!important;border:0!important;border-top:1px solid var(--hair)!important;border-radius:0;box-shadow:none!important;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.rh-list .card .ic{flex:0 0 30px;width:30px;height:30px;background:none!important;color:var(--primary)!important;border-radius:0;display:flex;align-items:center;justify-content:center}
+.rh-list .card .ic .ico{width:26px;height:26px}
+.rh-list .card .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.rh-list .card .tx b{font-size:17px;color:var(--deep);line-height:1.2}
+.rh-list .card .tx span{font-size:14px;color:#55606c;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hoy .dep small{right:auto;font-size:13px;opacity:1;background:rgba(0,20,50,.62);padding:3px 9px;border-radius:6px;text-shadow:none}
+.rh-list .card .xp,.rh-list .card .go{flex:none;background:none!important;border:0!important;padding:0;font-size:15px;font-weight:700;color:var(--primary)}
+.rh-list .card.wdc .wd-mini{flex:0 0 30px;display:grid;grid-template-columns:repeat(2,1fr);gap:2px}
+.rh-list .card.wdc .wd-mini i{width:13px;height:13px;min-width:0;font-size:0;border-radius:3px}
+.rh-list .card.wdc .wd-mini i:nth-child(n+5){display:none}
+main.rhome .hoy{margin-top:22px}
+#tabbar button.on::before{background:var(--primary)}
+</style>
 <script>/* 13-10-2026: el manifest pasa a orientation "any" para que los juegos puedan girar en la app instalada;
    la portada se mantiene en vertical pidiéndolo aquí (Android, app instalada), y el zoom vuelve a 1 al salir de un campo */
 (function(){
@@ -897,11 +996,11 @@ const I18N = {
     settings:"Ajustes", language:"Idioma", reset:"Cerrar sesión y empezar de nuevo", resetConfirm:"Se borrarán el idioma, la XP, los niveles y el progreso de todos los temas en este móvil, y la app volverá a la pantalla de inicio. ¿Seguro?", resetDone:"Sesión cerrada",
     badges:"Insignias", badgeName:{fichas:"Lector",mapa:"Cartógrafo",cards:"Ojo de arqueólogo",glossary:"Escriba",timeline:"Cronista",sources:"Lector de fuentes",match:"Atacabos",myths:"Cazamitos",quiz:"Relámpago"},
     badgeHow:"Completa cada sección de un tema para ganar su insignia.",
-    levelUp:"¡Nivel {n}!", lvOf:"Nivel {n} de {t}", tabCur:"¿Sabías?", curT:"Curiosidades", curN:"{a} de {b} desbloqueadas", curSub:"Cada nivel que subes desbloquea una curiosidad de la historia del deporte, en orden cronológico.", curLock:"Nivel {n} · {x} XP", lvUpT:"¡Nivel {n}!", lvCur:"Curiosidad desbloqueada", lvSrc:"Fuentes e imagen", lvImg:"Imagen", lvLocked:"Se desbloquea en el nivel {n} ({x} XP)", lvHint:"Cada nivel desbloquea una curiosidad de la historia del deporte. Toca un nivel conseguido para releerla.", lvPrev:"‹ Anterior", lvNext:"Siguiente ›", complete:"Completado",
+    levelUp:"¡Nivel {n}!", lvOf:"Nivel {n} de {t}", tabCur:"¿Sabías?", tabMore:"Más", curT:"Curiosidades", curN:"{a} de {b} desbloqueadas", curSub:"Cada nivel que subes desbloquea una curiosidad de la historia del deporte, en orden cronológico.", curLock:"Nivel {n} · {x} XP", lvUpT:"¡Nivel {n}!", lvCur:"Curiosidad desbloqueada", lvSrc:"Fuentes e imagen", lvImg:"Imagen", lvLocked:"Se desbloquea en el nivel {n} ({x} XP)", lvHint:"Cada nivel desbloquea una curiosidad de la historia del deporte. Toca un nivel conseguido para releerla.", lvPrev:"‹ Anterior", lvNext:"Siguiente ›", complete:"Completado",
     levels:["Aprendiz","Paleolítico","Neolítico","Escriba","Pahlavan","Hoplita","Gladiador","Caballero","Gentleman","Catedrático"],
     noVideos:"Todavía no hay vídeos para este tema.", vFeed:"Modo scroll", vFeedSub:"Desliza hacia arriba y los vídeos pasan uno tras otro, como en TikTok o Reels", vTap:"Toca para activar el sonido", vNext:"Siguiente vídeo ›", vEnd:"Has llegado al último vídeo del tema", vClose:"Volver", vTestB:"Test", vMoreB:"Saber más", pListen:"▶ Escuchar", pResume:"▶ Continuar", pPause:"❚❚ Pausa", pDone:"✓ Escuchado", pLeft:"quedan {m} min", pMin:"{m} min", pBg:"Sigue sonando si apagas la pantalla o si pasas a otras secciones de la app. En iPhone, instala la app para que funcione mejor.", pEsOnly:"", noPod:"Todavía no hay pódcast para este tema.", pSpeed:"Velocidad", vMore:"Saber más", vTest:"Pon a prueba lo que has visto", vSeen:"✓ Visto", vNew:"Sin ver", vAll:"Todos los vídeos", vOk:"Correcto. +{n} XP", vKo:"La respuesta correcta está marcada", install:"Añade Historiapp a tu pantalla de inicio: en Safari, botón Compartir y «Añadir a pantalla de inicio»; en Chrome, menú y «Instalar aplicación».",
     privacy:"Tu progreso (XP, rachas, insignias) se guarda solo en este móvil y nadie más lo ve. Para no perderlo, instala la app y úsala siempre desde el icono. La app cuenta de forma anónima qué pantallas se visitan, sin cookies ni datos personales, para mejorar la asignatura.", version:"Contenido actualizado", offline:"Sin conexión: se muestran los datos guardados", loadError:"No se ha podido cargar el contenido. Comprueba la conexión.",
-    author:"Historia del Deporte · Grado en CAFD · UCAM",
+    author:"Historia del Deporte, Grado en CAFD, UCAM",
     fichasSearch:"Buscar en las fichas…", fichasEsOnly:"", practice:"Practicar este apartado", slideText:"En la diapositiva", refsL:"Fuentes", essayL:"Para el ensayo",
     prevF:"Anterior", nextF:"Siguiente", secOnly:"Apartado {s}", allSec:"Todo el tema", fichaIntro:"Presentación del tema", secIntro:"Por qué este apartado", fichaXP:"Ficha leída", noResults:"Sin resultados", fichasOf:"{n} fichas", codeL:"Código", paras:"párrafos", img1:"imagen", imgN:"imágenes",
     daily:"Reto del día", exam:"Cómo preparar el examen", examSub:"Test, desarrollo y comentario de imagen, paso a paso", mapOpen:"Desplegar todo", mapClose:"Plegar todo", mapTema:"Tema {n}", mapFicha:"📖 Leer la ficha", setHome:"Ajustes y ayuda", setHomeSub:"Idioma, instalar en el móvil, privacidad y cerrar sesión", enc:"Enciclopedia del deporte", encShort:"Enciclopedia", encSub:"Origen e historia de {n} deportes", encDay:"Deporte del día", encPh:"Busca un deporte", encN:"{n} deportes", encNone:"No hay ningún deporte con ese nombre", encRand:"🎲 Otro deporte al azar", encRandBtn:"Deporte al azar", encQue:"Qué es", encRandShort:"Al azar", fsLbl:"Tamaño de letra", fsDown:"Letra más pequeña", fsUp:"Letra más grande", encCourse:"En la asignatura", encRefs:"Fuentes", encGrow:"La enciclopedia crece por tandas: {n} de {t} deportes publicados.", encImg:"Imagen", tabHome:"Inicio", tabTemas:"Temas", tabVid:"Vídeos", tabEnc:"Enciclopedia", tabExam:"Examen", tabSet:"Ajustes", tabSearch:"Buscar", tabLine:"Línea", tabAtlas:"Atlas", tabPod:"Pódcast", tabEncS:"Deportes", lnTitle:"Línea del tiempo", lnSub:"Eras, deportes y hechos fechados de los temas publicados. Toca un hito para ver su ficha y su pregunta.", lnAll:"Todo", lnD:"Deporte", lnH:"Historia", lnZin:"Acercar", lnZout:"Alejar", lnVert:"Ver en vertical", lnHor:"Ver en horizontal", lnProg:"Preguntas respondidas: <b>{a}/{v}</b> · aciertos: <b>{o}</b>", lnEra:"Era", lnSrc:"Fuente", lnSlide:"diapositiva {n} del Tema {t}", lnTest:"Pon a prueba lo que sabes", lnPrev:"‹ Anterior", lnNext:"Siguiente ›", lnOk:"✓ Correcto · +{n} XP", lnOk0:"✓ Correcto", lnKo:"✗ No es esa. La respuesta correcta está marcada en azul.", lnYears:"≈ {n} años", lnBC:"a. C.", lnAD:"d. C.", pdTitle:"Pódcast", pdK:"Historiapp", pdH:"Pódcast", pdP:"Repasos de cada tema en forma de conversación", pdCont:"Seguir escuchando", pdEps:"Episodios", pdLeft:"quedan {m} min", pdPlaying:"Reproduciendo", pdFrom:"Desde Historiapp", pdNone:"Todavía no hay episodios publicados.", pdNote:"El reproductor sigue sonando aunque cambies de pantalla o bloquees el móvil.", wdTitle:"Palabra del día", wdCardSub:"Adivina términos de la asignatura de 5, 6 y 7 letras", wdCardSome:"{k} de {n} resueltas hoy; te quedan más", wdCardAll:"Hoy, {w} de {n} acertadas ✓", wdLen:"{n} letras", wdCardDone:"Resuelta en {n} intentos ✓", wdCardLost:"Hoy no ha salido; mañana habrá otra", wdIntro:"Adivina el término de la asignatura en seis intentos. Elige palabras de cinco, seis o siete letras y escríbelas sin tildes.", wdOk:"en su sitio", wdPr:"está, en otra posición", wdNo:"no está", wdEnter:"Enviar", wdDel:"Borrar", wdShort:"Faltan letras", wdWon:"Acertada en {n} intentos", wdLost:"La palabra era", wdNext:"Mañana habrá una palabra nueva.", achT:"Logros", achNew:"¡Logro desbloqueado!", achNewN:"¡Logros desbloqueados!", achOk:"Seguir", achSee:"Ver mis logros", loading:"Preparando la app…", lgNext:"Te faltan {n} XP para el nivel {l}", lgMax:"Has llegado al nivel máximo", lgStreak:"días de racha", lgLevels:"Niveles", glT:"Recompensas en los juegos", glNext:"Próxima recompensa:", glHint:"Cada nivel de Historiapp, del 2 al 100, abre una recompensa en uno de los juegos de la asignatura. Casi todas cambian el aspecto de la partida; las pocas que dan una ayuda solo valen contra la máquina.", glPlay:"Jugar a", glRw:["Apodo de arena","Emblema de laurel","Elegir anfiteatro","Emblema del rayo","Elegir rival","Emblema de creciente y estrellas","Yelmo de gala dorado","Munus de exhibición, tres combates seguidos","Emblema de la palma"], lgHere:"Estás aquí", lgHow:"Cómo ganar experiencia", lgTap:"Toca para ver logros y niveles",
@@ -926,11 +1025,11 @@ const I18N = {
     settings:"Settings", language:"Language", reset:"Log out and start again", resetConfirm:"Your language, XP, levels and progress for all units will be erased on this phone, and the app will go back to the start screen. Are you sure?", resetDone:"Logged out",
     badges:"Badges", badgeName:{fichas:"Reader",mapa:"Cartographer",cards:"Archaeologist's eye",glossary:"Scribe",timeline:"Chronicler",sources:"Source reader",match:"Dot-connector",myths:"Myth hunter",quiz:"Lightning"},
     badgeHow:"Complete each section of a unit to earn its badge.",
-    levelUp:"Level {n}!", lvOf:"Level {n} of {t}", tabCur:"Did you know?", curT:"Facts", curN:"{a} of {b} unlocked", curSub:"Every level you reach unlocks a fact from the history of sport, in chronological order.", curLock:"Level {n} · {x} XP", lvUpT:"Level {n}!", lvCur:"Fact unlocked", lvSrc:"Sources and image", lvImg:"Image", lvLocked:"Unlocks at level {n} ({x} XP)", lvHint:"Each level unlocks a fact from the history of sport. Tap a level you have reached to read it again.", lvPrev:"‹ Previous", lvNext:"Next ›", complete:"Completed",
+    levelUp:"Level {n}!", lvOf:"Level {n} of {t}", tabCur:"Did you know?", tabMore:"More", curT:"Facts", curN:"{a} of {b} unlocked", curSub:"Every level you reach unlocks a fact from the history of sport, in chronological order.", curLock:"Level {n} · {x} XP", lvUpT:"Level {n}!", lvCur:"Fact unlocked", lvSrc:"Sources and image", lvImg:"Image", lvLocked:"Unlocks at level {n} ({x} XP)", lvHint:"Each level unlocks a fact from the history of sport. Tap a level you have reached to read it again.", lvPrev:"‹ Previous", lvNext:"Next ›", complete:"Completed",
     levels:["Apprentice","Palaeolithic","Neolithic","Scribe","Pahlavan","Hoplite","Gladiator","Knight","Gentleman","Professor"],
     noVideos:"No videos for this unit yet.", vFeed:"Scroll mode", vFeedSub:"Swipe up and the videos play one after another, like TikTok or Reels", vTap:"Tap to turn the sound on", vNext:"Next video ›", vEnd:"That was the last video of this unit", vClose:"Back", vTestB:"Test", vMoreB:"Learn more", pListen:"▶ Listen", pResume:"▶ Resume", pPause:"❚❚ Pause", pDone:"✓ Listened", pLeft:"{m} min left", pMin:"{m} min", pBg:"It keeps playing if you switch the screen off or move to other sections of the app. On iPhone, install the app for best results.", pEsOnly:"This episode is in Spanish.", noPod:"No podcast for this unit yet.", pSpeed:"Speed", vMore:"Learn more", vTest:"Test what you have seen", vSeen:"✓ Watched", vNew:"Not watched", vAll:"All videos", vOk:"Correct. +{n} XP", vKo:"The right answer is marked", install:"Add Historiapp to your home screen: in Safari, tap Share and 'Add to Home Screen'; in Chrome, open the menu and 'Install app'.",
     privacy:"Your progress (XP, streaks, badges) is stored only on this phone and nobody else sees it. To keep it, install the app and always open it from its icon. The app counts anonymously which screens are visited, with no cookies or personal data, to improve the course.", version:"Content updated", offline:"Offline: showing saved data", loadError:"Could not load the content. Check your connection.",
-    author:"History of Sport · Sport Sciences degree · UCAM",
+    author:"History of Sport, Sport Sciences degree, UCAM",
     fichasSearch:"Search the sheets…", fichasEsOnly:"Some sheets of this unit are not yet available in English and are shown in Spanish.", practice:"Practise this section", slideText:"On the slide", refsL:"Sources", essayL:"For the essay",
     prevF:"Previous", nextF:"Next", secOnly:"Section {s}", allSec:"Whole unit", fichaIntro:"About this unit", secIntro:"Why this section", fichaXP:"Sheet read", noResults:"No results", fichasOf:"{n} sheets", codeL:"Code", paras:"paragraphs", img1:"image", imgN:"images",
     daily:"Daily challenge", exam:"How to prepare for the exam", examSub:"Multiple choice, essay and image commentary, step by step", mapOpen:"Expand all", mapClose:"Collapse all", mapTema:"Unit {n}", mapFicha:"📖 Read the study sheet", setHome:"Settings and help", setHomeSub:"Language, install on your phone, privacy and log out", enc:"Sports Encyclopedia", encShort:"Encyclopedia", encSub:"Origins and history of {n} sports", encDay:"Sport of the day", encPh:"Search for a sport", encN:"{n} sports", encNone:"No sport with that name", encRand:"🎲 Another random sport", encRandBtn:"Random sport", encQue:"What it is", encRandShort:"Random", fsLbl:"Text size", fsDown:"Smaller text", fsUp:"Larger text", encCourse:"In the course", encRefs:"Sources", encGrow:"The encyclopedia grows in batches: {n} of {t} sports published.", encImg:"Image", tabHome:"Home", tabTemas:"Units", tabVid:"Videos", tabEnc:"Encyclopedia", tabExam:"Exam", tabSet:"Settings", tabSearch:"Search", tabLine:"Timeline", tabAtlas:"Atlas", tabPod:"Podcast", tabEncS:"Sports", lnTitle:"Timeline", lnSub:"Eras, sports and dated events from the published units. Tap a milestone to open it and answer its question.", lnAll:"All", lnD:"Sport", lnH:"History", lnZin:"Zoom in", lnZout:"Zoom out", lnVert:"Vertical view", lnHor:"Horizontal view", lnProg:"Questions answered: <b>{a}/{v}</b> · correct: <b>{o}</b>", lnEra:"Era", lnSrc:"Source", lnSlide:"slide {n} of Unit {t}", lnTest:"Test yourself", lnPrev:"‹ Previous", lnNext:"Next ›", lnOk:"✓ Correct · +{n} XP", lnOk0:"✓ Correct", lnKo:"✗ Not that one. The correct answer is marked in blue.", lnYears:"≈ {n} years", lnBC:"BC", lnAD:"AD", pdTitle:"Podcast", pdK:"Historiapp", pdH:"Podcast", pdP:"Conversational reviews of each unit", pdCont:"Continue listening", pdEps:"Episodes", pdLeft:"{m} min left", pdPlaying:"Now playing", pdFrom:"From Historiapp", pdNone:"No episodes published yet.", pdNote:"The player keeps going when you change screen or lock your phone.", wdTitle:"Word of the day", wdCardSub:"Guess course terms of 5, 6 and 7 letters", wdCardSome:"{k} of {n} solved today; more to go", wdCardAll:"Today, {w} of {n} solved ✓", wdLen:"{n} letters", wdCardDone:"Solved in {n} tries ✓", wdCardLost:"Not today; there will be a new one tomorrow", wdIntro:"Guess the course term in six tries. Choose five, six or seven letters.", wdOk:"right place", wdPr:"in the word, wrong place", wdNo:"not in the word", wdEnter:"Enter", wdDel:"Delete", wdShort:"Not enough letters", wdWon:"Solved in {n} tries", wdLost:"The word was", wdNext:"There will be a new word tomorrow.", achT:"Achievements", achNew:"Achievement unlocked!", achNewN:"Achievements unlocked!", achOk:"Continue", achSee:"See my achievements", loading:"Getting the app ready…", lgNext:"{n} XP to go for level {l}", lgMax:"You have reached the top level", lgStreak:"day streak", lgLevels:"Levels", glT:"Rewards in the games", glNext:"Next reward:", glHint:"Every Historiapp level, from 2 to 100, unlocks a reward in one of the module's games. Most change the look of the game; the few that give some help only apply against the computer.", glPlay:"Play", glRw:["Arena nickname","Laurel emblem","Choose the amphitheatre","Thunderbolt emblem","Choose your opponent","Crescent and stars emblem","Golden parade helmet","Exhibition munus, three bouts in a row","Palm emblem"], lgHere:"You are here", lgHow:"How to earn experience", lgTap:"Tap to see achievements and levels",
@@ -1102,7 +1201,7 @@ function render(){
 function header(title,back,extra=""){
   return `<div class="top">${back?`<button class="back" id="hBack">‹</button>`:`<img src="icons/emblema_blanco.png" alt="" style="width:40px;height:40px;object-fit:contain">`}
     <div class="ttl${extra?" two":""}">${esc(title)}</div>${extra}<div class="xp" id="hXP"></div>
-    <button class="srch" id="hSearch" aria-label="${esc(t("settings"))}" title="${esc(t("settings"))}">⚙️</button></div>`;
+    <button class="srch" id="hSearch" aria-label="${esc(t("settings"))}" title="${esc(t("settings"))}">${ICO("gear",22)}</button></div>`;
 }
 function bindHeader(back){
   const b=document.getElementById("hBack"); if(b) b.onclick=back;
@@ -1110,7 +1209,7 @@ function bindHeader(back){
   const g=document.getElementById("hSearch"); if(g) g.onclick=()=>nav({name:"settings",from:S.view});
   renderXP();
 }
-function renderXP(){ const e=document.getElementById("hXP"); if(e) e.textContent=`${S.prog.xp} ${t("xp")} · ${t("level")} ${levelOf(S.prog.xp)+1}`; }
+function renderXP(){ const e=document.getElementById("hXP"); if(e) e.innerHTML=`<b>${t("level")} ${levelOf(S.prog.xp)+1}</b><span>${S.prog.xp} ${t("xp")}</span>`; }
 
 function renderGate(){
   app.innerHTML=`<div class="gate">
@@ -1131,11 +1230,52 @@ function setLang(l){ S.lang=l; try{localStorage.setItem("historiapp.lang",l)}cat
 
 function scrollTop0(){ const m=document.querySelector("#app main"); if(m) m.scrollTo(0,0); }
 function celebrate(){ try{ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return; const c=document.createElement("div"); c.className="confetti"; const col=["#004379","#EDAB00","#FBAE40","#002060","#7fb2e5"]; for(let i=0;i<26;i++){ const e=document.createElement("i"); e.style.left=(Math.random()*100)+"%"; e.style.background=col[i%col.length]; e.style.animationDelay=(Math.random()*.35)+"s"; e.style.transform="rotate("+(Math.random()*180)+"deg)"; c.appendChild(e); } document.body.appendChild(c); setTimeout(()=>c.remove(),2100); }catch(e){} }
-const TABS=[["home","🏠","tabHome"],["temas","📚","tabTemas"],["videos","▶️","tabVid"],["linea","🕰️","tabLine"],["pods","🎧","tabPod"],["search","🔎","tabSearch"],["enc","📖","tabEncS"],["cur","✨","tabCur"],["exam","🎓","tabExam"]];
+
+/* 03-12-2026 pulido Hallmark: iconos de línea en lugar de emojis en la portada, la cabecera y la barra inferior */
+const ICO=(()=>{ const sv=(p,w)=>`<svg class="ico" viewBox="0 0 24 24" width="${w||24}" height="${w||24}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${p}</svg>`;
+  const P={
+    home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+    temas:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/>',
+    videos:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/>',
+    pods:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
+    mas:'<circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/>',
+    linea:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    enc:'<path d="M12 6c-2-1.5-5-2-8-1.5V19c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5C17 4 14 4.5 12 6z"/><path d="M12 6v14.5"/>',
+    cur:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+    exam:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/>',
+    gear:'<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
+    sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/>',
+    test:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+    trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M10 17h4"/>',
+    games:'<rect x="2" y="7" width="20" height="10" rx="5"/><path d="M7 10v4M5 12h4M15.5 11h.01M18 13h.01"/>',
+    redo:'<path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/>',
+    columns:'<path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.7 9v9M14.3 9v9M19 9v9M3 21h18"/>',
+    phone:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',
+    flame:'<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 1.5 1 2.5 2 3 4 .5-3 0-5 0-7z"/>',
+    star:'<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/>',
+    medal:'<circle cx="12" cy="15" r="5"/><path d="M8.5 3h7l-2 7.5M10.5 10.5L8.5 3"/>',
+    lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'
+  };
+  const f=(k,w)=>sv(P[k]||"",w); return f; })();
+const MORE_TABS=[["linea","linea","tabLine"],["search","search","tabSearch"],["enc","enc","tabEncS"],["cur","cur","tabCur"],["exam","exam","tabExam"]];
+function openMas(){ let sh=document.getElementById("masSheet"); if(sh){ sh.remove(); return; }
+  sh=document.createElement("div"); sh.id="masSheet"; const cur=tabOf(S.view);
+  sh.innerHTML=`<div class="mas-bg"></div><div class="mas-in" role="dialog" aria-modal="true" aria-label="${esc(t("tabMore"))}">${MORE_TABS.map(([k,i,l])=>`<button data-k="${k}" class="${k===cur?"on":""}">${ICO(i)}<span>${esc(t(l))}</span></button>`).join("")}</div>`;
+  document.body.appendChild(sh);
+  const close=()=>{ sh.remove(); const m=document.querySelector('#tabbar [data-k="mas"]'); if(m) m.focus(); };
+  sh.querySelector(".mas-bg").onclick=close;
+  sh.addEventListener("keydown",e=>{ if(e.key==="Escape") close(); });
+  sh.querySelectorAll(".mas-in button").forEach(b=>b.onclick=()=>{ sh.remove(); nav({name:b.dataset.k}); });
+  const first=sh.querySelector(".mas-in button"); if(first) first.focus(); }
+Object.assign(I18N.es,{rhDays:"días de racha",rhBadges:"insignias",rhToday:"Para hoy",rhSee:"Ver tu reto"});
+Object.assign(I18N.en,{rhDays:"day streak",rhBadges:"badges",rhToday:"For today",rhSee:"See your challenge"});
+const TABS=[["home","home","tabHome"],["temas","temas","tabTemas"],["videos","videos","tabVid"],["pods","pods","tabPod"],["mas","mas","tabMore"]];
 function tabOf(v){ const n=(v||{}).name; if(n==="linea") return "linea"; if(n==="atlas") return "atlas"; if(n==="pods") return "pods"; if(n==="tema"||n==="mode"||n==="temas") return "temas"; if(n==="enc") return "enc"; if(n==="cur") return "cur"; if(n==="exam"||n==="simu") return "exam"; if(n==="search") return "search"; if(n==="settings"||n==="guia") return "settings"; return "home"; }
 function updateTabbar(){ let tb=document.getElementById("tabbar"); if(!tb){ tb=document.createElement("nav"); tb.id="tabbar"; document.body.appendChild(tb); }
-  const cur=tabOf(S.view); tb.innerHTML=TABS.map(([k,i,l])=>`<button data-k="${k}" class="${k===cur?"on":""}" aria-current="${k===cur?"page":"false"}"><span class="i">${i}</span>${esc(t(l))}</button>`).join("");
-  tb.querySelectorAll("button").forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(k==="videos"){ openMixFeed(); return; } nav(k==="settings"?{name:"settings",from:{name:"home"}}:{name:k}); }); }
+  const ms=document.getElementById("masSheet"); if(ms) ms.remove(); const c0=tabOf(S.view), cur=MORE_TABS.some(x=>x[0]===c0)?"mas":c0; tb.innerHTML=TABS.map(([k,i,l])=>`<button data-k="${k}" class="${k===cur?"on":""}" aria-current="${k===cur?"page":"false"}"${k==="mas"?' aria-haspopup="dialog"':""}><span class="i">${ICO(i)}</span>${esc(t(l))}</button>`).join("");
+  tb.querySelectorAll("button").forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(k==="mas"){ openMas(); return; } if(k==="videos"){ openMixFeed(); return; } nav(k==="settings"?{name:"settings",from:{name:"home"}}:{name:k}); }); }
 function rememberLast(v){ if(!v) return; if(v.name==="mode"||v.name==="tema"||(v.name==="enc"&&v.id)){ S.prog.last={name:v.name,num:v.num,mode:v.mode,f:v.f,id:v.id,sec:v.sec,at:Date.now()}; save(); } }
 function dayHash(k){ let h=7; for(const c of k) h=(h*31+c.charCodeAt(0))>>>0; return h; }
 async function getEfe(){ if(S.efe===undefined){ try{ S.efe=await fetch("data/efemerides.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null); }catch(e){ S.efe=null; } } return S.efe; }
@@ -1151,7 +1291,7 @@ async function fillTemaGrid(box,short){
         b.innerHTML=`<div class="ring">${ringSVG(temaPct(m.num))}</div><div class="tx"><small>${t("tema")} ${m.num}</small><b>${ttl}</b></div>`;
         b.onclick=()=>nav({name:"tema",num:m.num});
         if(!S.temaCache[m.num]) setTimeout(()=>{ if(!b.isConnected) return; getTema(m.num).then(()=>{ const r=b.querySelector(".ring"); if(r) r.innerHTML=ringSVG(temaPct(m.num)); }).catch(()=>{}); },1500+m.num*700);
-      } else { b.className="tcard locked"; b.innerHTML=`<div class="big">${m.num}</div><div class="lk" aria-label="${esc(t("soon"))}">🔒</div><div class="tx"><small>${t("tema")} ${m.num} · ${t("soon")}</small><b>${ttl}</b></div>`; b.onclick=()=>toast(t("locked"),2200); }
+      } else { b.className="tcard locked"; b.innerHTML=`<div class="big">${m.num}</div><div class="lk" role="img" aria-label="${esc(t("soon"))}">${ICO("lock",18)}</div><div class="tx"><small>${t("tema")} ${m.num}, ${t("soon").toLowerCase()}</small><b>${ttl}</b></div>`; b.onclick=()=>toast(t("locked"),2200); }
       box.appendChild(b); }
   }catch(e){ box.innerHTML=`<div class="empty">${t("loadError")}</div>`; }
 }
@@ -1160,49 +1300,52 @@ async function renderHome(){
   const lvl=levelOf(S.prog.xp), nextXP=LEVEL_XP[lvl+1]||LEVEL_XP[lvl], prevXP=LEVEL_XP[lvl];
   const pct=LEVEL_XP[lvl+1]?Math.round((S.prog.xp-prevXP)/(nextXP-prevXP)*100):100;
   const nb=Object.keys(S.prog.badges||{}).length;
-  app.innerHTML=header("Historiapp",false)+`<main>
-    <div class="strip" id="stripBtn" role="button" tabindex="0" aria-label="${esc(t("lgTap"))}"><span class="st" title="${esc(t("days"))}">🔥 ${S.prog.streak}</span><span class="st">⭐ ${S.prog.xp}</span><span class="st">🏅 ${nb}</span>
-      <div class="lv"><b>${t("lvOf",{n:lvl+1,t:LEVEL_XP.length})}</b><div class="bar"><i style="width:${pct}%"></i></div></div></div>
-    <div class="section-title">${t("hoy")}</div>
+  app.innerHTML=header("Historiapp",false)+`<main class="rhome">
+    <section class="rh-hero" id="rhHero"></section>
+    <div class="rh-stats" id="stripBtn" role="button" tabindex="0" aria-label="${esc(t("lgTap"))}">
+      <div class="rh-n"><b>${S.prog.streak}</b><span>${t("rhDays")}</span></div><div class="rh-n"><b>${S.prog.xp}</b><span>${t("xp")}</span></div><div class="rh-n"><b>${nb}</b><span>${t("rhBadges")}</span></div>
+      <div class="rh-lv"><span class="bar"><i style="width:${pct}%"></i></span><span>${t("lvOf",{n:lvl+1,t:LEVEL_XP.length})}</span></div></div>
+    <h2 class="rh-h">${t("rhToday")}</h2>
+    <div class="rh-list" id="rhList"></div>
     <div class="hoy" id="hoy"></div>
-    <div class="section-title">${t("temasT")}</div>
+    <h2 class="rh-h">${t("temasT")}</h2>
     <div class="tgrid" id="tgrid"></div>
     <button class="tema" id="allT" style="justify-content:center;font-weight:700;color:var(--tp)">${t("allTemas")}</button>
     <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:10px">${t("author")}</p></main>`;
   bindHeader();
   document.getElementById("stripBtn").onclick=()=>nav({name:"logros",back:{name:"home"}});
-  const hoy=document.getElementById("hoy");
+  const hoy=document.getElementById("hoy"), lst=document.getElementById("rhList"); { const tp=document.querySelector("#app .top"); if(tp) tp.classList.add("rh"); }
   /* 12-11-2026: clase de repaso «Del clan a la arena»; el acceso solo aparece en las franjas de clase de CRS y después desaparece */
   { const CRS=[["2026-11-12T16:15:00+01:00","2026-11-12T18:35:00+01:00"],["2026-11-13T10:15:00+01:00","2026-11-13T14:35:00+01:00"]], n=Date.now();   // franjas de clase en que se ve la tarjeta
     if(CRS.some(w=>n>=Date.parse(w[0])&&n<=Date.parse(w[1]))){ const en=document.documentElement.lang==="en"; const cb=document.createElement("button"); cb.className="card reto"; cb.style.cssText="border:2px solid #EDAB00;box-shadow:0 0 18px rgba(237,171,0,.45)";
-      cb.innerHTML=`<div class="ic" aria-hidden="true">🏛️</div><div class="tx"><small>${en?"Review class":"Clase de repaso"}</small><b>${en?"From the Clan to the Arena":"Del clan a la arena"}</b><span>${en?"Only today, during class":"Solo hoy, durante la clase"}</span></div><div class="xp">${en?"Play":"Jugar"}</div>`;
-      cb.onclick=()=>{ location.href="repaso/jugar.html"; }; hoy.appendChild(cb); } }
+      cb.innerHTML=`<div class="ic">${ICO("columns",28)}</div><div class="tx"><b>${en?"From the Clan to the Arena":"Del clan a la arena"}</b><span>${en?"Review class, only today, during class":"Clase de repaso, solo hoy durante la clase"}</span></div><div class="xp">${en?"Play":"Jugar"}</div>`;
+      cb.onclick=()=>{ location.href="repaso/jugar.html"; }; lst.appendChild(cb); } }
   /* 15-11-2026: clase de repaso en pantalla para 1.º Inglés (temas 1-3): el móvil es el mando; la tarjeta solo se ve en la franja de clase */
   { const EN1=[["2026-11-16T13:40:00+01:00","2026-11-16T15:20:00+01:00"]], n=Date.now();
     if(EN1.some(w=>n>=Date.parse(w[0])&&n<=Date.parse(w[1]))){ const en=document.documentElement.lang!=="es"; const cb=document.createElement("button"); cb.className="card reto"; cb.style.cssText="border:2px solid #EDAB00;box-shadow:0 0 18px rgba(237,171,0,.45)";
-      cb.innerHTML=`<div class="ic" aria-hidden="true">📱</div><div class="tx"><small>${en?"Review class":"Clase de repaso"}</small><b>${en?"Topics 1-3 · Join the game":"Temas 1-3 · Entra en la partida"}</b><span>${en?"Only today, during class":"Solo hoy, durante la clase"}</span></div><div class="xp">${en?"Play":"Jugar"}</div>`;
-      cb.onclick=()=>{ location.href="repaso/mando.html"; }; hoy.appendChild(cb); } }
+      cb.innerHTML=`<div class="ic">${ICO("phone",28)}</div><div class="tx"><b>${en?"Topics 1-3: join the game":"Temas 1-3: entra en la partida"}</b><span>${en?"Review class, only today, during class":"Clase de repaso, solo hoy durante la clase"}</span></div><div class="xp">${en?"Play":"Jugar"}</div>`;
+      cb.onclick=()=>{ location.href="repaso/mando.html"; }; lst.appendChild(cb); } }
   const d=S.prog.daily||{}; const done=d.date===todayKey()&&d.done;
-  const rc=document.createElement("button"); rc.className="card reto";
-  rc.innerHTML=`<div class="ic" aria-hidden="true">${done?"✅":"☀️"}</div><div class="tx"><small>${t("dailyCard")}</small><b>${done?t("dailyScore",{a:d.correct,b:d.total}):t("dailyStart")}</b><span>${done?t("dailyBack"):t("dailySub")}</span></div><div class="xp">${done?"✓":"×2 XP"}</div>`;
-  rc.onclick=()=>nav({name:"daily"}); hoy.appendChild(rc);
+  { const hero=document.getElementById("rhHero");
+    hero.innerHTML=`<img class="rh-wm" src="icons/emblema_blanco.png" alt="" aria-hidden="true"><h1>${t("dailyCard")}</h1><p>${done?esc(t("dailyScore",{a:d.correct,b:d.total}))+". "+t("dailyBack"):t("dailySub")}</p><div class="rh-act"><button class="rh-cta" id="rhCta">${done?t("rhSee"):t("dailyStart")}</button>${done?"":`<span class="rh-x2">×2 XP</span>`}</div>`;
+    document.getElementById("rhCta").onclick=()=>nav({name:"daily"}); }
   /* 20-11-2026: simulacro de test, petición de los alumnos; segunda tarjeta de «Hoy», tras el reto del día */
   { const hs=S.prog.simuHist||[], last=hs[hs.length-1]; const sc=document.createElement("button"); sc.className="card reto";
-    sc.innerHTML=`<div class="ic" aria-hidden="true">📝</div><div class="tx"><small>${t("smCardS")}</small><b>${t("smCardB")}</b><span>${t("smCardSub")}</span></div><div class="xp">${last?smNota(last.nota):"›"}</div>`;
-    sc.onclick=()=>nav({name:"simu",back:{name:"home"}}); hoy.appendChild(sc); }
-  rkHomeCard(hoy);
-  { const gc=document.createElement("button"); gc.className="card reto gbtn"; gc.innerHTML=`<div class="ic" aria-hidden="true">🎮</div><div class="tx"><small>${t("gamesT")}</small><b>${t("gamesCard")}</b><span>${t("gamesSub")}</span></div><div class="xp">${t("gamesN",{n:GAMES.length})}</div>`; gc.onclick=()=>nav({name:"juegos"}); hoy.appendChild(gc); }
+    sc.innerHTML=`<div class="ic">${ICO("test",28)}</div><div class="tx"><b>${t("smCardS")}</b><span>${t("smCardSub")}</span></div><div class="xp">${last?smNota(last.nota):"›"}</div>`;
+    sc.onclick=()=>nav({name:"simu",back:{name:"home"}}); lst.appendChild(sc); }
+  rkHomeCard(lst);
+  { const gc=document.createElement("button"); gc.className="card reto gbtn"; gc.innerHTML=`<div class="ic">${ICO("games",28)}</div><div class="tx"><b>${t("gamesCard")}</b><span>${t("gamesSub")}</span></div><div class="xp">${t("gamesN",{n:GAMES.length})}</div>`; gc.onclick=()=>nav({name:"juegos"}); lst.appendChild(gc); }
   /* 19-10-2026: repaso de fallos, cuarto botón grande de la portada, siempre a la vista (petición de Alex) */
   { const it=rpAllF(), due=rpDueF().length, tot=it.length, nx=it.reduce((a,x)=>Math.min(a,x.due),Infinity), fil=rpSel()&&Object.keys(rpLoad().items).length>0;
     const rb=document.createElement("button"); rb.className="card reto rpc";
     const b=due?(due===1?t("rpDue1"):t("rpDue",{n:due})):tot?t("rpNone"):fil?t("rpNoneSel"):t("rpZero"), sp=due?t("rpDueSub"):tot?t("rpNext",{n:tot,d:rpWhen(nx)}):fil?t("rpNoneSelSub"):t("rpZeroSub");
-    rb.innerHTML=`<div class="ic" aria-hidden="true">🔁</div><div class="tx"><small>${t("rpCard")}${rpSel()?" · "+esc(rpSelTxt()):""}</small><b>${b}</b><span>${esc(sp)}</span></div><div class="xp">${tot?(due||tot):"›"}</div>`;
-    rb.onclick=()=>nav({name:"repaso"}); hoy.appendChild(rb); }
+    rb.innerHTML=`<div class="ic">${ICO("redo",28)}</div><div class="tx"><b>${t("rpCard")}</b><span>${b}${rpSel()?" ("+esc(rpSelTxt())+")":""}. ${esc(sp)}</span></div><div class="xp">${tot?(due||tot):"›"}</div>`;
+    rb.onclick=()=>nav({name:"repaso"}); lst.appendChild(rb); }
   const slot=c=>{ const x=document.createElement("div"); x.className="card "+c; x.style.display="none"; hoy.appendChild(x); return x; };
-  const sDep=slot("dep"), sEfe=slot("efe"), sWd=slot("wdc");
+  const sDep=slot("dep"), sEfe=slot("efe"), sWd=(()=>{ const x=document.createElement("div"); x.className="card wdc"; x.style.display="none"; lst.appendChild(x); return x; })();
   (async()=>{ try{ const Ws=[]; for(const L of WD_LENS){ const X=await wdToday(L); if(X) Ws.push({L,X,st:wdState(X,L)}); } if(!Ws.length) return; const W=Ws[0].X, st=Ws[0].st; sWd.setAttribute("role","button");
     const nDone=Ws.filter(x=>x.st.done).length, nWon=Ws.filter(x=>x.st.won).length;
-    sWd.innerHTML=`<div class="wd-mini">${[...(st.done?W.w:"?????")].map((c,i)=>`<i class="${st.done?(st.won?"ok":"no"):""}">${st.done?c:""}</i>`).join("")}</div><div class="tx"><small>🔤 ${t("wdTitle")}</small><b>${Ws.length===1?(st.done?(st.won?t("wdCardDone",{n:st.g.length}):t("wdCardLost")):t("wdCardSub")):(!nDone?t("wdCardSub"):nDone===Ws.length?t("wdCardAll",{w:nWon,n:Ws.length}):t("wdCardSome",{k:nDone,n:Ws.length}))}</b></div><div class="go">›</div>`;
+    sWd.innerHTML=`<div class="wd-mini">${[...(st.done?W.w:"?????")].map((c,i)=>`<i class="${st.done?(st.won?"ok":"no"):""}">${st.done?c:""}</i>`).join("")}</div><div class="tx"><b>${t("wdTitle")}</b><span>${Ws.length===1?(st.done?(st.won?t("wdCardDone",{n:st.g.length}):t("wdCardLost")):t("wdCardSub")):(!nDone?t("wdCardSub"):nDone===Ws.length?t("wdCardAll",{w:nWon,n:Ws.length}):t("wdCardSome",{k:nDone,n:Ws.length}))}</span></div><div class="go">›</div>`;
     sWd.onclick=()=>nav({name:"palabra",back:{name:"home"},len:(Ws.find(x=>!x.st.done)||Ws[0]).L}); sWd.style.display=""; }catch(_){} })();
   fillTemaGrid(document.getElementById("tgrid"),true); document.getElementById("allT").onclick=()=>nav({name:"temas"});
   // continuar
@@ -1217,13 +1360,13 @@ async function renderHome(){
   try{ let e=null; const ch=load("historiapp.encHoy",null); if(ch&&ch.d===todayKey()) e=ch.e; else { await homeWait(900); const D=await getEnc(); const E=D.entries; if(E.length){ const x=encDaily(E); e={id:x.id,name:x.name,cuando:x.cuando,img:x.img&&x.img.src?{src:x.img.src}:null}; try{ localStorage.setItem("historiapp.encHoy",JSON.stringify({d:todayKey(),e})); }catch(_){} } }
     if(e&&document.getElementById("hoy")===hoy){ const c=sDep; c.setAttribute("role","button");
     if(e.img&&e.img.src) c.style.backgroundImage=`url('${e.img.src}')`;
-    c.innerHTML=`<div class="ov"></div><small>🏅 ${t("encCard")}</small><b>${esc(L(e.name))}</b><span class="w">${esc(String(L(e.cuando)).replace(/\*+/g,""))}</span>`; c.style.display="";
+    c.innerHTML=`<div class="ov"></div><small>${t("encCard")}</small><b>${esc(L(e.name))}</b><span class="w">${esc(String(L(e.cuando)).replace(/\*+/g,""))}</span>`; c.style.display="";
     c.onclick=()=>nav({name:"enc",id:e.id,back:{name:"home"}});
     } }catch(e){}
   // tal día como hoy
   try{ const k=mmdd(new Date()); let f=null; const ch=load("historiapp.efeHoy",null); if(ch&&ch.d===k) f=ch.f; else { await homeWait(300); const F=await getEfe(); f=F&&F[k]||null; if(f) try{ localStorage.setItem("historiapp.efeHoy",JSON.stringify({d:k,f})); }catch(_){} }
     if(f&&document.getElementById("hoy")===hoy){ const c=sEfe; c.setAttribute("role","button");
-    c.innerHTML=`<small>📅 ${t("efeCard")}</small><div class="yr">${esc(String(f.year||""))}</div><div class="dd">${esc(fmtDay(k))}</div><div class="tx">${md(L(f))}</div>`;
+    c.innerHTML=`<small>${t("efeCard")}</small><div class="yr">${esc(String(f.year||""))}</div><div class="dd">${esc(fmtDay(k))}</div><div class="tx">${md(L(f))}</div>`;
     c.onclick=()=>nav({name:"efe"}); c.style.display=""; } }catch(e){}
 
 }
@@ -1289,7 +1432,7 @@ async function renderTema(num){
   bindHeader(()=>nav({name:"home"}));
   let tema; try{ tema=await getTema(num); }catch(e){ app.querySelector("main").innerHTML=`<div class="empty">${t("loadError")}</div>`; return; }
   const main=app.querySelector("main");
-  main.innerHTML=`<div class="card" style="padding:14px 16px"><div style="font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em">${esc(L(tema.unit))}</div><h2 style="font-size:20px;margin-top:4px">${esc(L(tema.title))}</h2>
+  main.innerHTML=`<div class="card" style="padding:14px 16px"><div style="font-size:13px;color:var(--muted);font-weight:700">${esc(L(tema.unit))}</div><h2 style="font-size:20px;margin-top:4px">${esc(L(tema.title))}</h2>
     ${tema.intro&&LL(tema.intro).length?`<details style="margin-top:10px"><summary style="font-size:13px;font-weight:700;color:var(--tp);cursor:pointer">${t("fichaIntro")}</summary><div style="font-size:14px;line-height:1.55;margin-top:8px">${LL(tema.intro).map(p=>`<p style="margin-bottom:8px">${md(p)}</p>`).join("")}</div></details>`:""}</div>
     <div class="grid" id="modes"></div>
     <div class="section-title">${t("badges")}</div><div class="badges" id="bd"></div>
@@ -1840,7 +1983,7 @@ setTimeout(rkSync,4000);
 function rkErrMsg(e){ return t("rkErr."+(["alias","veto","ocupado","grupo","nombre","red"].includes(e)?e:"otro")); }
 function rkHomeCard(hoy){
   const r=rkGet(), c=document.createElement("button"); c.className="card reto rkc";
-  c.innerHTML=`<div class="ic" aria-hidden="true">🏆</div><div class="tx"><small>${t("rkCard")}</small><b>${r?esc(r.alias):t("rkJoinT")}</b><span id="rkcSub">${r?(r.retirado?t("rkRetired"):t("rkLoading")):t("rkJoinSub")}</span></div><div class="xp">›</div>`;
+  c.innerHTML=`<div class="ic">${ICO("trophy",28)}</div><div class="tx"><b>${t("rkCard")}</b><span id="rkcSub">${r?(r.retirado?t("rkRetired"):t("rkLoading")):t("rkJoinSub")}</span></div><div class="xp">›</div>`;
   c.onclick=()=>nav({name:"ranking",back:{name:"home"}}); hoy.appendChild(c);
   if(r&&!r.retirado) rkFetch().then(d=>{ const e=document.getElementById("rkcSub"); if(!e||!d||!d.ok) return; e.textContent=d.sem.yo?t("rkPos",{p:d.sem.yo.p,n:d.sem.n}):t("rkNoPts"); }).catch(()=>{ const e=document.getElementById("rkcSub"); if(e) e.textContent=""; });
 }
@@ -2641,7 +2784,7 @@ async function renderExam(){
     ${s.consejos?`<ul class="xtips">${s.consejos.map(c=>`<li>${md(c).replace(/<em>/g,"<b>").replace(/<\/em>/g,"</b>")}</li>`).join("")}</ul>`:""}
   </div></details>`;
   app.querySelector("main").innerHTML=`<div class="card" style="padding:14px 16px"><h2 style="font-size:20px">${esc(G.title)}</h2><p style="font-size:14.5px;line-height:1.55;margin-top:6px">${md(G.lead)}</p></div>
-    <div class="hoy"><button class="card reto" id="xSimu"><div class="ic" aria-hidden="true">📝</div><div class="tx"><small>${t("smCardS")}</small><b>${t("smCardB")}</b><span>${t("smCardSub")}</span></div><div class="xp">›</div></button></div>
+    <div class="hoy"><button class="card reto" id="xSimu"><div class="ic">${ICO("test",28)}</div><div class="tx"><b>${t("smCardS")}</b><span>${t("smCardSub")}</span></div><div class="xp">›</div></button></div>
     ${G.secciones.map(sec).join("")}
     <div class="card xcheck"><div class="section-title" style="margin:0 0 4px">${esc(G.check.h)}</div>${G.check.items.map((it,i)=>`<label><input type="checkbox" data-i="${i}" ${ck[i]?"checked":""}><span>${esc(it)}</span></label>`).join("")}</div>`;
   document.getElementById("xSimu").onclick=()=>nav({name:"simu",back:{name:"exam"}});
