@@ -91,6 +91,13 @@
     "es": "Incas",
     "en": "Incas"
    }
+  },
+  {
+   "id": "med",
+   "name": {
+    "es": "Europa medieval",
+    "en": "Medieval Europe"
+   }
   }
  ],
  "eras": [
@@ -916,6 +923,36 @@
    "f": {
     "es": "h. 1438-1533",
     "en": "c. 1438-1533"
+   },
+   "inter": 0
+  },
+  {
+   "tema": 7,
+   "civ": "med",
+   "from": 476,
+   "to": 1000,
+   "n": {
+    "es": "Alta Edad Media",
+    "en": "Early Middle Ages"
+   },
+   "f": {
+    "es": "Siglos V-X",
+    "en": "5th-10th centuries"
+   },
+   "inter": 0
+  },
+  {
+   "tema": 7,
+   "civ": "med",
+   "from": 1000,
+   "to": 1453,
+   "n": {
+    "es": "Baja Edad Media",
+    "en": "Late Middle Ages"
+   },
+   "f": {
+    "es": "Siglos XI-XV",
+    "en": "11th-15th centuries"
    },
    "inter": 0
   }
@@ -5624,6 +5661,567 @@
     ]
    },
    "s": "Calvo Calvo (2015); Garcilaso de la Vega (1976)"
+  },
+  {
+   "id": "med-395",
+   "tema": 7,
+   "civ": "med",
+   "k": "h",
+   "y": 395,
+   "sl": 2,
+   "es": {
+    "d": "395 d. C.",
+    "t": "Teodosio reparte el Imperio",
+    "x": "Los mapas muestran el cambio político del periodo. Del Imperio que Teodosio repartió entre sus dos hijos en 395 d. C. (mapa superior) solo sobrevivió la mitad oriental, mientras que la occidental se fragmentó en reinos germánicos. Hacia el año 1000 (mapa inferior), Europa era ya un mosaico de reinos, como Francia, el Sacro Imperio o los reinos cristianos hispánicos, en los que se fueron configurando los futuros Estados modernos. Las guerras de conquista entre ellos fueron frecuentes y, junto a ellas, se extendieron la diplomacia y las alianzas.",
+    "q": "¿Qué parte del Imperio que Teodosio repartió en 395 sobrevivió a la Edad Media?",
+    "o": [
+     "La mitad oriental",
+     "La mitad occidental",
+     "Las dos mitades, ya reunidas",
+     "Ninguna de las dos"
+    ]
+   },
+   "en": {
+    "d": "AD 395",
+    "t": "Theodosius divides the Empire",
+    "x": "The maps show the political change of the period. Of the Empire that Theodosius divided between his two sons in AD 395 (upper map), only the eastern half survived, while the western half broke up into Germanic kingdoms. By the year 1000 (lower map), Europe was already a mosaic of kingdoms, such as France, the Holy Roman Empire or the Christian kingdoms of Iberia, in which the future modern states gradually took shape. Wars of conquest between them were frequent and, alongside them, diplomacy and alliances spread.",
+    "q": "Which part of the Empire that Theodosius divided in 395 survived into the Middle Ages?",
+    "o": [
+     "The eastern half",
+     "The western half",
+     "Both halves, reunited",
+     "Neither of them"
+    ]
+   },
+   "s": "McClelland (2007)"
+  },
+  {
+   "id": "med-476",
+   "tema": 7,
+   "civ": "med",
+   "k": "h",
+   "y": 476,
+   "sl": 2,
+   "es": {
+    "d": "476 d. C.",
+    "t": "Cae el Imperio romano de Occidente",
+    "x": "La Edad Media ocupa diez siglos de la historia europea, desde la caída del Imperio romano de Occidente en 476 d. C. hasta la toma de Constantinopla, capital del Imperio bizantino, por los turcos en 1453 d. C. El nombre se lo dieron los humanistas del Renacimiento, que la veían como una época intermedia entre la Antigüedad y su propio tiempo, y suele dividirse en Alta Edad Media (siglos V-X) y Baja Edad Media (siglos XI-XV).",
+    "q": "¿Qué dos acontecimientos marcan el principio y el final de la Edad Media?",
+    "o": [
+     "La caída de Roma (476) y la toma de Constantinopla (1453)",
+     "La división del Imperio (395) y la Peste Negra (1348)",
+     "Las invasiones vikingas y el descubrimiento de América",
+     "La coronación de Carlomagno y la caída de Granada"
+    ]
+   },
+   "en": {
+    "d": "AD 476",
+    "t": "The Western Roman Empire falls",
+    "x": "The Middle Ages span ten centuries of European history, from the fall of the Western Roman Empire in AD 476 to the capture of Constantinople, capital of the Byzantine Empire, by the Turks in AD 1453. The name was coined by the Renaissance humanists, who saw the period as an age in between Antiquity and their own time, and it is usually divided into the Early Middle Ages (5th-10th centuries) and the Late Middle Ages (11th-15th centuries).",
+    "q": "Which two events mark the beginning and the end of the Middle Ages?",
+    "o": [
+     "The fall of Rome (476) and the capture of Constantinople (1453)",
+     "The division of the Empire (395) and the Black Death (1348)",
+     "The Viking invasions and the discovery of America",
+     "Charlemagne's coronation and the fall of Granada"
+    ]
+   },
+   "s": "McClelland (2007)"
+  },
+  {
+   "id": "med-feudal",
+   "tema": 7,
+   "civ": "med",
+   "k": "h",
+   "y": 850,
+   "sl": 4,
+   "es": {
+    "d": "Siglos IX-X",
+    "t": "Ataques vikingos y feudalismo",
+    "x": "Las invasiones germánicas acabaron con las estructuras del Imperio romano y abrieron siglos de inseguridad, agravada entre los siglos IX y X por los ataques vikingos. Los reyes y los grandes señores repartieron tierras (feudos) a cambio de servicio militar y fidelidad, y los campesinos quedaron bajo la protección y la autoridad de un señor. Este sistema de vínculos personales se conoce como feudalismo.",
+    "q": "¿Qué se recibía a cambio de servicio militar y fidelidad en el feudalismo?",
+    "o": [
+     "Tierras, los feudos",
+     "Un sueldo en monedas de oro",
+     "El derecho a celebrar torneos",
+     "La exención de pagar al rey"
+    ]
+   },
+   "en": {
+    "d": "9th-10th centuries",
+    "t": "Viking raids and feudalism",
+    "x": "The Germanic invasions brought down the structures of the Roman Empire and opened centuries of insecurity, made worse in the 9th and 10th centuries by Viking raids. Kings and great lords granted lands (fiefs) in exchange for military service and loyalty, and peasants came under the protection and authority of a lord. This system of personal bonds is known as feudalism.",
+    "q": "What was received in exchange for military service and loyalty under feudalism?",
+    "o": [
+     "Lands, the fiefs",
+     "A wage in gold coins",
+     "The right to hold tournaments",
+     "Exemption from paying the king"
+    ]
+   },
+   "s": "Salvador Alonso (2006)"
+  },
+  {
+   "id": "med-clermont",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1130,
+   "sl": 16,
+   "es": {
+    "d": "1130",
+    "t": "Clermont condena los torneos",
+    "x": "Torneos de primera etapa o «a melé». Entre los siglos XI e inicios del XIII. Destacaban por una ausencia total de reglas y por el uso de armas reales. Recreaban las condiciones de la batalla. Solían celebrarse en campo abierto previo acuerdo de dos ejércitos. Dada la brutalidad de estos eventos, la Iglesia los condenó desde el concilio de Clermont (1130), bajo el papa Inocencio II, y llegó a negar la sepultura cristiana a quien muriera en ellos.",
+    "q": "¿Por qué condenó la Iglesia los torneos desde el concilio de Clermont?",
+    "o": [
+     "Por la brutalidad de los torneos «a melé»",
+     "Porque se celebraban en días de fiesta",
+     "Porque en ellos participaban mujeres",
+     "Porque se apostaba dinero en ellos"
+    ]
+   },
+   "en": {
+    "d": "1130",
+    "t": "Clermont condemns tournaments",
+    "x": "First-stage or ‘mêlée’ tournaments. From the 11th to the early 13th century. They were marked by a complete absence of rules and by the use of real weapons. They recreated the conditions of battle and were usually held in open country by prior agreement between two armies. Given the brutality of these events, the Church condemned them from the Council of Clermont (1130), under Pope Innocent II, and went as far as to deny Christian burial to those who died in them.",
+    "q": "Why did the Church condemn tournaments from the Council of Clermont onwards?",
+    "o": [
+     "Because of the brutality of mêlée tournaments",
+     "Because they were held on feast days",
+     "Because women took part in them",
+     "Because money was wagered on them"
+    ]
+   },
+   "s": "Bubczyk (2021); Harney (2021); Mondschein (2021)"
+  },
+  {
+   "id": "med-partidas",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1265,
+   "sl": 13,
+   "es": {
+    "d": "1265",
+    "t": "Las Siete Partidas",
+    "x": "En España, el estatus jurídico de la caballería estuvo definido por las Siete Partidas (1265 d. C.) del rey Alfonso X «el Sabio». En este documento se establecen los requisitos, obligaciones y límites de la caballería castellana: Cualidades. Además de tener una montura, el caballero debe ser fuerte, valiente, resistente y de linaje noble desde los bisabuelos. Virtudes. Debe tener buenas costumbres, maña y lealtad. Incompatibilidades. El rango de caballero no podía comprarse o venderse. Si un caballero apostaba sus armas o su caballo en algún juego de azar, podía ser expulsado del cuerpo de caballería.",
+    "q": "Según las Siete Partidas, ¿qué podía costarle a un caballero apostar sus armas o su caballo?",
+    "o": [
+     "La expulsión del cuerpo de caballería",
+     "Una multa de cien maravedíes",
+     "La prohibición de justar un año",
+     "La pérdida de su feudo"
+    ]
+   },
+   "en": {
+    "d": "1265",
+    "t": "The Siete Partidas",
+    "x": "In Spain, the legal status of chivalry was defined by the Siete Partidas (AD 1265) of King Alfonso X ‘the Wise’. This document sets out the requirements, obligations and limits of Castilian chivalry: Qualities. Besides owning a mount, the knight must be strong, brave, resilient and of noble lineage back to his great-grandparents. Virtues. He must have good manners, skill and loyalty. Incompatibilities. The rank of knight could not be bought or sold. If a knight wagered his weapons or his horse in a game of chance, he could be expelled from the order of knighthood.",
+    "q": "According to the Siete Partidas, what could betting his weapons or his horse cost a knight?",
+    "o": [
+     "Expulsion from the order of knighthood",
+     "A fine of one hundred maravedís",
+     "A one-year ban on jousting",
+     "The loss of his fief"
+    ]
+   },
+   "s": "Gearhart (2021); Hernando Garicochea (2004); Sánchez Saus (2015)"
+  },
+  {
+   "id": "med-cantigas",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1270,
+   "sl": 31,
+   "es": {
+    "d": "H. 1270-1282",
+    "t": "Las Cantigas y «ferir la pelota»",
+    "x": "La imagen ilustra la cantiga 42. En ella aparece un joven sujetando un palo mientras otro se dispone a lanzarle una pelota de pequeñas dimensiones, y a la derecha otros jóvenes esperan con los brazos en alto para recibir otra pelota en el aire. Todos son varones, como indican la túnica corta y las calzas, y la propia cantiga cuenta la historia de unos mozos que iban a jugar a la pelota delante de una iglesia. Se desconocen las reglas exactas de este juego, que recuerda al béisbol actual. No obstante, se puede deducir de esta escena y de otros testimonios que los juegos de pelota seguían estando muy presentes en la Edad Media y que los practicaban jóvenes de toda condición social.",
+    "q": "¿Qué deja ver la cantiga 42 sobre los juegos de pelota medievales?",
+    "o": [
+     "Que seguían presentes y los jugaban jóvenes",
+     "Que solo los jugaban los clérigos",
+     "Que estaban prohibidos en Castilla",
+     "Que se jugaban siempre a caballo"
+    ]
+   },
+   "en": {
+    "d": "c. 1270-1282",
+    "t": "The Cantigas and ‘ferir la pelota’",
+    "x": "The image illustrates cantiga 42. It shows a young man holding a stick while another prepares to throw him a small ball, and on the right other young men wait with their arms raised to catch another ball in the air. All of them are male, as the short tunic and hose show, and the cantiga itself tells the story of some youths who went to play ball in front of a church. The exact rules of this game, which recalls modern baseball, are unknown. Nevertheless, this scene and other testimonies suggest that ball games were still very much present in the Middle Ages and that they were played by young people of every social condition.",
+    "q": "What does cantiga 42 show about medieval ball games?",
+    "o": [
+     "That they were still common among young people",
+     "That only clerics played them",
+     "That they were banned in Castile",
+     "That they were always played on horseback"
+    ]
+   },
+   "s": "Rodrigo-Estevan (2007); Salvador Alonso (2006)"
+  },
+  {
+   "id": "med-libro",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1283,
+   "sl": 35,
+   "es": {
+    "d": "1283",
+    "t": "Libro de los juegos de Alfonso X",
+    "x": "Mientras que en algunas cortes europeas como la francesa el ajedrez fue prohibido, en otras como la castellana fue potenciado. Especialmente conocido es el interés de Alfonso X «el Sabio» por esta actividad, publicando en 1283 el Libro de Los Juegos de Ajedrez Dados y Tablas, donde dedica 60 de sus 97 páginas a la historia, normas y problemas del ajedrez. Tal era la pasión del rey por este juego que obligaba a los nobles a su servicio a practicar el juego para mejorar la estrategia en batalla.",
+    "q": "¿Por qué obligaba Alfonso X a sus nobles a jugar al ajedrez?",
+    "o": [
+     "Para mejorar su estrategia en batalla",
+     "Para recaudar las apuestas de la corte",
+     "Para alejarlos del juego de dados",
+     "Para preparar los torneos"
+    ]
+   },
+   "en": {
+    "d": "1283",
+    "t": "Book of Games of Alfonso X",
+    "x": "While in some European courts, such as the French, chess was banned, in others, such as the Castilian, it was encouraged. Particularly well known is the interest of Alfonso X ‘the Wise’ in this activity: in 1283 he published the Libro de los juegos de ajedrez, dados y tablas (Book of Chess, Dice and Tables), in which he devotes 60 of its 97 pages to the history, rules and problems of chess. Such was the king's passion for the game that he obliged the nobles in his service to play it in order to improve their strategy in battle.",
+    "q": "Why did Alfonso X oblige his nobles to play chess?",
+    "o": [
+     "To improve their strategy in battle",
+     "To collect the wagers of the court",
+     "To keep them away from dice",
+     "To prepare for tournaments"
+    ]
+   },
+   "s": "Constable (2007); Martínez Sáez (2022)"
+  },
+  {
+   "id": "med-luisx",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1316,
+   "sl": 33,
+   "es": {
+    "d": "1316",
+    "t": "Luis X y el jeu de paume",
+    "x": "Nobleza. Los nobles se aficionaron rápidamente a este deporte. Había normas como cambiarse de camisa en caso de sudar o parar el partido si algún jugador mostraba fatiga. Según la tradición, en 1316 el rey Luis X de Francia falleció después de un partido de jeu de paume por beber una gran cantidad de vino frío.",
+    "q": "Según la tradición, ¿qué le ocurrió a Luis X de Francia en 1316?",
+    "o": [
+     "Murió tras jugar y beber mucho vino frío",
+     "Prohibió el juego en todo su reino",
+     "Ganó el primer torneo de paume",
+     "Fundó la primera pista cubierta"
+    ]
+   },
+   "en": {
+    "d": "1316",
+    "t": "Louis X and jeu de paume",
+    "x": "Nobility. The nobles quickly took to this sport. There were rules such as changing one's shirt after sweating or stopping the match if a player showed fatigue. According to tradition, in 1316 King Louis X of France died after a game of jeu de paume from drinking a large quantity of cold wine.",
+    "q": "According to tradition, what happened to Louis X of France in 1316?",
+    "o": [
+     "He died after playing and drinking much cold wine",
+     "He banned the game throughout his kingdom",
+     "He won the first paume tournament",
+     "He founded the first covered court"
+    ]
+   },
+   "s": "Classen (2019); Gillmeister (2017); Salvador Alonso (2006)"
+  },
+  {
+   "id": "med-banda",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1330,
+   "sl": 19,
+   "es": {
+    "d": "H. 1330",
+    "t": "Reglas de la justa de Alfonso XI",
+    "x": "En las justas de tipo cortés se desarrollaba una competición que podía durar de sol a sol, con un sistema de puntuación concreto. Las primeras reglas escritas son las de la Orden de la Banda de Alfonso XI (hacia 1330). Cada combate solía ser a tres o cinco lanzas, y cada golpe sumaba o restaba lanzas según una tabla fija (ver diapositiva siguiente).",
+    "q": "¿Qué contaba el sistema de puntuación de las justas corteses?",
+    "o": [
+     "Las lanzas, que se sumaban o restaban",
+     "Los caballos derribados en la liza",
+     "El tiempo que duraba cada combate",
+     "Las heridas causadas al rival"
+    ]
+   },
+   "en": {
+    "d": "c. 1330",
+    "t": "Alfonso XI’s jousting rules",
+    "x": "Courtly jousts were contests that could last from sunrise to sunset, with a specific scoring system. The first written rules are those of the Order of the Band of Alfonso XI (c. 1330). Each bout was usually run over three or five lances, and each blow added or subtracted lances according to a fixed table (see next slide).",
+    "q": "What did the scoring system of courtly jousts count?",
+    "o": [
+     "Lances, which were added or subtracted",
+     "The horses brought down in the lists",
+     "The time each bout lasted",
+     "The wounds inflicted on the opponent"
+    ]
+   },
+   "s": "Fallows (2021b); Llorente et al. (2014)"
+  },
+  {
+   "id": "med-peste",
+   "tema": 7,
+   "civ": "med",
+   "k": "h",
+   "y": 1348,
+   "sl": 4,
+   "es": {
+    "d": "1348",
+    "t": "La Peste Negra",
+    "x": "En el siglo XIV, la Peste Negra (1348 d. C.) acabó con buena parte de la población y desató conflictos sociales y económicos, de los que Europa tardó un siglo en recuperarse.",
+    "q": "¿Cuánto tardó Europa en recuperarse de los conflictos que siguieron a la Peste Negra?",
+    "o": [
+     "Un siglo",
+     "Una década",
+     "Tres siglos",
+     "Nunca se recuperó"
+    ]
+   },
+   "en": {
+    "d": "1348",
+    "t": "The Black Death",
+    "x": "In the 14th century the Black Death (AD 1348) killed a large part of the population and unleashed social conflicts as well as economic ones, from which Europe took a century to recover.",
+    "q": "How long did Europe take to recover from the conflicts that followed the Black Death?",
+    "o": [
+     "A century",
+     "A decade",
+     "Three centuries",
+     "It never recovered"
+    ]
+   },
+   "s": "Salvador Alonso (2006)"
+  },
+  {
+   "id": "med-paris",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1397,
+   "sl": 33,
+   "es": {
+    "d": "1397",
+    "t": "París prohíbe la pelota a los trabajadores",
+    "x": "Trabajadores. El preboste de París (el responsable del gobierno de la ciudad) prohibió en 1397 d. C. que los trabajadores dejaran el trabajo en días laborables para jugar al jeu de paume.",
+    "q": "¿Qué prohibió el preboste de París en 1397?",
+    "o": [
+     "Dejar el trabajo para jugar al jeu de paume",
+     "Jugar a la soule dentro de la ciudad",
+     "Celebrar torneos en días laborables",
+     "Apostar en las partidas de ajedrez"
+    ]
+   },
+   "en": {
+    "d": "1397",
+    "t": "Paris bans ball games for workers",
+    "x": "Workers. In AD 1397 the provost of Paris (the official in charge of governing the city) forbade workers to leave their work on working days to play jeu de paume.",
+    "q": "What did the provost of Paris forbid in 1397?",
+    "o": [
+     "Leaving work to play jeu de paume",
+     "Playing soule inside the city",
+     "Holding tournaments on working days",
+     "Betting on games of chess"
+    ]
+   },
+   "s": "Classen (2019); Gillmeister (2017); Salvador Alonso (2006)"
+  },
+  {
+   "id": "med-paso",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1434,
+   "sl": 22,
+   "es": {
+    "d": "1434",
+    "t": "El Paso Honroso",
+    "x": "El paso de armas se realizaba por razones de cortejo. Un caballero realizaba un juramento o voto a una dama según el cual no regresaría a ella hasta no haber vencido a un número determinado de caballeros. A veces el número de rivales que debía derrotar era fijado por la propia dama. El más célebre fue el Paso Honroso de 1434, en el que Suero de Quiñones defendió durante un mes el puente de Hospital de Órbigo (León) junto a nueve compañeros.",
+    "q": "¿Qué hizo Suero de Quiñones en el Paso Honroso de 1434?",
+    "o": [
+     "Defender un puente durante un mes",
+     "Ganar la primera justa con tela",
+     "Escribir un manual de esgrima",
+     "Prohibir los rieptos en León"
+    ]
+   },
+   "en": {
+    "d": "1434",
+    "t": "The Paso Honroso",
+    "x": "The pas d'armes was undertaken for reasons of courtship. A knight made an oath or vow to a lady not to return to her until he had defeated a set number of knights. Sometimes the number of opponents he had to defeat was set by the lady herself. The most famous was the Paso Honroso of 1434, in which Suero de Quiñones held the bridge at Hospital de Órbigo (León) for a month together with nine companions.",
+    "q": "What did Suero de Quiñones do in the Paso Honroso of 1434?",
+    "o": [
+     "Hold a bridge for a month",
+     "Win the first joust with a tilt",
+     "Write a fencing manual",
+     "Ban rieptos in León"
+    ]
+   },
+   "s": "Barber y Barker (1989); Harney (2021); Navas Almohalla (2026)"
+  },
+  {
+   "id": "med-1453",
+   "tema": 7,
+   "civ": "med",
+   "k": "h",
+   "y": 1453,
+   "sl": 2,
+   "es": {
+    "d": "1453",
+    "t": "Los turcos toman Constantinopla",
+    "x": "La Edad Media ocupa diez siglos de la historia europea, desde la caída del Imperio romano de Occidente en 476 d. C. hasta la toma de Constantinopla, capital del Imperio bizantino, por los turcos en 1453 d. C. El nombre se lo dieron los humanistas del Renacimiento, que la veían como una época intermedia entre la Antigüedad y su propio tiempo, y suele dividirse en Alta Edad Media (siglos V-X) y Baja Edad Media (siglos XI-XV).",
+    "q": "¿De qué imperio era capital Constantinopla cuando la tomaron los turcos?",
+    "o": [
+     "Del Imperio bizantino",
+     "Del Sacro Imperio",
+     "Del Imperio carolingio",
+     "Del Imperio otomano"
+    ]
+   },
+   "en": {
+    "d": "1453",
+    "t": "The Turks take Constantinople",
+    "x": "The Middle Ages span ten centuries of European history, from the fall of the Western Roman Empire in AD 476 to the capture of Constantinople, capital of the Byzantine Empire, by the Turks in AD 1453. The name was coined by the Renaissance humanists, who saw the period as an age in between Antiquity and their own time, and it is usually divided into the Early Middle Ages (5th-10th centuries) and the Late Middle Ages (11th-15th centuries).",
+    "q": "Of which empire was Constantinople the capital when the Turks took it?",
+    "o": [
+     "The Byzantine Empire",
+     "The Holy Roman Empire",
+     "The Carolingian Empire",
+     "The Ottoman Empire"
+    ]
+   },
+   "s": "McClelland (2007)"
+  },
+  {
+   "id": "med-rene",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1460,
+   "sl": 17,
+   "es": {
+    "d": "H. 1460",
+    "t": "René d’Anjou recopila las normas",
+    "x": "Las normas de los torneos fueron recopiladas por René d’Anjou hacia 1460. Las principales eran: No herir a un rival con la punta del arma. No pelear fuera de filas, por la espalda o varios caballeros contra uno solo. No herir la montura del rival. Golpear únicamente en el rostro y en el torso.",
+    "q": "¿Cuál de estas era una norma de los torneos corteses?",
+    "o": [
+     "No herir la montura del rival",
+     "Golpear solo en las piernas",
+     "Combatir con armas de hierro",
+     "Atacar en grupo al más fuerte"
+    ]
+   },
+   "en": {
+    "d": "c. 1460",
+    "t": "René of Anjou compiles the rules",
+    "x": "The rules of tournaments were compiled by René of Anjou around 1460. The main ones were: Not to wound an opponent with the point of the weapon. Not to fight out of line, from behind, or several knights against a single one. Not to wound the opponent's mount. To strike only at the face and the torso.",
+    "q": "Which of these was a rule of courtly tournaments?",
+    "o": [
+     "Not to wound the opponent's mount",
+     "To strike only at the legs",
+     "To fight with iron weapons",
+     "To attack the strongest in a group"
+    ]
+   },
+   "s": "Barber y Barker (1989); Cripps-Day (1918); Guttmann (2004); Levitt (2021)"
+  },
+  {
+   "id": "med-tiptoft",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1466,
+   "sl": 20,
+   "es": {
+    "d": "1466",
+    "t": "Las ordenanzas de Tiptoft",
+    "x": "En las ordenanzas inglesas de John Tiptoft, romper la lanza en el cuerpo del rival sumaba una lanza, en el yelmo dos, y derribar o desarmar al rival tres. Romper la lanza en la silla o golpear la tela restaba lanzas, y herir al caballo dejaba sin premio.",
+    "q": "En las ordenanzas de Tiptoft, ¿qué jugada sumaba más lanzas?",
+    "o": [
+     "Derribar o desarmar al rival",
+     "Romper la lanza en el yelmo",
+     "Romper la lanza en el cuerpo",
+     "Golpear la tela del rival"
+    ]
+   },
+   "en": {
+    "d": "1466",
+    "t": "Tiptoft's ordinances",
+    "x": "In John Tiptoft's English ordinances, breaking the lance on the opponent's body added one lance, on the helm two, and unhorsing or disarming the opponent three. Breaking the lance on the saddle or striking the tilt deducted lances, and striking the horse meant losing the prize.",
+    "q": "In Tiptoft's ordinances, which action added the most lances?",
+    "o": [
+     "Unhorsing or disarming the opponent",
+     "Breaking the lance on the helm",
+     "Breaking the lance on the body",
+     "Striking the opponent's tilt"
+    ]
+   },
+   "s": "Barber y Barker (1989); Cripps-Day (1918); Fallows (2021b)"
+  },
+  {
+   "id": "med-talhoffer",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1467,
+   "sl": 25,
+   "es": {
+    "d": "1467",
+    "t": "El manual de Talhoffer",
+    "x": "Fueron comunes los tratados teóricos que detallaban los principales movimientos y técnicas del ringen, destacando los escritos por Hans Talhoffer, Ott Jud y Jud Lew (siglo XV). Existió una modalidad llamada rossfechten o ringen montado a caballo.",
+    "q": "¿Qué era el rossfechten?",
+    "o": [
+     "El ringen montado a caballo",
+     "Una lucha suiza con cinturones",
+     "Un juego de pelota alemán",
+     "La esgrima con espada y broquel"
+    ]
+   },
+   "en": {
+    "d": "1467",
+    "t": "Talhoffer's manual",
+    "x": "Theoretical treatises detailing the main moves and techniques of ringen were common, notably those written by Hans Talhoffer, Ott Jud and Jud Lew (15th century). There was a variant called rossfechten or mounted ringen.",
+    "q": "What was rossfechten?",
+    "o": [
+     "Ringen on horseback",
+     "A Swiss wrestling with belts",
+     "A German ball game",
+     "Fencing with sword and buckler"
+    ]
+   },
+   "s": "Jaquet y Walczak (2015); Levitt (2021); McClelland (2007)"
+  },
+  {
+   "id": "med-toledo",
+   "tema": 7,
+   "civ": "med",
+   "k": "d",
+   "y": 1480,
+   "sl": 23,
+   "es": {
+    "d": "1480",
+    "t": "Las Cortes de Toledo prohíben los rieptos",
+    "x": "Los duelos judiciales fueron cayendo en desuso a finales de la Edad Media, a medida que los reyes reservaron la justicia a sus propios tribunales. En Castilla, los Reyes Católicos prohibieron los rieptos y desafíos en las Cortes de Toledo de 1480.",
+    "q": "¿Por qué cayeron en desuso los duelos judiciales al final de la Edad Media?",
+    "o": [
+     "Los reyes reservaron la justicia a sus tribunales",
+     "La Iglesia excomulgó a los duelistas",
+     "Ya no quedaban caballeros armados",
+     "Las armas de fuego los hicieron inútiles"
+    ]
+   },
+   "en": {
+    "d": "1480",
+    "t": "The Cortes of Toledo ban rieptos",
+    "x": "Judicial duels gradually fell into disuse at the end of the Middle Ages, as kings reserved justice for their own courts. In Castile the Catholic Monarchs banned rieptos and challenges at the Cortes of Toledo of 1480.",
+    "q": "Why did judicial duels fall into disuse at the end of the Middle Ages?",
+    "o": [
+     "Kings reserved justice for their own courts",
+     "The Church excommunicated duellists",
+     "There were no armed knights left",
+     "Firearms made them useless"
+    ]
+   },
+   "s": "Bermejo Cabrero (1999); Gearhart (2021); Whitbread (2013)"
   }
  ]
 }

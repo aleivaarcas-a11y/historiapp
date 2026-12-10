@@ -26,7 +26,16 @@
     "From the late nineteenth century the style lost ground in the rest of England and became almost entirely confined to its home region and Northumbria (Hill, 2025, pp. 70-71). Historians regard it as a tradition with real roots, which combined entertainment with the expression of local loyalties, unlike other Cumbrian practices presented as ancestral without being so (Vamplew, 2021, p. 182). The Grasmere Sports, which have included it since their first edition in 1850, are its great event, and the association stages more than fifty meetings each season at village fêtes and agricultural shows in northern England and the Scottish Borders, with an outfit of embroidered trunks that is rewarded in its own contests (Cumberland and Westmorland Wrestling Association, n.d.; Hill, 2025, pp. 75, 78, 81). Women had no classes at Grasmere until 2003 (Hill, 2025, p. 79)."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 7,
+    "f": "lucha-libre-de-cumberland-y-westmorland",
+    "t": {
+     "es": "Lucha libre de Cumberland y Westmorland",
+     "en": "Cumberland and Westmorland wrestling"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/lucha-de-cumberland-y-westmorland.jpg",
    "pie": {
@@ -82,7 +91,16 @@
     "Baxter founded the Scottish Wrestling Bond because he felt that the Scottish amateur wrestling association discouraged *backhold* in favour of the Olympic styles, and since then the style has worked as a mark of national identity against its English twin (Hill, 2025, pp. 71-72). The *kilt*, which is not compulsory although it is regarded as part of the tradition, makes that identity visible in the rings of the Highland games (Hill, 2025, p. 77). Regular competitors number no more than a few hundred, spread over some ten annual tournaments, and cross-border competition has declined as the Scottish calendar has grown (Hill, 2025, pp. 72, 81). Unlike the English association, the Scottish body allows mixed bouts, and the first Scottish women's championship was held at the Ceres games in 2006 (Hill, 2025, pp. 79-80)."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 7,
+    "f": "scottish-backhold",
+    "t": {
+     "es": "Scottish Backhold",
+     "en": "Scottish Backhold"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/scottish-backhold.jpg",
    "pie": {
@@ -132,7 +150,16 @@
     "*Ringen* as an art of the nobility was eclipsed in the seventeenth century, when the Baroque courtly ideal drew the upper classes away from wrestling, which lived on among the common people and gave rise to various traditional wrestling styles (Fernández Truan, n.d., p. 756). Its decline ran parallel to that of fencing, which in the same period moved from the strength of the two-handed sword to the agility and finesse of the rapier, in keeping with the transformation of aristocratic culture (Guttmann, 2004, p. 57). The fifteenth- and sixteenth-century manuals have today become the basis for the groups that reconstruct historical European martial arts from their images and texts, without any living tradition linking them to the past (Fernández Truan, n.d., p. 544)."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 7,
+    "f": "ringen",
+    "t": {
+     "es": "Ringen",
+     "en": "Ringen"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/ringen.jpg",
    "pie": {
@@ -301,6 +328,38 @@
      "es": "Deporte: un concepto vivo",
      "en": "Sport: a living concept"
     }
+   },
+   {
+    "num": 7,
+    "f": "los-torneos",
+    "t": {
+     "es": "Los torneos",
+     "en": "Tournaments"
+    }
+   },
+   {
+    "num": 7,
+    "f": "los-torneos-corteses",
+    "t": {
+     "es": "Los torneos (corteses)",
+     "en": "Tournaments (courtly)"
+    }
+   },
+   {
+    "num": 7,
+    "f": "las-justas",
+    "t": {
+     "es": "Las justas",
+     "en": "Jousts"
+    }
+   },
+   {
+    "num": 7,
+    "f": "la-puntuacion-de-la-justa",
+    "t": {
+     "es": "La puntuación de la justa",
+     "en": "Scoring the joust"
+    }
    }
   ],
   "img": {
@@ -408,7 +467,16 @@
     "In the eighteenth century, when the cane game had disappeared, the courts turned to less dangerous equestrian exercises such as the ring or the *alcancías*, and Jovellanos listed ring tilting among the old exercises that the riding societies (*maestranzas*) should revive to occupy the nobility (Fernández Fuster & Fernández Truan, n.d., p. 18; Hernández Vázquez, n.d., p. 12). The practice outlived the end of chivalric culture as a popular game in many Spanish localities, where in some places it is called *correr cintas* because a coloured ribbon is tied to the ring (Fernández Fuster & Fernández Truan, n.d., p. 19). Outside Spain the ring game remains very much alive in the Dutch province of Zeeland (Renson, 1999, p. 413)."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 7,
+    "f": "pruebas-de-habilidad-hipica-en-los-torne",
+    "t": {
+     "es": "Pruebas de habilidad hípica en los torneos",
+     "en": "Tests of horsemanship in tournaments"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/carrera-de-sortija.jpg",
    "pie": {

@@ -90,6 +90,22 @@
      "es": "Huarachico",
      "en": "Huarachico"
     }
+   },
+   {
+    "num": 7,
+    "f": "hubo-educacion-fisica-en-la-edad-media",
+    "t": {
+     "es": "¿Hubo educación física en la Edad Media?",
+     "en": "Physical education in the Middle Ages?"
+    }
+   },
+   {
+    "num": 7,
+    "f": "la-mujer-y-el-ejercicio-fisico",
+    "t": {
+     "es": "La mujer y el ejercicio físico",
+     "en": "Women and physical exercise"
+    }
    }
   ],
   "img": {
@@ -639,6 +655,14 @@
      "es": "Caso de estudio",
      "en": "Case study"
     }
+   },
+   {
+    "num": 7,
+    "f": "hubo-educacion-fisica-en-la-edad-media",
+    "t": {
+     "es": "¿Hubo educación física en la Edad Media?",
+     "en": "Physical education in the Middle Ages?"
+    }
    }
   ],
   "img": {
@@ -690,7 +714,16 @@
     "For a long time the wager was the social framework of these contests, and in the nineteenth century *aizkolaris* were identified by their village or farmstead more than by their own names (Gobierno Vasco, n.d.-a). The wagers of the 1950s drew some fifteen thousand spectators, and over time betting contests came to coexist with championships regulated by federations (Gobierno Vasco, n.d.-a; Etxepare Euskal Institutua, n.d.). Some twenty disciplines are officially recognised today, some of them within international federations, and women and young people have taken up disciplines that were traditionally male and bound up with the identity of the Basque rural world (Etxepare Euskal Institutua, n.d.)."
    ]
   },
-  "tema": [],
+  "tema": [
+   {
+    "num": 7,
+    "f": "hubo-educacion-fisica-en-la-edad-media",
+    "t": {
+     "es": "¿Hubo educación física en la Edad Media?",
+     "en": "Physical education in the Middle Ages?"
+    }
+   }
+  ],
   "img": {
    "src": "img/enc/deporte-rural-vasco.jpg",
    "pie": {

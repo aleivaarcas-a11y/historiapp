@@ -1,0 +1,1521 @@
+{
+ "tesis": {
+  "es": "En la Edad Media europea la actividad física perdió el peso que había tenido en Roma, frenada por una mentalidad religiosa que valoraba el cultivo del espíritu, y se repartió según los tres órdenes de la sociedad, de modo que los caballeros hicieron del torneo, la justa, el paso de armas y el duelo su formación y su espectáculo, cada vez más reglamentados, mientras clérigos, campesinos y jóvenes jugaron a la pelota, lucharon en las ferias y celebraron sus fiestas.",
+  "en": "In medieval Europe physical activity lost the weight it had held in Rome, held back by a religious mentality that valued the cultivation of the spirit, and it was distributed according to the three orders of society, so that knights made the tournament, the joust, the pas d'armes and the duel their training and their spectacle, increasingly regulated, while the clergy, peasants and young people played ball games, wrestled at fairs and celebrated their festivals."
+ },
+ "ramas": [
+  {
+   "code": "7.1",
+   "t": {
+    "es": "Introducción histórica",
+    "en": "Historical introduction"
+   },
+   "idea": {
+    "es": "Durante diez siglos Europa pasó de la caída de Roma a un mosaico de reinos feudales y cristianos, con una Iglesia muy poderosa, una economía basada en la tierra y, en la Baja Edad Media, ciudades, burguesía y crisis.",
+    "en": "Over ten centuries Europe passed from the fall of Rome to a mosaic of feudal and Christian kingdoms, with a very powerful Church, an economy based on land and, in the Late Middle Ages, towns, a bourgeoisie and crisis."
+   },
+   "nodos": [
+    {
+     "t": {
+      "es": "Diez siglos entre dos caídas",
+      "en": "Ten centuries between two falls"
+     },
+     "d": {
+      "es": "La Edad Media va de la caída de Roma en Occidente (476) a la toma de Constantinopla (1453) y se divide en Alta y Baja Edad Media.",
+      "en": "The Middle Ages run from the fall of Rome in the West (AD 476) to the capture of Constantinople (AD 1453) and are divided into the Early and the Late Middle Ages."
+     },
+     "f": "s2",
+     "fs": [
+      "s38"
+     ],
+     "sec": "7.1",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "La Edad Media ocupa diez siglos de la historia europea, desde la caída del Imperio romano de Occidente en 476 d. C. hasta la toma de Constantinopla por los turcos en 1453 d. C., y suele dividirse en Alta Edad Media (siglos V-X) y Baja Edad Media (siglos XI-XV)."
+       },
+       {
+        "k": "concepto",
+        "v": "El nombre se lo dieron los humanistas del Renacimiento, que la veían como una época intermedia entre la Antigüedad y su propio tiempo."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Del Imperio que Teodosio repartió entre sus dos hijos en 395 d. C. solo sobrevivió la mitad oriental, y hacia el año 1000 Europa era ya un mosaico de reinos, como Francia, el Sacro Imperio o los reinos cristianos hispánicos, en los que se fueron configurando los futuros Estados modernos."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "The Middle Ages span ten centuries of European history, from the fall of the Western Roman Empire in AD 476 to the capture of Constantinople by the Turks in AD 1453, and they are usually divided into the Early Middle Ages (5th-10th centuries) and the Late Middle Ages (11th-15th centuries)."
+       },
+       {
+        "k": "concepto",
+        "v": "The name was coined by the Renaissance humanists, who saw the period as an age in between Antiquity and their own time."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Of the Empire that Theodosius divided between his two sons in AD 395, only the eastern half survived, and by the year 1000 Europe was already a mosaic of kingdoms, such as France, the Holy Roman Empire or the Christian kingdoms of Iberia, in which the future modern states gradually took shape."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Feudos, señores y órdenes",
+      "en": "Fiefs, lords and orders"
+     },
+     "d": {
+      "es": "Tras las invasiones, el poder se organizó en vínculos personales de tierra a cambio de servicio militar y fidelidad, en una sociedad estamental y rural.",
+      "en": "After the invasions, power was organised through personal bonds of land in exchange for military service and loyalty, in a rural society of orders."
+     },
+     "f": "s4",
+     "fs": [
+      "s5"
+     ],
+     "sec": "7.1",
+     "x": {
+      "es": [
+       {
+        "k": "ejemplo",
+        "v": "Las invasiones germánicas acabaron con las estructuras del Imperio romano y abrieron siglos de inseguridad, agravada entre los siglos IX y X por los ataques vikingos."
+       },
+       {
+        "k": "concepto",
+        "v": "Los reyes y los grandes señores repartieron tierras (feudos) a cambio de servicio militar y fidelidad, y los campesinos quedaron bajo la protección y la autoridad de un señor. Este sistema de vínculos personales se conoce como feudalismo."
+       },
+       {
+        "k": "concepto",
+        "v": "La economía era rural y de subsistencia, de modo que la riqueza y el poder dependían de la posesión de la tierra."
+       }
+      ],
+      "en": [
+       {
+        "k": "ejemplo",
+        "v": "The Germanic invasions brought down the structures of the Roman Empire and opened centuries of insecurity, made worse in the 9th and 10th centuries by Viking raids."
+       },
+       {
+        "k": "concepto",
+        "v": "Kings and great lords granted lands (fiefs) in exchange for military service and loyalty, and peasants came under the protection and authority of a lord. This system of personal bonds is known as feudalism."
+       },
+       {
+        "k": "concepto",
+        "v": "The economy was rural and geared to subsistence, so wealth and power depended on the ownership of land."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Iglesia, ciudades y crisis",
+      "en": "Church, towns and crisis"
+     },
+     "d": {
+      "es": "La Iglesia dominó la mentalidad de la época, y en la Baja Edad Media crecieron la población y las ciudades hasta la sacudida de la Peste Negra.",
+      "en": "The Church dominated the mentality of the age, and in the Late Middle Ages population and towns grew until the shock of the Black Death."
+     },
+     "f": "s4",
+     "fs": [
+      "s2",
+      "s38"
+     ],
+     "sec": "7.1",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "La Iglesia se convirtió en la institución más poderosa del continente, ya que controlaba la enseñanza, los libros y el calendario de fiestas, y de ahí salió una mentalidad religiosa que impregnó la vida diaria hasta el Humanismo renacentista."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Acabadas las invasiones, la mayor seguridad y las mejoras agrícolas trajeron un aumento demográfico, y en las ciudades, que recuperaron el comercio y la artesanía, apareció la burguesía, que vivía de esas actividades y no de la tierra."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En el siglo XIV, la Peste Negra (1348 d. C.) acabó con buena parte de la población y desató conflictos sociales y económicos, de los que Europa tardó un siglo en recuperarse."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "The Church became the most powerful institution on the continent, since it controlled teaching, books and the calendar of festivals, and from this arose a religious mentality that pervaded daily life until Renaissance Humanism."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Once the invasions were over, greater security and improvements in farming brought a population increase, and in the towns, which revived trade and crafts, the bourgeoisie appeared, living from those activities rather than from the land."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In the 14th century the Black Death (AD 1348) killed a large part of the population and unleashed social and economic conflicts, from which Europe took a century to recover."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "t": {
+    "es": "El deporte en la Edad Media",
+    "en": "Sport in the Middle Ages"
+   },
+   "idea": {
+    "es": "Frente a Roma, el deporte organizado y los espectáculos decayeron, el cuerpo quedó subordinado al alma y la práctica física se repartió entre los tres órdenes, con la fiesta popular como gran refugio y la caballería como única educación física.",
+    "en": "Compared with Rome, organised sport and spectacles declined, the body was subordinated to the soul and physical practice was shared out among the three orders, with the popular festival as its great refuge and chivalry as the only physical education."
+   },
+   "nodos": [
+    {
+     "t": {
+      "es": "El declive del espectáculo",
+      "en": "The decline of spectacle"
+     },
+     "d": {
+      "es": "Las fuentes son escasas, y muestran un fuerte descenso de los espectáculos y de la actividad físico-deportiva organizada respecto a Roma.",
+      "en": "Sources are scarce, and they show a sharp decline in spectacles and in organised physical and sporting activity compared with Rome."
+     },
+     "f": "s6",
+     "fs": [],
+     "sec": "7.2",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Hay poca información sobre el deporte medieval debido a la escasez de fuentes."
+       },
+       {
+        "k": "concepto",
+        "v": "Respecto al Imperio romano, se produjo un fuerte descenso de los espectáculos y de la actividad físico-deportiva organizada, en parte por la crítica de los autores cristianos al carácter violento, pagano y exhibicionista del deporte romano."
+       },
+       {
+        "k": "concepto",
+        "v": "Pesaron también la idea extendida de que el tiempo debía emplearse en el «cultivo del espíritu» en lugar de en juegos y diversiones vacías, y la dureza de las condiciones de vida, con escaso tiempo libre."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "There is little information on medieval sport owing to the scarcity of sources."
+       },
+       {
+        "k": "concepto",
+        "v": "Compared with the Roman Empire, there was a sharp decline in spectacles and in organised physical and sporting activity, partly because of the criticism by Christian authors of the violent, pagan and exhibitionist character of Roman sport."
+       },
+       {
+        "k": "concepto",
+        "v": "Also weighing on it were the widespread idea that time should be devoted to the ‘cultivation of the spirit’ rather than to empty games and amusements, and the harshness of living conditions, with little free time."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El cuerpo, vestido del alma",
+      "en": "The body, garment of the soul"
+     },
+     "d": {
+      "es": "El cuerpo pasó a verse como una carga al servicio de un alma que había que salvar, una idea que duró hasta el Humanismo.",
+      "en": "The body came to be seen as a burden in the service of a soul that had to be saved, an idea that lasted until Humanism."
+     },
+     "f": "s6",
+     "fs": [],
+     "sec": "7.2",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Apareció un nuevo concepto del cuerpo entendido como una carga que servía para portar un alma que necesita ser salvada, el «abominable vestido del alma» en palabras del papa Gregorio Magno."
+       },
+       {
+        "k": "concepto",
+        "v": "Esta concepción convivió con la exaltación del cuerpo de Cristo y de los santos, y no se modificó hasta la llegada del Humanismo renacentista."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "A new conception of the body appeared, understood as a burden that served to carry a soul in need of salvation, the ‘abominable garment of the soul’ in the words of Pope Gregory the Great."
+       },
+       {
+        "k": "concepto",
+        "v": "This conception coexisted with the exaltation of the body of Christ and of the saints, and it did not change until the arrival of Renaissance Humanism."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Una práctica para cada orden",
+      "en": "One practice for each order"
+     },
+     "d": {
+      "es": "Cada uno de los tres órdenes de la sociedad medieval tuvo su propia práctica física.",
+      "en": "Each of the three orders of medieval society had its own physical practice."
+     },
+     "f": "s7",
+     "fs": [
+      "s32",
+      "s34"
+     ],
+     "sec": "7.2",
+     "x": {
+      "es": [
+       {
+        "k": "ejemplo",
+        "v": "Los que combaten (bellatores). Los caballeros se reservaron como prerrogativa los deportes militares y ecuestres, como torneos, justas y caza, y dejaron la pelota a los otros dos órdenes."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los que rezan (oratores). Los clérigos jugaron a juegos de pelota sin contacto dentro de los claustros y los monasterios, la pelota a mano que está en el origen del jeu de paume."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los que trabajan (laboratores). Los campesinos y los jóvenes en general jugaron a la pelota con dureza, en campo abierto y en sus fiestas, como en la soule."
+       }
+      ],
+      "en": [
+       {
+        "k": "ejemplo",
+        "v": "Those who fight (bellatores). Knights kept military and equestrian sports, such as tournaments, jousts and hunting, for themselves as a prerogative and left ball games to the other two orders."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Those who pray (oratores). The clergy played non-contact ball games inside cloisters and monasteries, the handball that lies at the origin of jeu de paume."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Those who work (laboratores). Peasants and young people in general played rough ball games, in open country and at their festivals, as in soule."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Sin escuela, en la fiesta",
+      "en": "Outside school, at the festival"
+     },
+     "d": {
+      "es": "Fuera de la escuela, la cultura corporal se refugió en las fiestas agrícolas, y solo los caballeros recibieron una educación física.",
+      "en": "Outside school, bodily culture took refuge in agricultural festivals, and only knights received a physical education."
+     },
+     "f": "s8",
+     "fs": [
+      "s9"
+     ],
+     "sec": "7.2",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "La educación física no formó parte de la enseñanza de las escuelas, puesto que se consideraba una distracción de la auténtica educación espiritual, y el único grupo social que la recibió, vinculada a la formación guerrera, fueron los caballeros."
+       },
+       {
+        "k": "concepto",
+        "v": "La cultura corporal quedó relegada principalmente a las fiestas populares, vinculadas a festividades agrícolas tras la cosecha o la siembra, donde los juegos hacían más llevadero el trabajo (corte de troncos, siega de campos)."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En estas festividades se permitían también concursos de fuerza (levantamiento de peso, lucha, soga-tira), concursos atléticos (saltos, carreras) y competiciones de tiro con arco."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Hoy lo recuerdan el lanzamiento de troncos de los Highland Games de Escocia y los aizkolaris y segalaris del deporte rural vasco."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Physical education was not part of school teaching, since it was considered a distraction from true spiritual education, and the only social group that received it, linked to military training, was the knights."
+       },
+       {
+        "k": "concepto",
+        "v": "Bodily culture was confined mainly to popular festivals, linked to agricultural feasts after the harvest or the sowing, where games made work more bearable (log cutting, mowing the fields)."
+       },
+       {
+        "k": "ejemplo",
+        "v": "These festivities also allowed contests of strength (weightlifting, wrestling, tug-of-war), athletic contests (jumping, running) and archery competitions."
+       },
+       {
+        "k": "ejemplo",
+        "v": "They are recalled today by the caber toss of the Highland Games in Scotland and by the aizkolaris and segalaris of Basque rural sport."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "t": {
+    "es": "La caballería europea y sus actividades físico-deportivas",
+    "en": "European chivalry and its physical and sporting activities"
+   },
+   "idea": {
+    "es": "La caballería fue el único grupo con una educación física reglada, y sus prácticas de paz (torneo, justa, paso de armas y duelo) pasaron de la violencia sin reglas a la fiesta cortés, el espectáculo y la justicia del rey.",
+    "en": "Chivalry was the only group with a regulated physical education, and its peacetime practices (tournament, joust, pas d'armes and duel) moved from rule-less violence to the courtly festival, the spectacle and the king's justice."
+   },
+   "nodos": [
+    {
+     "t": {
+      "es": "Paje y escudero",
+      "en": "Page and squire"
+     },
+     "d": {
+      "es": "La educación caballeresca, reservada a los hijos de la nobleza, duraba unos catorce años y daba al ejercicio físico un lugar central.",
+      "en": "Chivalric education, reserved for the sons of the nobility, lasted some fourteen years and gave physical exercise a central place."
+     },
+     "f": "s11",
+     "fs": [
+      "s8"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "La educación caballeresca preparaba a los hijos de la nobleza para la guerra o, como alternativa, para la carrera eclesiástica, y en ella el ejercicio físico era central, ya que de la destreza del caballero dependía la defensa de su señor y de sus tierras."
+       },
+       {
+        "k": "ejemplo",
+        "v": "La Disciplina clericalis de Pedro Alfonso (siglo XII) resume en siete habilidades lo que debía dominar un caballero (montar, nadar, tirar con arco, combatir con los puños, cazar con aves, jugar al ajedrez y componer versos)."
+       },
+       {
+        "k": "concepto",
+        "v": "Paje (7-14 años). El niño se criaba en el castillo de otro noble, aprendía cortesía, etiqueta e historias de caballería, servía en la casa y empezaba a prepararse con luchas, carreras, saltos y los primeros ejercicios de esgrima."
+       },
+       {
+        "k": "concepto",
+        "v": "Escudero (14-21 años). Servía a un caballero, cuidaba de sus armas y su montura, le acompañaba en torneos, justas, cacerías y batallas, adquiría el derecho a llevar espada y se entrenaba en armas, equitación y estrategia."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Chivalric education prepared the sons of the nobility for war or, as an alternative, for a career in the Church, and physical exercise was central to it, since the defence of a lord and his lands depended on the knight's skill."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Pedro Alfonso's Disciplina clericalis (12th century) sums up in seven skills what a knight had to master (riding, swimming, archery, boxing, hawking, playing chess and composing verse)."
+       },
+       {
+        "k": "concepto",
+        "v": "Page (ages 7-14). The boy was brought up in the castle of another noble, learned courtesy, etiquette and the stories of chivalry, served in the household and began his training with wrestling, running, jumping and his first fencing exercises."
+       },
+       {
+        "k": "concepto",
+        "v": "Squire (ages 14-21). He served a knight, looked after his weapons and mount, accompanied him to tournaments, jousts, hunts and battles, gained the right to carry a sword and trained in arms, horsemanship and strategy."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "La investidura",
+      "en": "The investiture"
+     },
+     "d": {
+      "es": "A los 21 años el escudero con caballo propio y aprobación de su señor podía ser armado caballero en una ceremonia de carácter religioso.",
+      "en": "At 21, a squire with a horse of his own and his lord's approval could be dubbed a knight in a ceremony of a religious character."
+     },
+     "f": "s12",
+     "fs": [],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "A los 21 años el escudero podía ser armado caballero si tenía caballo propio y la aprobación de su señor. La víspera velaba sus armas, pasando la noche despierto y rezando junto a ellas."
+       },
+       {
+        "k": "ejemplo",
+        "v": "La investidura consistía en el espaldarazo, el golpe con la espada sobre los hombros, seguido de la pescozada, un golpe en el cuello que el nuevo caballero debía soportar sin devolverlo, y su rango se simbolizaba con un collar y una espuela de oro, como en el fresco de Simone Martini sobre san Martín."
+       },
+       {
+        "k": "concepto",
+        "v": "En sus orígenes era un acto militar sencillo, y desde el siglo XII la Iglesia la fue cristianizando hasta darle un carácter casi sacramental. Al encarecerse, porque el aspirante pagaba caballo, armadura y fiesta, muchos nobles permanecieron escuderos toda su vida en la Baja Edad Media."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "At 21 years of age the squire could be dubbed a knight if he had a horse of his own and the approval of his lord. On the eve he kept vigil over his arms, spending the night awake praying beside them."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The investiture consisted of the accolade, the blow with the sword on the shoulders, followed by the pescozada, a blow on the neck that the new knight had to bear without returning it, and his rank was symbolised by a collar and a golden spur, as in Simone Martini's fresco of Saint Martin."
+       },
+       {
+        "k": "concepto",
+        "v": "In its origins it was a simple military act, and from the 12th century onwards the Church gradually Christianised it until it took on an almost sacramental character. As it grew more expensive, because the candidate paid for horse, armour and celebration, many nobles remained squires all their lives in the Late Middle Ages."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El ideal y la ley",
+      "en": "The ideal and the law"
+     },
+     "d": {
+      "es": "El caballero encarnó el honor, el valor y la fidelidad, y en Castilla las Siete Partidas fijaron sus requisitos, obligaciones y límites.",
+      "en": "The knight embodied honour, courage and loyalty, and in Castile the Siete Partidas set out his requirements, obligations and limits."
+     },
+     "f": "s13",
+     "fs": [
+      "s36"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Los caballeros destacaban por sus condiciones guerreras y fueron sinónimo de honor, valor y fidelidad. Mantenían el orden social dentro del sistema feudal y debían acudir siempre a la llamada del señor al que habían jurado vasallaje."
+       },
+       {
+        "k": "concepto",
+        "v": "En España el estatus jurídico de la caballería quedó definido por las Siete Partidas (1265 d. C.) de Alfonso X «el Sabio», que exigían montura, fuerza, valentía, resistencia, linaje noble desde los bisabuelos, buenas costumbres, maña y lealtad."
+       },
+       {
+        "k": "ejemplo",
+        "v": "El rango de caballero no podía comprarse ni venderse, y si un caballero apostaba sus armas o su caballo en algún juego de azar, podía ser expulsado del cuerpo de caballería."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Knights stood out for their warrior qualities and became synonymous with honour, courage and loyalty. They maintained social order within the feudal system and always had to answer the call of the lord to whom they had sworn vassalage."
+       },
+       {
+        "k": "concepto",
+        "v": "In Spain the legal status of chivalry was defined by the Siete Partidas (AD 1265) of Alfonso X ‘the Wise’, which required a mount, strength, courage, resilience, noble lineage back to the great-grandparents, good manners, skill and loyalty."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The rank of knight could not be bought or sold, and if a knight wagered his weapons or his horse in a game of chance, he could be expelled from the order of knighthood."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Cuatro prácticas de paz",
+      "en": "Four peacetime practices"
+     },
+     "d": {
+      "es": "Los caballeros mantenían su destreza en la paz con cuatro prácticas, de la fiesta colectiva al combate judicial, que se fueron reglamentando para reducir su violencia.",
+      "en": "Knights kept up their skill in peacetime through four practices, from the collective festival to judicial combat, which were gradually regulated to reduce their violence."
+     },
+     "f": "s14",
+     "fs": [
+      "s15",
+      "s18",
+      "s22",
+      "s23"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Torneo (fiesta colectiva). Dos bandos de caballeros se enfrentaban en la liza para celebrar victorias, bodas o coronaciones, con sortijas, bohordos y quintana."
+       },
+       {
+        "k": "concepto",
+        "v": "Justa (combate individual). Dos jinetes se acometían al galope con la lanza, y los jueces contaban las lanzas rotas."
+       },
+       {
+        "k": "concepto",
+        "v": "Paso de armas (hazaña personal). Un caballero guardaba un puente o un cruce frente a todo el que pasara, por un voto hecho a una dama."
+       },
+       {
+        "k": "concepto",
+        "v": "Duelo (justicia). Un combate ante testigos, a menudo a muerte, resolvía acusaciones entre nobles (en Castilla, el riepto)."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Tournament (collective festival). Two sides of knights faced each other in the lists to celebrate victories, weddings or coronations, with running at the ring, bohordos and the quintain."
+       },
+       {
+        "k": "concepto",
+        "v": "Joust (single combat). Two riders charged each other at the gallop with the lance, and the judges counted the lances broken."
+       },
+       {
+        "k": "concepto",
+        "v": "Pas d'armes (personal feat). A knight held a bridge or a crossroads against all comers, because of a vow made to a lady."
+       },
+       {
+        "k": "concepto",
+        "v": "Duel (justice). A combat before witnesses, often to the death, settled accusations between nobles (in Castile, the riepto)."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El torneo",
+      "en": "The tournament"
+     },
+     "d": {
+      "es": "El torneo, batalla simulada entre dos bandos en la liza, fue el gran festejo de la Edad Media y para muchos autores su principal expresión deportiva.",
+      "en": "The tournament, a mock battle between two sides in the lists, was the great festivity of the Middle Ages and, for many authors, its main sporting expression."
+     },
+     "f": "s15",
+     "fs": [
+      "s16"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Los torneos fueron los principales festejos y celebraciones durante la Edad Media, y para muchos autores la principal expresión deportiva de la época."
+       },
+       {
+        "k": "concepto",
+        "v": "Eran simulaciones de batallas entre dos bandos de caballeros en una zona previamente delimitada llamada «liza», y estaban reservados a los miembros del cuerpo de caballería."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Se solían celebrar con motivo de una ocasión especial, como victorias militares, bodas reales, coronaciones, alianzas o visitas de otros reyes."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Tournaments were the main festivities and celebrations of the Middle Ages and, for many authors, the main sporting expression of the period."
+       },
+       {
+        "k": "concepto",
+        "v": "They were mock battles between two sides of knights in a previously marked-out area called the ‘lists’, and they were reserved for members of the order of knighthood."
+       },
+       {
+        "k": "ejemplo",
+        "v": "They were usually held to mark a special occasion, such as military victories, royal weddings, coronations, alliances or visits by other kings."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "De la melé al torneo cortés",
+      "en": "From mêlée to courtly tournament"
+     },
+     "d": {
+      "es": "El torneo pasó de una batalla real sin reglas, condenada por la Iglesia, a un evento reglamentado de exhibición y sociabilidad.",
+      "en": "The tournament moved from a real battle without rules, condemned by the Church, to a regulated event of display and sociability."
+     },
+     "f": "s16",
+     "fs": [
+      "s17",
+      "s38"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "ejemplo",
+        "v": "La tradición atribuye su origen a Godofredo de Preuilly, un barón francés del siglo XI, si bien la palabra aparece escrita por primera vez en 1127, en el notario flamenco Galbert de Brujas."
+       },
+       {
+        "k": "concepto",
+        "v": "Torneos «a melé» (siglos XI a inicios del XIII). Sin reglas, con armas reales y en campo abierto, recreaban la batalla, y la Iglesia los condenó desde el concilio de Clermont (1130) y negó sepultura cristiana a quien muriera en ellos."
+       },
+       {
+        "k": "concepto",
+        "v": "Torneos «corteses» (desde mediados del siglo XIII y en los siglos XIV y XV). Se reglamentan, se celebran en las lizas y usan armas no lesivas, de modo que adquieren un carácter de exhibición y de evento social."
+       }
+      ],
+      "en": [
+       {
+        "k": "ejemplo",
+        "v": "Tradition attributes the origin of tournaments to Geoffroi de Preuilly, an 11th-century French baron, although the word first appears in writing in 1127, in the Flemish notary Galbert of Bruges."
+       },
+       {
+        "k": "concepto",
+        "v": "‘Mêlée’ tournaments (11th to early 13th century). Without rules, with real weapons and in open country, they recreated battle, and the Church condemned them from the Council of Clermont (1130) and denied Christian burial to those who died in them."
+       },
+       {
+        "k": "concepto",
+        "v": "‘Courtly’ tournaments (from the mid-13th century and in the 14th and 15th). They were regulated, held in the lists and fought with non-injurious weapons, so they took on the character of an exhibition and a social occasion."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Las reglas de René de Anjou",
+      "en": "René of Anjou's rules"
+     },
+     "d": {
+      "es": "Las normas del torneo cortés, recopiladas hacia 1460, buscaban la seguridad de los participantes y el entretenimiento del público.",
+      "en": "The rules of the courtly tournament, compiled c. 1460, sought the safety of the participants and the entertainment of the public."
+     },
+     "f": "s17",
+     "fs": [
+      "s15"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "El paso del torneo de melé al cortés impuso normas rígidas para garantizar la seguridad de los participantes y el entretenimiento del público, aunque no evitó accidentes ni muertes."
+       },
+       {
+        "k": "ejemplo",
+        "v": "René d’Anjou las recopiló hacia 1460. Prohibían herir con la punta del arma, pelear fuera de filas, por la espalda o varios contra uno y herir la montura del rival, y solo permitían golpear en el rostro y el torso."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Las armas eran «amables» con el rival (lanzas sin hierro, espadas de punta roma y sin filo), y había refugios para reposar o cambiar armas y monturas."
+       },
+       {
+        "k": "concepto",
+        "v": "Había retos, apuestas, premios y recompensas materiales, si bien gran parte de la motivación era el honor y ganarse la admiración de las damas de la corte."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "The move from the mêlée to the courtly tournament imposed strict rules to guarantee the safety of the participants and the entertainment of the public, although it did not prevent accidents or deaths."
+       },
+       {
+        "k": "ejemplo",
+        "v": "René of Anjou compiled them c. 1460. They forbade wounding with the point of the weapon, fighting out of line, from behind or several against one, and wounding the opponent's mount, and they allowed blows only to the face and torso."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The weapons were ‘courteous’ to the opponent (lances without iron heads, blunt swords without an edge), and there were refuges to rest or change weapons and mounts."
+       },
+       {
+        "k": "concepto",
+        "v": "There were challenges, wagers, prizes and material rewards, although much of the motivation was honour and winning the admiration of the ladies of the court."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "La justa",
+      "en": "The joust"
+     },
+     "d": {
+      "es": "La justa, combate individual a caballo con lanza, pasó de resolver disputas con violencia a ser un acto cortés de la fiesta caballeresca.",
+      "en": "The joust, a single combat on horseback with the lance, moved from settling disputes violently to being a courtly act of the chivalric festival."
+     },
+     "f": "s18",
+     "fs": [
+      "s19"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Las justas eran combates entre dos caballeros que cargaban al galope para golpearse con la lanza. A diferencia del torneo, era un combate individual, de modo que cada caballero podía lucirse ante el público."
+       },
+       {
+        "k": "concepto",
+        "v": "En sus inicios eran combates violentos, a menudo para resolver una disputa, en los que tras el primer envite se seguía luchando en el suelo con espadas o hachas, y con el tiempo pasaron a ser eventos corteses."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Desde el siglo XV los jinetes corrían separados por una valla de madera, la tela, que evitaba el choque entre los caballos y obligaba a cruzarse por el lado del escudo."
+       },
+       {
+        "k": "ejemplo",
+        "v": "La justa seguía siendo peligrosa, ya que en muchas se usaban lanzas de hierro, y por eso los justadores llevaban una armadura más pesada que la de guerra."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Jousts were combats between two knights who charged at the gallop to strike each other with the lance. Unlike the tournament, it was a single combat, so each knight could show off before the public."
+       },
+       {
+        "k": "concepto",
+        "v": "In their early days they were violent combats, often to settle a dispute, in which after the first clash the fight continued on foot with swords or axes, and over time they became courtly events."
+       },
+       {
+        "k": "ejemplo",
+        "v": "From the 15th century the riders ran on either side of a wooden barrier, the tilt, which kept the horses from colliding and made them pass each other on the shield side."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The joust remained dangerous, since iron-tipped lances were used in many of them, and for that reason jousters wore armour heavier than that worn in war."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Puntuar la justa",
+      "en": "Scoring the joust"
+     },
+     "d": {
+      "es": "La justa cortés tenía reglas escritas y un sistema de puntuación en lanzas, con jueces que decidían quién había justado mejor.",
+      "en": "The courtly joust had written rules and a scoring system in lances, with judges who decided who had jousted best."
+     },
+     "f": "s20",
+     "fs": [
+      "s19",
+      "s38"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Las primeras reglas escritas son las de la Orden de la Banda de Alfonso XI (hacia 1330). Cada combate solía ser a tres o cinco lanzas, y cada golpe sumaba o restaba lanzas según una tabla fija."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En las ordenanzas de John Tiptoft (1466), derribar o desarmar al rival sumaba tres lanzas, romper la lanza en el yelmo dos y en el cuerpo una, mientras que romperla en la silla o golpear la tela las restaba."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Quedaba sin premio quien hería al caballo, golpeaba a un rival de espaldas o sin lanza, golpeaba la tela tres veces o perdía el yelmo dos veces."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Al terminar, los jueces decidían quién había justado mejor. En la justa de Alfonso XI el ganador recibía una joya, en la inglesa el premio lo entregaban la reina y las damas, y había premios al golpe más espectacular o a quien más lanzas rompiera."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "The first written rules are those of the Order of the Band of Alfonso XI (c. 1330). Each bout was usually run over three or five lances, and each blow added or subtracted lances according to a fixed table."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In John Tiptoft's ordinances (1466), unhorsing or disarming the opponent added three lances, breaking the lance on the helm two and on the body one, while breaking it on the saddle or striking the tilt deducted lances."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Anyone who struck the horse, struck an opponent from behind or without a lance, struck the tilt three times or lost the helm twice received no prize."
+       },
+       {
+        "k": "ejemplo",
+        "v": "At the end, the judges decided who had jousted best. In Alfonso XI's joust the winner received a jewel, in the English one the prize was presented by the queen and the ladies, and there were prizes for the most spectacular blow or for whoever broke the most lances."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Sortija, bohordos y quintana",
+      "en": "Ring, bohordos and quintain"
+     },
+     "d": {
+      "es": "Los torneos incluían pruebas de habilidad hípica con lanza que medían destreza, agilidad y puntería.",
+      "en": "Tournaments included tests of horsemanship with the lance that measured skill, agility and aim."
+     },
+     "f": "s21",
+     "fs": [
+      "s14"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "ejemplo",
+        "v": "Sortijas. Prueba de destreza que consistía en introducir una lanza por un aro o sortija yendo al galope."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Bohordos. Prueba de agilidad y coordinación en la que había que golpear al galope un armazón de tablas con una lanza corta y esquivar un saco situado en la parte contraria."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Quintana. Prueba de puntería en la que había que golpear un maniquí de madera con una lanza de grandes dimensiones."
+       }
+      ],
+      "en": [
+       {
+        "k": "ejemplo",
+        "v": "Sortija (running at the ring). A test of skill that consisted of passing a lance through a hoop or ring at the gallop."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Bohordos. A test of agility and coordination in which a wooden frame had to be struck at the gallop with a short lance while dodging a sack hung on the opposite side."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Quintain. A test of aim in which a wooden dummy had to be struck with a very large lance."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El paso de armas",
+      "en": "The pas d'armes"
+     },
+     "d": {
+      "es": "El paso de armas era una hazaña individual y voluntaria en la que un caballero, por un voto a una dama, defendía un puente o un cruce.",
+      "en": "The pas d'armes was an individual, voluntary feat in which a knight, because of a vow to a lady, defended a bridge or a crossroads."
+     },
+     "f": "s22",
+     "fs": [
+      "s14",
+      "s38"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Actividad de caballería individual y voluntaria, en la que un caballero se apostaba en un puente o un cruce de caminos para enfrentarse a todo otro caballero que pasase por allí."
+       },
+       {
+        "k": "concepto",
+        "v": "Se realizaba por razones de cortejo. El caballero juraba a una dama no regresar a ella hasta haber vencido a un número determinado de caballeros, a veces fijado por la propia dama, y aun así estaba sujeto a normas entre caballeros."
+       },
+       {
+        "k": "ejemplo",
+        "v": "El más célebre fue el Paso Honroso de 1434, en el que Suero de Quiñones defendió durante un mes el puente de Hospital de Órbigo (León) junto a nueve compañeros."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "An individual and voluntary chivalric activity, in which a knight stationed himself at a bridge or crossroads to fight any other knight who passed that way."
+       },
+       {
+        "k": "concepto",
+        "v": "It was undertaken for reasons of courtship. The knight swore to a lady not to return to her until he had defeated a set number of knights, sometimes set by the lady herself, and even so it was subject to rules among knights."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The most famous was the Paso Honroso of 1434, in which Suero de Quiñones held the bridge at Hospital de Órbigo (León) for a month together with nine companions."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El juicio por combate",
+      "en": "Trial by combat"
+     },
+     "d": {
+      "es": "El duelo judicial resolvía acusaciones entre nobles como un juicio de Dios hasta que los reyes reservaron la justicia a sus tribunales.",
+      "en": "The judicial duel settled accusations between nobles as a judgement of God until kings reserved justice for their own courts."
+     },
+     "f": "s23",
+     "fs": [
+      "s14",
+      "s37"
+     ],
+     "sec": "7.3",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "En muchos reinos herederos del derecho germánico se resolvían conflictos o acusaciones mediante un duelo entre dos caballeros, generalmente a muerte, entendido como un juicio de Dios, ya que se creía que Dios daría la victoria a quien tuviera la razón."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En Castilla se llamaba riepto, la acusación pública de traición que un hidalgo hacía contra otro ante el rey y que el acusado podía rebatir en combate."
+       },
+       {
+        "k": "concepto",
+        "v": "Se celebraba ante testigos y jueces, que fijaban las armas, el día y el lugar, a menudo en una liza pequeña cerrada con una valla y rodeada de público."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los duelos judiciales cayeron en desuso a finales de la Edad Media, y en Castilla los Reyes Católicos prohibieron los rieptos y desafíos en las Cortes de Toledo de 1480."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "In many kingdoms that were heirs to Germanic law, conflicts or accusations were settled by a duel between two knights, generally to the death, understood as a judgement of God, since it was believed that God would give victory to whoever was in the right."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In Castile it was called the riepto, the public accusation of treason that one hidalgo made against another before the king, and which the accused could rebut in combat."
+       },
+       {
+        "k": "concepto",
+        "v": "It took place before witnesses and judges, who set the weapons, the day and the place, often in small lists closed by a fence and surrounded by spectators."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Judicial duels fell into disuse at the end of the Middle Ages, and in Castile the Catholic Monarchs banned rieptos and challenges at the Cortes of Toledo of 1480."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "7.4",
+   "t": {
+    "es": "Deportes de combate no caballerescos",
+    "en": "Non-chivalric combat sports"
+   },
+   "idea": {
+    "es": "Fuera de la caballería se desarrollaron luchas regionales, del ringen alemán con su formación militar a las luchas de ferias de Suiza, Inglaterra y Escocia, que servían para ganar prestigio y mostrar la fuerza en público.",
+    "en": "Outside chivalry, regional styles of wrestling developed, from German ringen with its military training to the fair wrestling of Switzerland, England and Scotland, which served to gain prestige and display strength in public."
+   },
+   "nodos": [
+    {
+     "t": {
+      "es": "Ringen",
+      "en": "Ringen"
+     },
+     "d": {
+      "es": "Lucha alemana sin armas de la Baja Edad Media, con golpes y llaves, usada en la formación militar, en ferias y para resolver conflictos.",
+      "en": "German unarmed wrestling of the Late Middle Ages, with strikes and locks, used in military training, at fairs and to settle disputes."
+     },
+     "f": "s25",
+     "fs": [
+      "s26"
+     ],
+     "sec": "7.4",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Forma de lucha libre alemana sin armas, originaria de la Baja Edad Media y desarrollada durante el Renacimiento hasta que cayó en desuso en el siglo XVII por considerarse poco noble."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Su catálogo de movimientos incluye puñetazos, bloqueos de articulaciones, golpes de rodilla, estrangulamientos, cabezazos y, en algunos casos, patadas."
+       },
+       {
+        "k": "concepto",
+        "v": "Se practicaba en la formación militar de algunos soldados, como espectáculo en ferias públicas y para la resolución de conflictos."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Fueron comunes los tratados que detallaban sus técnicas, como los de Hans Talhoffer, Ott Jud y Jud Lew (siglo XV), y existió una modalidad a caballo, el rossfechten."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "A form of German wrestling without weapons, originating in the Late Middle Ages and developed during the Renaissance until it fell into disuse in the 17th century because it was considered ignoble."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Its repertoire of moves includes punches, joint locks, knee strikes, chokes, headbutts and, in some cases, kicks."
+       },
+       {
+        "k": "concepto",
+        "v": "It was practised in the military training of some soldiers, as a spectacle at public fairs and for the settlement of disputes."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Treatises detailing its techniques were common, such as those of Hans Talhoffer, Ott Jud and Jud Lew (15th century), and there was a mounted variant, rossfechten."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Schwingen",
+      "en": "Schwingen"
+     },
+     "d": {
+      "es": "Lucha suiza nacida en las reuniones de pastores alpinos, en la que los luchadores se agarran a cinturones de tela o cuero.",
+      "en": "Swiss wrestling born at the gatherings of Alpine herdsmen, in which the wrestlers grip cloth or leather belts."
+     },
+     "f": "s27",
+     "fs": [],
+     "sec": "7.4",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Lucha libre suiza cuyos primeros registros datan del siglo XIII, con raíces en las reuniones comunitarias de pastores alpinos como forma de obtener prestigio y respeto."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Se practica sobre un círculo de serrín de 12 metros de diámetro, supervisado por tres árbitros, y los combatientes deben sujetarse a unos cinturones de tela o cuero para ejecutar las técnicas."
+       },
+       {
+        "k": "concepto",
+        "v": "Busca derribar al rival con llaves, agarres y empujes explosivos, y se gana cuando el rival toca el suelo con ambos omóplatos o al llegar a 10 puntos concedidos por los jueces según la técnica."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Swiss wrestling whose earliest records date from the 13th century, rooted in the community gatherings of Alpine herdsmen as a way of gaining prestige and respect."
+       },
+       {
+        "k": "ejemplo",
+        "v": "It is practised in a sawdust ring 12 metres in diameter, overseen by three referees, and the wrestlers have to grip cloth or leather belts to execute their techniques."
+       },
+       {
+        "k": "concepto",
+        "v": "It seeks to throw the opponent with holds, grips and explosive pushes, and is won when the opponent touches the ground with both shoulder blades or on reaching 10 points awarded by the judges according to the technique."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Cumberland y Westmorland",
+      "en": "Cumberland and Westmorland"
+     },
+     "d": {
+      "es": "Lucha del noroeste de Inglaterra, quizá de tradición vikinga, en la que los jóvenes mostraban su fuerza en las ferias locales.",
+      "en": "Wrestling from north-west England, perhaps of Viking tradition, in which young men displayed their strength at local fairs."
+     },
+     "f": "s28",
+     "fs": [],
+     "sec": "7.4",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Lucha libre típica del noroeste de Inglaterra cuyo origen es desconocido, aunque se cree que proviene de la tradición vikinga tras las invasiones de los siglos IX y X."
+       },
+       {
+        "k": "concepto",
+        "v": "Los combates se llevaban a cabo en ferias locales para que los jóvenes pudieran mostrar su fortaleza en público."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los luchadores empiezan de pie, agarrados por la cintura y con el mentón en el hombro del oponente, y ganan si derriban al rival de manera controlada y alguna parte de su cuerpo distinta de los pies toca el suelo."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Wrestling typical of north-west England whose origin is unknown, although it is believed to come from the Viking tradition after the invasions of the 9th and 10th centuries."
+       },
+       {
+        "k": "concepto",
+        "v": "Bouts were held at local fairs so that young men could display their strength in public."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The wrestlers begin standing, gripping each other around the waist with the chin on the opponent's shoulder, and win if they throw the opponent in a controlled way and any part of his body other than the feet touches the ground."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Scottish Backhold",
+      "en": "Scottish Backhold"
+     },
+     "d": {
+      "es": "Lucha de las Highlands, muy similar a la de Cumberland, con la que los clanes demostraban su superioridad física en fiestas y ferias.",
+      "en": "Highland wrestling, very similar to Cumberland, through which clans demonstrated their physical superiority at festivities and fairs."
+     },
+     "f": "s29",
+     "fs": [
+      "s28"
+     ],
+     "sec": "7.4",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Muy similar a la lucha de Cumberland, se practicaba en las Highlands escocesas durante festividades y ferias locales para demostrar la superioridad física de unos clanes sobre otros."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los participantes visten el kilt, cuyo patrón de cuadros y colores identifica a cada clan."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Comienzan de pie, frente a frente, en la «posición de backhold», con el brazo derecho alrededor de la cintura del oponente, y deben mantener el agarre de la espalda durante todo el combate."
+       },
+       {
+        "k": "concepto",
+        "v": "El objetivo es derribar al oponente sin perder el agarre, de manera que cualquier parte de su cuerpo, además de los pies, toque el suelo."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Very similar to Cumberland wrestling, it was practised in the Scottish Highlands during festivities and local fairs to demonstrate the physical superiority of some clans over others."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The participants wear the kilt, whose pattern of checks and colours identifies each clan."
+       },
+       {
+        "k": "ejemplo",
+        "v": "They begin standing, face to face, in the ‘backhold position’, with the right arm around the opponent's waist, and must keep the back grip throughout the bout."
+       },
+       {
+        "k": "concepto",
+        "v": "The aim is to throw the opponent without losing the grip, so that any part of his body other than the feet touches the ground."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "code": "7.5",
+   "t": {
+    "es": "Deportes no caballerescos en la Edad Media",
+    "en": "Non-chivalric sports in the Middle Ages"
+   },
+   "idea": {
+    "es": "Fuera de la caballería, los juegos de pelota, el ajedrez y los toros se extendieron por todos los grupos sociales, a menudo frente a prohibiciones que revelan su popularidad, mientras que la mujer quedó casi siempre al margen de la práctica física.",
+    "en": "Outside chivalry, ball games, chess and bullfighting spread through all social groups, often in the face of bans that reveal their popularity, while women were almost always kept on the margins of physical practice."
+   },
+   "nodos": [
+    {
+     "t": {
+      "es": "Ferir la pelota",
+      "en": "Ferir la pelota"
+     },
+     "d": {
+      "es": "La cantiga 42 muestra un juego de palo y pelota que prueba que los juegos de pelota seguían vivos entre jóvenes de toda condición.",
+      "en": "Cantiga 42 shows a stick-and-ball game which proves that ball games were still alive among young people of every condition."
+     },
+     "f": "s31",
+     "fs": [
+      "s7",
+      "s37"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "ejemplo",
+        "v": "La imagen de la cantiga 42 muestra a un joven con un palo al que otro va a lanzar una pelota pequeña, mientras otros esperan con los brazos en alto para recibir otra pelota. Todos son varones, y la cantiga cuenta la historia de unos mozos que iban a jugar a la pelota delante de una iglesia."
+       },
+       {
+        "k": "concepto",
+        "v": "Se desconocen las reglas exactas de este juego, que recuerda al béisbol actual, pero se deduce que los juegos de pelota seguían muy presentes y que los practicaban jóvenes de toda condición social."
+       }
+      ],
+      "en": [
+       {
+        "k": "ejemplo",
+        "v": "The image of cantiga 42 shows a young man with a stick to whom another is about to throw a small ball, while others wait with their arms raised to catch another ball. All of them are male, and the cantiga tells the story of some youths who went to play ball in front of a church."
+       },
+       {
+        "k": "concepto",
+        "v": "The exact rules of this game, which recalls modern baseball, are unknown, but it can be deduced that ball games were still very much present and that they were played by young people of every social condition."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Jeu de paume",
+      "en": "Jeu de paume"
+     },
+     "d": {
+      "es": "Juego francés de la palma, precedente directo del tenis y el frontón, que pasó de la mano a la raqueta y se jugaba en un campo cerrado.",
+      "en": "French game of the palm, direct forerunner of tennis and frontón, which moved from the hand to the racket and was played on an enclosed court."
+     },
+     "f": "s32",
+     "fs": [
+      "s7"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "De origen francés, significa «juego de la palma». Se jugó primero con la palma de la mano, luego con guantes, después con palas de madera y finalmente con raquetas encordadas, y es el precedente directo de los deportes de raqueta actuales."
+       },
+       {
+        "k": "ejemplo",
+        "v": "El campo estaba cerrado por cuatro muros, tres de ellos con un pequeño tejado, y la pelota podía rebotar en paredes y tejados sin límite, pero solo una vez en el suelo. La red tenía una hendidura acusada en el centro."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Hubo dos modalidades, el paume «largo», el originario, jugado en espacios libres, y el paume «corto», en canchas cubiertas de unos 30 por 12 metros, que fue el más popular."
+       },
+       {
+        "k": "concepto",
+        "v": "Se puntuaba en juegos y sets con el sistema de tanteo «15-30-40»."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Of French origin, it means ‘game of the palm’. It was played first with the palm of the hand, then with gloves, then with wooden bats and finally with strung rackets, and it is the direct forerunner of today's racket sports."
+       },
+       {
+        "k": "ejemplo",
+        "v": "The court was enclosed by four walls, three of them with a small sloping roof, and the ball could bounce off walls and roofs any number of times, but only once on the floor. The net sagged markedly in the middle."
+       },
+       {
+        "k": "ejemplo",
+        "v": "There were two variants, ‘long’ paume, the original form, played in open spaces, and ‘short’ paume, on covered courts of roughly 30 × 12 metres, which became the more popular."
+       },
+       {
+        "k": "concepto",
+        "v": "It was scored by games and sets with the ‘15-30-40’ count."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Un juego de todos los estamentos",
+      "en": "A game for all the estates"
+     },
+     "d": {
+      "es": "El jeu de paume alcanzó a clérigos, trabajadores y nobles, y las normas dictadas en su contra muestran hasta dónde llegó.",
+      "en": "Jeu de paume reached clerics, workers and nobles, and the regulations issued against it show how far it spread."
+     },
+     "f": "s33",
+     "fs": [
+      "s38"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Fue uno de los pocos deportes que alcanzó popularidad en todos los estamentos sociales, y la aparición de normativas en su contra evidencia el alcance de esta actividad."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Eclesiásticos. Las Siete Partidas de Alfonso X (1265 d. C.) prohíben los juegos de pelota a los eclesiásticos, lo que denota su popularidad entre el clero."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Trabajadores. El preboste de París prohibió en 1397 d. C. que los trabajadores dejaran el trabajo en días laborables para jugar al jeu de paume."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Nobleza. Los nobles se aficionaron rápidamente, con normas como cambiarse de camisa al sudar, y según la tradición el rey Luis X de Francia murió en 1316 tras un partido por beber mucho vino frío."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "It was one of the few sports that became popular among all the estates of society, and the appearance of regulations against it shows how far it had spread."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Clergy. Alfonso X's Siete Partidas (AD 1265) forbid ball games to clerics, which reveals their popularity among the clergy."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Workers. In AD 1397 the provost of Paris forbade workers to leave their work on working days to play jeu de paume."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Nobility. The nobles quickly took to it, with rules such as changing one's shirt after sweating, and according to tradition King Louis X of France died in 1316 after a game from drinking a lot of cold wine."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "La soule",
+      "en": "Soule"
+     },
+     "d": {
+      "es": "Juego campesino de pelota entre pueblos vecinos, casi sin reglas y tan duro que reyes y obispos llegaron a prohibirlo.",
+      "en": "Peasant ball game between neighbouring villages, almost without rules and so rough that kings and bishops went as far as to ban it."
+     },
+     "f": "s34",
+     "fs": [
+      "s7"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Juego de pelota que algunos autores emparentan con el harpastum romano, practicado sobre todo en Normandía y Gran Bretaña por el pueblo llano, con hombres, mujeres y niños."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Se jugaba una vez al año, entre pueblos vecinos y en campo abierto, y el objetivo era llevar una pelota hasta un punto previamente marcado en uno de los dos pueblos."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Apenas había normas, por lo que eran habituales las melés, placajes, carreras y tumultos, y el juego podía durar horas e incluso días, deteniéndose por la noche."
+       },
+       {
+        "k": "concepto",
+        "v": "Debido a su dureza, varios reyes y obispos llegaron a prohibir su práctica."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "A ball game that some authors relate to the Roman harpastum, played mainly in Normandy and Britain by the common people, with men, women and children."
+       },
+       {
+        "k": "ejemplo",
+        "v": "It was played once a year, between neighbouring villages and in open country, and the aim was to carry a ball to a previously marked point in one of the two villages."
+       },
+       {
+        "k": "ejemplo",
+        "v": "There were hardly any rules, so scrums, tackles, runs and brawls were common, and the game could last hours or even days, stopping at night."
+       },
+       {
+        "k": "concepto",
+        "v": "Because of its harshness, several kings and bishops went as far as to ban it."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "El ajedrez de Alfonso X",
+      "en": "The chess of Alfonso X"
+     },
+     "d": {
+      "es": "Llegado del mundo árabe, el ajedrez fue prohibido en unas cortes y potenciado en otras, como la castellana de Alfonso X.",
+      "en": "Arriving from the Arab world, chess was banned in some courts and encouraged in others, such as the Castilian court of Alfonso X."
+     },
+     "f": "s35",
+     "fs": [
+      "s11",
+      "s38"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "El ajedrez se introdujo en Europa desde el mundo árabe en la Edad Media. En cortes como la francesa fue prohibido, mientras que en la castellana fue potenciado."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Alfonso X «el Sabio» publicó en 1283 el Libro de los juegos de ajedrez, dados y tablas, en el que dedica 60 de sus 97 páginas a la historia, normas y problemas del ajedrez."
+       },
+       {
+        "k": "concepto",
+        "v": "Tal era su pasión por el juego que obligaba a los nobles a su servicio a practicarlo para mejorar la estrategia en batalla."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En su época se introdujeron innovaciones como el tablero a dos colores o la apertura de dos casillas en los peones."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Chess was introduced into Europe from the Arab world in the Middle Ages. In courts such as the French it was banned, while in the Castilian it was encouraged."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In 1283 Alfonso X ‘the Wise’ published the Libro de los juegos de ajedrez, dados y tablas (Book of Chess, Dice and Tables), in which he devotes 60 of its 97 pages to the history, rules and problems of chess."
+       },
+       {
+        "k": "concepto",
+        "v": "Such was his passion for the game that he obliged the nobles in his service to play it in order to improve their strategy in battle."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In his time innovations were introduced such as the two-coloured board and the pawn's two-square opening move."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "Los toros",
+      "en": "Bullfighting"
+     },
+     "d": {
+      "es": "Las corridas surgieron en la Península Ibérica, quizá de un rito nupcial, y las Siete Partidas distinguieron al caballero del matatoros.",
+      "en": "Bullfights arose in the Iberian Peninsula, perhaps from a nuptial rite, and the Siete Partidas distinguished the knight from the matatoros."
+     },
+     "f": "s36",
+     "fs": [
+      "s13"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "Las corridas de toros surgen en la Edad Media en la Península Ibérica y fueron muy populares durante la Baja Edad Media en los territorios bajo influencia cristiana."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Su origen se ha situado en un rito nupcial en el que el novio y su cuadrilla llevaban un toro salvaje a casa de la novia, donde el novio lo mataba con banderillas adornadas con cintas que ella le había dado, y manchaba con su sangre un pañuelo o el vestido de la novia en señal de fecundidad."
+       },
+       {
+        "k": "concepto",
+        "v": "Las Siete Partidas regularon esta actividad y distinguieron al caballero que lidiaba el toro a caballo para demostrar su vigor y valentía del «matatoros», que vivía de este oficio y viajaba de pueblo en pueblo."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "Bullfights arose in the Middle Ages in the Iberian Peninsula and were very popular during the Late Middle Ages in the territories under Christian influence."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Its origin has been traced to a nuptial rite in which the groom and his companions drove a wild bull to the bride's house, where the groom killed it with banderillas decorated with ribbons she had given him, and stained a handkerchief or the bride's dress with its blood as a sign of fertility."
+       },
+       {
+        "k": "concepto",
+        "v": "The Siete Partidas regulated this activity and distinguished the knight who fought the bull on horseback to show his vigour and courage from the ‘matatoros’, who lived from this trade and travelled from village to village."
+       }
+      ]
+     }
+    },
+    {
+     "t": {
+      "es": "La mujer y el ejercicio físico",
+      "en": "Women and physical exercise"
+     },
+     "d": {
+      "es": "El deporte medieval fue cosa de hombres y sirvió para separar lo masculino de lo femenino, con pocas excepciones documentadas.",
+      "en": "Medieval sport was a male affair and served to separate the male from the female sphere, with few documented exceptions."
+     },
+     "f": "s37",
+     "fs": [
+      "s23",
+      "s31"
+     ],
+     "sec": "7.5",
+     "x": {
+      "es": [
+       {
+        "k": "concepto",
+        "v": "El deporte medieval era, como norma, cosa de hombres, ya que muy pocos juegos admitían la participación femenina, de modo que la práctica física sirvió también para separar el ámbito masculino del femenino. Los juegos de pelota fueron una de las excepciones."
+       },
+       {
+        "k": "ejemplo",
+        "v": "En 1263 el rey Esteban V de Hungría premió a Jolanta, hija de un halconero, por vencer a la princesa María saltando y corriendo, y en Verona la corsa del drappo verde tuvo, al menos desde 1393, pruebas separadas para hombres y para mujeres."
+       },
+       {
+        "k": "concepto",
+        "v": "En los torneos la mujer ocupó la grada, aunque se desconoce desde cuándo, puesto que la biografía de Guillermo el Mariscal solo menciona espectadoras una vez."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Los manuales de combate apenas muestran mujeres armadas. La excepción más conocida es Walpurgis, que practica con espada y broquel en el manuscrito I.33 (hacia 1325) como un alumno más, quizá para preparar un duelo judicial."
+       }
+      ],
+      "en": [
+       {
+        "k": "concepto",
+        "v": "As a rule, medieval sport was a male affair, since very few games admitted women, so that physical practice also served to separate the male sphere from the female one. Ball games were one of the exceptions."
+       },
+       {
+        "k": "ejemplo",
+        "v": "In 1263 King Stephen V of Hungary rewarded Jolanta, a falconer's daughter, for beating Princess Mary at jumping and running, and in Verona the corsa del drappo verde had, at least from 1393, separate races for men and for women."
+       },
+       {
+        "k": "concepto",
+        "v": "At tournaments women occupied the stands, although it is not known since when, given that the biography of William Marshal mentions female spectators only once."
+       },
+       {
+        "k": "ejemplo",
+        "v": "Fighting manuals hardly ever show armed women. The best-known exception is Walpurgis, who practises with sword and buckler in manuscript I.33 (c. 1325) like any other pupil, perhaps to prepare for a judicial duel."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -150,7 +150,22 @@ es:[
  {w:"PATOLLI",t:6,d:"Juego de mesa más usado por los mexicas, con un tablero de 52 casillas y siempre con apuestas."},
  {w:"CHASQUI",t:6,d:"Corredor de relevos del Inca, apostado en casetas a lo largo de los caminos."},
  {w:"VOLADOR",t:6,d:"Danzante que se lanza atado por los tobillos desde lo alto de un palo y da 13 vueltas en su descenso."},
- {w:"CAPORAL",t:6,d:"El quinto volador, que toca la flauta y el tambor de pie en la punta del palo."}
+ {w:"CAPORAL",t:6,d:"El quinto volador, que toca la flauta y el tambor de pie en la punta del palo."},
+ {w:"JUSTA",t:7,d:"Combate entre dos caballeros que cargaban al galope uno contra otro para golpearse con la lanza."},
+ {w:"TORNEO",t:7,d:"Simulación de batalla entre dos bandos de caballeros en la liza, principal festejo de la Edad Media."},
+ {w:"SORTIJA",t:7,d:"Prueba de destreza que consistía en introducir una lanza por un aro yendo al galope."},
+ {w:"BOHORDO",t:7,d:"Prueba en la que se golpeaba al galope un armazón de tablas con una lanza corta, esquivando un saco."},
+ {w:"RIEPTO",t:7,d:"Acusación pública de traición que un hidalgo hacía contra otro ante el rey y que podía rebatirse en combate."},
+ {w:"DUELO",t:7,d:"Combate ante testigos y jueces, a menudo a muerte, que cayó en desuso cuando los reyes reservaron la justicia a sus tribunales."},
+ {w:"FEUDO",t:7,d:"Tierra que los reyes y los grandes señores repartían a cambio de servicio militar y fidelidad."},
+ {w:"YELMO",t:7,d:"En la justa, romper la lanza en el del rival sumaba dos lanzas, y perderlo dos veces dejaba sin premio."},
+ {w:"ESPUELA",t:7,d:"Junto con un collar, la de oro simbolizaba el rango del nuevo caballero tras la investidura."},
+ {w:"RINGEN",t:7,d:"Lucha alemana sin armas, de la Baja Edad Media, con puñetazos, llaves, estrangulamientos y cabezazos."},
+ {w:"SOULE",t:7,d:"Juego de pelota campesino de Normandía y Gran Bretaña, entre pueblos vecinos y casi sin normas."},
+ {w:"PAUME",t:7,d:"«Palma»: el jeu de paume se jugaba al principio con la palma de la mano."},
+ {w:"AJEDREZ",t:7,d:"Juego llegado del mundo árabe al que Alfonso X dedicó 60 de las 97 páginas de su Libro de los juegos."},
+ {w:"PESTE",t:7,d:"La Negra, de 1348, acabó con buena parte de la población y desató conflictos sociales y económicos."},
+ {w:"ESCOCIA",t:7,d:"En sus Highlands se practicaba el backhold para demostrar la superioridad física de unos clanes sobre otros."}
 ],
 en:[
  {w:"GAMES",t:1,d:"For Popplow, together with dance, the ground that supports human movement."},
@@ -271,5 +286,18 @@ en:[
  {w:"AZTLAN",t:6,d:"Place in the north from which, according to their accounts, the Mexica came, and the origin of the name Aztec."},
  {w:"PATOLLI",t:6,d:"The most widely played board game among the Mexica, with a board of 52 squares and always with wagers."},
  {w:"CHASQUI",t:6,d:"The Inca's relay runner, stationed in huts along the roads."},
- {w:"VOLADOR",t:6,d:"Dancer who launches himself, tied by the ankles, from the top of a pole and makes 13 turns in his descent."}
+ {w:"VOLADOR",t:6,d:"Dancer who launches himself, tied by the ankles, from the top of a pole and makes 13 turns in his descent."},
+ {w:"JOUST",t:7,d:"Combat between two knights who charged at each other at the gallop to strike each other with the lance."},
+ {w:"LANCE",t:7,d:"In the courtly joust, each blow added or subtracted these according to a fixed table."},
+ {w:"RIEPTO",t:7,d:"Public accusation of treason that one hidalgo made against another before the king, which could be rebutted in combat."},
+ {w:"DUELS",t:7,d:"Judicial combats before witnesses that fell into disuse as kings reserved justice for their own courts."},
+ {w:"FIEFS",t:7,d:"Lands that kings and great lords granted in exchange for military service and loyalty."},
+ {w:"SQUIRE",t:7,d:"Second stage of chivalric education (ages 14-21), when the young man served a knight and looked after his weapons."},
+ {w:"KNIGHT",t:7,d:"He could be dubbed at 21 if he had a horse of his own and the approval of his lord."},
+ {w:"VASSAL",t:7,d:"A knight had always to answer the call of the lord to whom he had sworn this bond."},
+ {w:"RINGEN",t:7,d:"German wrestling without weapons from the Late Middle Ages, with punches, locks, chokes and headbutts."},
+ {w:"SOULE",t:7,d:"Rough peasant ball game of Normandy and Britain, played between neighbouring villages with hardly any rules."},
+ {w:"PAUME",t:7,d:"‘Palm’: jeu de paume was first played with the palm of the hand."},
+ {w:"CHESS",t:7,d:"Game brought from the Arab world to which Alfonso X devoted 60 of the 97 pages of his Book of Games."},
+ {w:"PLAGUE",t:7,d:"The Black Death of 1348 killed a large part of the population and unleashed social and economic conflicts."}
 ]};

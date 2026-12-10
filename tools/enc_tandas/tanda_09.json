@@ -137,6 +137,22 @@
      "es": "Los deportes de combate",
      "en": "Combat sports"
     }
+   },
+   {
+    "num": 7,
+    "f": "la-educacion-caballeresca",
+    "t": {
+     "es": "La educación caballeresca",
+     "en": "Chivalric education"
+    }
+   },
+   {
+    "num": 7,
+    "f": "la-mujer-y-el-ejercicio-fisico",
+    "t": {
+     "es": "La mujer y el ejercicio físico",
+     "en": "Women and physical exercise"
+    }
    }
   ],
   "img": {
@@ -364,6 +380,14 @@
     "t": {
      "es": "Actividades deportivas",
      "en": "Sporting activities"
+    }
+   },
+   {
+    "num": 7,
+    "f": "una-practica-de-cada-orden",
+    "t": {
+     "es": "Una práctica de cada orden",
+     "en": "One practice for each order"
     }
    }
   ],
