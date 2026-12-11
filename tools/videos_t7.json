@@ -1,0 +1,674 @@
+[
+ {
+  "id": "t7_01",
+  "sec": "7.2",
+  "title": {
+   "es": "El vestido del alma",
+   "en": "The garment of the soul"
+  },
+  "src": {
+   "es": "videos/t7/t7_01_es.mp4?m=t7a",
+   "en": "videos/t7/t7_01_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_01_es.jpg?m=t7a",
+   "en": "videos/t7/t7_01_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "La Edad Media ocupa diez siglos de la historia europea, desde la caída del Imperio romano de Occidente en 476 hasta la toma de Constantinopla por los turcos en 1453. El nombre se lo dieron los humanistas del Renacimiento, que la veían como una época intermedia entre la Antigüedad y su propio tiempo. La Iglesia, su institución más poderosa, controlaba la enseñanza, los libros y el calendario de fiestas, y de ahí salió una mentalidad religiosa que impregnó la vida diaria. Sobre el deporte de la época hay, además, poca información, por la escasez de fuentes (Bubczyk, 2021; McClelland, 2007).",
+   "en": "The Middle Ages span ten centuries of European history, from the fall of the Western Roman Empire in 476 to the capture of Constantinople by the Turks in 1453. The name was coined by the Renaissance humanists, who saw the period as an age in between Antiquity and their own time. The Church, its most powerful institution, controlled teaching, books and the calendar of festivals, and from this arose a religious mentality that pervaded daily life. There is, moreover, little information on the sport of the period, owing to the scarcity of sources (Bubczyk, 2021; McClelland, 2007)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Quién llamó al cuerpo «abominable vestido del alma»?",
+    "opts": [
+     "El papa Gregorio Magno",
+     "Alfonso X el Sabio",
+     "Pedro Alfonso",
+     "René de Anjou"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "Who called the body ‘the abominable garment of the soul’?",
+    "opts": [
+     "Pope Gregory the Great",
+     "Alfonso X the Wise",
+     "Pedro Alfonso",
+     "René of Anjou"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_02",
+  "sec": "7.2",
+  "title": {
+   "es": "Tras la cosecha",
+   "en": "After the harvest"
+  },
+  "src": {
+   "es": "videos/t7/t7_02_es.mp4?m=t7a",
+   "en": "videos/t7/t7_02_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_02_es.jpg?m=t7a",
+   "en": "videos/t7/t7_02_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Cada orden tuvo su práctica. Los caballeros se reservaron los deportes militares y ecuestres, como los torneos, las justas y la caza, y dejaron la pelota a los otros dos órdenes. Los clérigos jugaron a la pelota a mano, sin contacto, dentro de claustros y monasterios, el origen del jeu de paume, y los campesinos y los jóvenes jugaron a la pelota con dureza, en campo abierto y en sus fiestas, como en la soule (Martín Cea, 1998; McClelland, 2007).",
+   "en": "Each order had its own practice. The knights kept military and equestrian sports, such as tournaments, jousts and hunting, for themselves, and left the ball to the other two orders. The clergy played handball, without contact, inside cloisters and monasteries, the origin of jeu de paume, and peasants and young people played ball roughly, in open country and at their festivals, as in soule (Martín Cea, 1998; McClelland, 2007)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué grupo recibió una educación física ligada a la formación guerrera?",
+    "opts": [
+     "Los clérigos",
+     "Los campesinos",
+     "Los caballeros",
+     "Los burgueses"
+    ],
+    "a": 2
+   },
+   "en": {
+    "q": "Which group received a physical education linked to military training?",
+    "opts": [
+     "The clergy",
+     "The peasants",
+     "The knights",
+     "The bourgeoisie"
+    ],
+    "a": 2
+   }
+  }
+ },
+ {
+  "id": "t7_03",
+  "sec": "7.3",
+  "title": {
+   "es": "De paje a escudero",
+   "en": "From page to squire"
+  },
+  "src": {
+   "es": "videos/t7/t7_03_es.mp4?m=t7a",
+   "en": "videos/t7/t7_03_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_03_es.jpg?m=t7a",
+   "en": "videos/t7/t7_03_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Las familias nobles preparaban a sus hijos para la guerra o, como alternativa, para la carrera eclesiástica. El ejercicio físico ocupaba un lugar central en la formación, ya que de la destreza del caballero dependía la defensa militar de su señor y de sus tierras. El paje servía además en las labores de la casa y aprendía las historias de la caballería (Beceiro Pita, 1991; Broekhoff, 2006).",
+   "en": "Noble families prepared their sons for war or, as an alternative, for a career in the Church. Physical exercise held a central place in the training, since the military defence of a lord and his lands depended on the knight’s skill. The page also served in the household tasks and learned the stories of chivalry (Beceiro Pita, 1991; Broekhoff, 2006)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué etapa de la formación iba de los 14 a los 21 años?",
+    "opts": [
+     "Paje",
+     "Escudero",
+     "Caballero",
+     "Heraldo"
+    ],
+    "a": 1
+   },
+   "en": {
+    "q": "Which stage of training ran from the age of 14 to 21?",
+    "opts": [
+     "Page",
+     "Squire",
+     "Knight",
+     "Herald"
+    ],
+    "a": 1
+   }
+  }
+ },
+ {
+  "id": "t7_04",
+  "sec": "7.3",
+  "title": {
+   "es": "Armado caballero",
+   "en": "Dubbed a knight"
+  },
+  "src": {
+   "es": "videos/t7/t7_04_es.mp4?m=t7a",
+   "en": "videos/t7/t7_04_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_04_es.jpg?m=t7a",
+   "en": "videos/t7/t7_04_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "En sus orígenes la investidura era un acto militar sencillo, la entrega de las armas por el señor. La Iglesia añadió la bendición de la espada y la misa, hasta darle un carácter casi sacramental. En el fresco de Simone Martini, el emperador ciñe la espada a san Martín mientras un sirviente le calza la espuela (Broekhoff, 2006; Keen, 1984).",
+   "en": "In its origins the investiture was a simple military act, the handing over of arms by the lord. The Church added the blessing of the sword and the Mass, until it took on an almost sacramental character. In Simone Martini’s fresco, the emperor girds Saint Martin with the sword while a servant fits his spur (Broekhoff, 2006; Keen, 1984)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Cómo se llamaba el golpe en el cuello que no se podía devolver?",
+    "opts": [
+     "Espaldarazo",
+     "Riepto",
+     "Bohordo",
+     "Pescozada"
+    ],
+    "a": 3
+   },
+   "en": {
+    "q": "What was the blow on the neck that could not be returned called?",
+    "opts": [
+     "Accolade",
+     "Riepto",
+     "Bohordo",
+     "Pescozada"
+    ],
+    "a": 3
+   }
+  }
+ },
+ {
+  "id": "t7_05",
+  "sec": "7.3",
+  "title": {
+   "es": "El caballero de las Partidas",
+   "en": "The knight of the Partidas"
+  },
+  "src": {
+   "es": "videos/t7/t7_05_es.mp4?m=t7a",
+   "en": "videos/t7/t7_05_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_05_es.jpg?m=t7a",
+   "en": "videos/t7/t7_05_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "El feudalismo era un sistema de vínculos personales. Los reyes y los grandes señores repartían tierras, los feudos, a cambio de servicio militar y fidelidad, y los campesinos quedaban bajo la protección y la autoridad de un señor. En una economía rural y de subsistencia, la riqueza y el poder dependían de la posesión de la tierra (Salvador Alonso, 2006; Sánchez Saus, 2015).",
+   "en": "Feudalism was a system of personal bonds. Kings and great lords granted lands, the fiefs, in exchange for military service and loyalty, and peasants came under the protection and authority of a lord. In a rural subsistence economy, wealth and power depended on the ownership of land (Salvador Alonso, 2006; Sánchez Saus, 2015)."
+  },
+  "q": {
+   "es": {
+    "q": "Según las Partidas, ¿qué podía llevar a expulsar a un caballero?",
+    "opts": [
+     "Apostar sus armas o su caballo",
+     "Perder un torneo",
+     "No saber nadar",
+     "Faltar a una misa"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "According to the Partidas, what could lead to a knight being expelled?",
+    "opts": [
+     "Wagering his weapons or his horse",
+     "Losing a tournament",
+     "Not knowing how to swim",
+     "Missing a Mass"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_06",
+  "sec": "7.3",
+  "title": {
+   "es": "De la melé a la cortesía",
+   "en": "From mêlée to courtesy"
+  },
+  "src": {
+   "es": "videos/t7/t7_06_es.mp4?m=t7a",
+   "en": "videos/t7/t7_06_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_06_es.jpg?m=t7a",
+   "en": "videos/t7/t7_06_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "La tradición atribuye el origen de los torneos a Godofredo de Preuilly, un barón francés del siglo XI, aunque la palabra aparece escrita por primera vez en 1127, en el notario flamenco Galbert de Brujas. René de Anjou recopiló las normas hacia 1460, y había refugios donde los caballeros podían reposar o cambiar de armas y de montura. Había también retos, apuestas y premios materiales, y aun así hubo accidentes y muertes (Barber y Barker, 1989; Mondschein, 2021).",
+   "en": "Tradition attributes the origin of tournaments to Geoffroi de Preuilly, an 11th-century French baron, although the word first appears in writing in 1127, in the Flemish notary Galbert of Bruges. René of Anjou compiled the rules around 1460, and there were refuges where knights could rest or change weapons and mounts. There were also challenges, wagers and material prizes, and even so there were accidents and deaths (Barber & Barker, 1989; Mondschein, 2021)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué concilio condenó los torneos en 1130?",
+    "opts": [
+     "El de Trento",
+     "El de Clermont",
+     "El de Nicea",
+     "El de Toledo"
+    ],
+    "a": 1
+   },
+   "en": {
+    "q": "Which council condemned tournaments in 1130?",
+    "opts": [
+     "Trent",
+     "Clermont",
+     "Nicaea",
+     "Toledo"
+    ],
+    "a": 1
+   }
+  }
+ },
+ {
+  "id": "t7_07",
+  "sec": "7.3",
+  "title": {
+   "es": "Lanzas rotas",
+   "en": "Broken lances"
+  },
+  "src": {
+   "es": "videos/t7/t7_07_es.mp4?m=t7a",
+   "en": "videos/t7/t7_07_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_07_es.jpg?m=t7a",
+   "en": "videos/t7/t7_07_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "En sus inicios las justas eran combates violentos, a menudo para resolver una disputa, y tras el primer envite se seguía en el suelo con espadas o hachas. Aun con la tela siguieron siendo peligrosas, porque en muchas se usaban lanzas de hierro, y los justadores llevaban una armadura más pesada que la de guerra. Había premios al golpe más espectacular, al que rompía más lanzas o al que más aguantaba con la armadura puesta (Fallows, 2021b; Llorente et al., 2014).",
+   "en": "In their early days jousts were violent combats, often to settle a dispute, and after the first clash the fight went on on foot with swords or axes. Even with the tilt they remained dangerous, since iron-tipped lances were used in many of them, and jousters wore armour heavier than that worn in war. There were prizes for the most spectacular blow, for breaking the most lances or for holding out longest with armour on (Fallows, 2021b; Llorente et al., 2014)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Cómo se llamaba la valla de madera que separaba a los jinetes?",
+    "opts": [
+     "La tela",
+     "La liza",
+     "La sortija",
+     "La quintana"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "What was the wooden barrier that separated the riders called?",
+    "opts": [
+     "The tilt",
+     "The lists",
+     "The ring",
+     "The quintain"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_08",
+  "sec": "7.3",
+  "title": {
+   "es": "Sortija, bohordos y quintana",
+   "en": "Ring, bohordos and quintain"
+  },
+  "src": {
+   "es": "videos/t7/t7_08_es.mp4?m=t7a",
+   "en": "videos/t7/t7_08_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_08_es.jpg?m=t7a",
+   "en": "videos/t7/t7_08_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Los caballeros mantenían su destreza en tiempos de paz con una serie de prácticas que iban de la fiesta colectiva al combate judicial, y que se fueron reglamentando para reducir su violencia. El torneo era la fiesta colectiva, la justa el combate individual, el paso de armas la hazaña personal y el duelo, la justicia (Andrés Díaz, 1986; Barber y Barker, 1989).",
+   "en": "Knights kept up their skill in peacetime through a series of practices that ranged from the collective festival to judicial combat, and that were gradually regulated to reduce their violence. The tournament was the collective festival, the joust the single combat, the pas d’armes the personal feat and the duel, justice (Andrés Díaz, 1986; Barber & Barker, 1989)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué había que golpear en la quintana?",
+    "opts": [
+     "Un aro colgado",
+     "Un armazón de tablas",
+     "Un maniquí de madera",
+     "Un saco de arena"
+    ],
+    "a": 2
+   },
+   "en": {
+    "q": "What had to be struck in the quintain?",
+    "opts": [
+     "A hanging ring",
+     "A wooden frame",
+     "A wooden dummy",
+     "A sandbag"
+    ],
+    "a": 2
+   }
+  }
+ },
+ {
+  "id": "t7_09",
+  "sec": "7.3",
+  "title": {
+   "es": "El Paso Honroso",
+   "en": "The Paso Honroso"
+  },
+  "src": {
+   "es": "videos/t7/t7_09_es.mp4?m=t7a",
+   "en": "videos/t7/t7_09_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_09_es.jpg?m=t7a",
+   "en": "videos/t7/t7_09_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "El paso de armas era la hazaña personal dentro de las prácticas de la caballería, entre la fiesta colectiva del torneo y el combate individual de la justa, por un lado, y el duelo judicial, por otro. El Paso Honroso tuvo lugar en Hospital de Órbigo, en León, en 1434 (Barber y Barker, 1989; Navas Almohalla, 2026).",
+   "en": "The pas d’armes was the personal feat among the practices of chivalry, between the collective festival of the tournament and the single combat of the joust, on the one hand, and the judicial duel, on the other. The Paso Honroso took place at Hospital de Órbigo, in León, in 1434 (Barber & Barker, 1989; Navas Almohalla, 2026)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Quién defendió el puente de Hospital de Órbigo en 1434?",
+    "opts": [
+     "René de Anjou",
+     "Alfonso XI",
+     "Galbert de Brujas",
+     "Suero de Quiñones"
+    ],
+    "a": 3
+   },
+   "en": {
+    "q": "Who held the bridge at Hospital de Órbigo in 1434?",
+    "opts": [
+     "René of Anjou",
+     "Alfonso XI",
+     "Galbert of Bruges",
+     "Suero de Quiñones"
+    ],
+    "a": 3
+   }
+  }
+ },
+ {
+  "id": "t7_10",
+  "sec": "7.3",
+  "title": {
+   "es": "El juicio de Dios",
+   "en": "The judgement of God"
+  },
+  "src": {
+   "es": "videos/t7/t7_10_es.mp4?m=t7a",
+   "en": "videos/t7/t7_10_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_10_es.jpg?m=t7a",
+   "en": "videos/t7/t7_10_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Los duelos judiciales fueron cayendo en desuso a finales de la Edad Media, a medida que los reyes reservaron la justicia a sus propios tribunales. En Castilla, los Reyes Católicos prohibieron los rieptos y desafíos en las Cortes de Toledo de 1480. El riepto era un procedimiento entre nobles (Bermejo Cabrero, 1999; Whitbread, 2013).",
+   "en": "Judicial duels gradually fell into disuse at the end of the Middle Ages, as kings reserved justice for their own courts. In Castile the Catholic Monarchs banned rieptos and challenges at the Cortes of Toledo of 1480. The riepto was a procedure between nobles (Bermejo Cabrero, 1999; Whitbread, 2013)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Cómo se llamaba en Castilla la acusación de traición que se podía rebatir en combate?",
+    "opts": [
+     "Riepto",
+     "Pescozada",
+     "Bohordo",
+     "Quintana"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "What was the accusation of treason that could be rebutted in combat called in Castile?",
+    "opts": [
+     "Riepto",
+     "Pescozada",
+     "Bohordo",
+     "Quintain"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_11",
+  "sec": "7.4",
+  "title": {
+   "es": "Luchas de feria",
+   "en": "Fairground wrestling"
+  },
+  "src": {
+   "es": "videos/t7/t7_11_es.mp4?m=t7a",
+   "en": "videos/t7/t7_11_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_11_es.jpg?m=t7a",
+   "en": "videos/t7/t7_11_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "El ringen tuvo una modalidad a caballo, el rossfechten, y cayó en desuso en el siglo XVII por considerarse poco noble. El schwingen se practica sobre un círculo de serrín de 12 metros, con tres árbitros, y también se gana al llegar a 10 puntos. La lucha de Cumberland y Westmorland se cree de tradición vikinga, y en ella y en el backhold escocés pierde quien toca el suelo con cualquier parte del cuerpo que no sean los pies (Hill, 2025; Jaquet y Walczak, 2015; Levinson y Christensen, 1999).",
+   "en": "Ringen had a mounted variant, rossfechten, and fell into disuse in the 17th century because it was considered ignoble. Schwingen is practised in a sawdust ring 12 metres across, with three referees, and a bout can also be won by reaching 10 points. Cumberland and Westmorland wrestling is believed to come from the Viking tradition, and in it and in Scottish backhold a wrestler loses when any part of his body other than the feet touches the ground (Hill, 2025; Jaquet & Walczak, 2015; Levinson & Christensen, 1999)."
+  },
+  "q": {
+   "es": {
+    "q": "¿A qué se sujetan los luchadores de schwingen para ejecutar las técnicas?",
+    "opts": [
+     "Al kilt del rival",
+     "A cinturones de tela o cuero",
+     "A una cuerda",
+     "A un palo de madera"
+    ],
+    "a": 1
+   },
+   "en": {
+    "q": "What do schwingen wrestlers grip to execute their techniques?",
+    "opts": [
+     "The opponent’s kilt",
+     "Cloth or leather belts",
+     "A rope",
+     "A wooden stick"
+    ],
+    "a": 1
+   }
+  }
+ },
+ {
+  "id": "t7_12",
+  "sec": "7.5",
+  "title": {
+   "es": "La pelota de los pueblos",
+   "en": "The villages’ ball"
+  },
+  "src": {
+   "es": "videos/t7/t7_12_es.mp4?m=t7a",
+   "en": "videos/t7/t7_12_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_12_es.jpg?m=t7a",
+   "en": "videos/t7/t7_12_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Algunos autores emparentan la soule con el harpastum romano. Los campesinos y los jóvenes jugaban a la pelota con dureza, en campo abierto y en sus fiestas, mientras los clérigos lo hacían a mano y sin contacto, en los claustros. En la cantiga 42 todos los jugadores son varones, como indican la túnica corta y las calzas, y la historia cuenta que unos mozos iban a jugar delante de una iglesia (Jusserand, 1901; McClelland, 2007; Rodrigo-Estevan, 2007).",
+   "en": "Some authors relate soule to the Roman harpastum. Peasants and young people played ball roughly, in open country and at their festivals, while the clergy played by hand and without contact, in the cloisters. In cantiga 42 all the players are male, as the short tunic and hose show, and the story tells of some youths who went to play in front of a church (Jusserand, 1901; McClelland, 2007; Rodrigo-Estevan, 2007)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Entre quiénes se jugaba la soule?",
+    "opts": [
+     "Entre pueblos vecinos",
+     "Entre caballeros",
+     "Entre monasterios",
+     "Entre gremios de una ciudad"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "Who played soule against each other?",
+    "opts": [
+     "Neighbouring villages",
+     "Knights",
+     "Monasteries",
+     "The guilds of a town"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_13",
+  "sec": "7.5",
+  "title": {
+   "es": "El juego de la palma",
+   "en": "The game of the palm"
+  },
+  "src": {
+   "es": "videos/t7/t7_13_es.mp4?m=t7a",
+   "en": "videos/t7/t7_13_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_13_es.jpg?m=t7a",
+   "en": "videos/t7/t7_13_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Hubo dos modalidades: el paume largo, el originario, jugado en espacios libres, y el paume corto, en canchas cubiertas de unos 30 por 12 metros, que fue el más popular. La red tenía una hendidura acusada en el centro. Entre los nobles había normas como cambiarse de camisa si se sudaba o parar el partido si un jugador mostraba fatiga (Baker, 1988; Gillmeister, 2017).",
+   "en": "There were two variants: long paume, the original form, played in open spaces, and short paume, on covered courts of about 30 by 12 metres, which became the more popular. The net sagged markedly in the middle. Among the nobles there were rules such as changing one’s shirt after sweating or stopping the match if a player showed fatigue (Baker, 1988; Gillmeister, 2017)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué tanteo usaba el jeu de paume?",
+    "opts": [
+     "1-2-3",
+     "A 21 puntos",
+     "15-30-40",
+     "Por rayas"
+    ],
+    "a": 2
+   },
+   "en": {
+    "q": "What count did jeu de paume use?",
+    "opts": [
+     "1-2-3",
+     "To 21 points",
+     "15-30-40",
+     "In lines"
+    ],
+    "a": 2
+   }
+  }
+ },
+ {
+  "id": "t7_14",
+  "sec": "7.5",
+  "title": {
+   "es": "El ajedrez del rey sabio",
+   "en": "The wise king’s chess"
+  },
+  "src": {
+   "es": "videos/t7/t7_14_es.mp4?m=t7a",
+   "en": "videos/t7/t7_14_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_14_es.jpg?m=t7a",
+   "en": "videos/t7/t7_14_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "El título completo de la obra de Alfonso X es Libro de los juegos de ajedrez, dados y tablas, y se publicó en 1283. Las dos novedades de su época, el tablero a dos colores y la apertura de dos casillas en los peones, siguen hoy en el juego (Constable, 2007; Martínez Sáez, 2022).",
+   "en": "The full title of Alfonso X’s work is Libro de los juegos de ajedrez, dados y tablas (Book of Chess, Dice and Tables), published in 1283. The two innovations of his time, the two-coloured board and the pawn’s two-square opening move, remain in the game today (Constable, 2007; Martínez Sáez, 2022)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Qué novedad se introdujo en el ajedrez en tiempos de Alfonso X?",
+    "opts": [
+     "El reloj de partida",
+     "El tablero de dos colores",
+     "El enroque",
+     "La pieza de la reina"
+    ],
+    "a": 1
+   },
+   "en": {
+    "q": "Which innovation was introduced into chess in the time of Alfonso X?",
+    "opts": [
+     "The chess clock",
+     "The two-coloured board",
+     "Castling",
+     "The queen piece"
+    ],
+    "a": 1
+   }
+  }
+ },
+ {
+  "id": "t7_15",
+  "sec": "7.5",
+  "title": {
+   "es": "Un toro para una boda",
+   "en": "A bull for a wedding"
+  },
+  "src": {
+   "es": "videos/t7/t7_15_es.mp4?m=t7a",
+   "en": "videos/t7/t7_15_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_15_es.jpg?m=t7a",
+   "en": "videos/t7/t7_15_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Las corridas fueron muy populares durante la Baja Edad Media en los territorios bajo influencia cristiana. La cantiga 144 muestra un toro corrido en una boda en Plasencia (Rodrigo-Estevan, 2007; Romero Pérez, 2025).",
+   "en": "Bullfights were very popular during the Late Middle Ages in the territories under Christian influence. Cantiga 144 shows a bull run at a wedding in Plasencia (Rodrigo-Estevan, 2007; Romero Pérez, 2025)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Quién era el «matatoros»?",
+    "opts": [
+     "Quien toreaba por oficio, de pueblo en pueblo",
+     "El caballero que lidiaba a caballo",
+     "El novio en la boda",
+     "El juez de la corrida"
+    ],
+    "a": 0
+   },
+   "en": {
+    "q": "Who was the ‘matatoros’?",
+    "opts": [
+     "A professional who fought bulls from village to village",
+     "The knight who fought on horseback",
+     "The groom at the wedding",
+     "The judge of the bullfight"
+    ],
+    "a": 0
+   }
+  }
+ },
+ {
+  "id": "t7_16",
+  "sec": "7.5",
+  "title": {
+   "es": "Jolanta y Walpurgis",
+   "en": "Jolanta and Walpurgis"
+  },
+  "src": {
+   "es": "videos/t7/t7_16_es.mp4?m=t7a",
+   "en": "videos/t7/t7_16_en.mp4?m=t7a"
+  },
+  "poster": {
+   "es": "videos/t7/t7_16_es.jpg?m=t7a",
+   "en": "videos/t7/t7_16_en.jpg?m=t7a"
+  },
+  "more": {
+   "es": "Jolanta recibió tres piezas de terciopelo y una de lino. No se sabe desde cuándo ocuparon las mujeres la grada de los torneos, ya que la biografía de Guillermo el Mariscal solo menciona espectadoras una vez. El manuscrito I.33 es el tratado de esgrima más antiguo que se conserva, y la ropa de Walpurgis la sitúa en un rango social alto. No se sabe para qué aprendía, aunque una lectura es que se preparaba para un duelo judicial, como el que enfrenta a un hombre y a una mujer en el Fechtbuch de Talhoffer (1467) (Devaney, 2021; Guttmann, 2004; Mondschein, 2021).",
+   "en": "Jolanta received three pieces of velvet and one of linen. It is not known since when women occupied the stands at tournaments, since the biography of William Marshal mentions female spectators only once. Manuscript I.33 is the oldest surviving fencing treatise, and Walpurgis’s dress places her in a high social rank. It is not known why she was learning, although one reading is that she was preparing for a judicial duel, like the one between a man and a woman in Talhoffer’s Fechtbuch (1467) (Devaney, 2021; Guttmann, 2004; Mondschein, 2021)."
+  },
+  "q": {
+   "es": {
+    "q": "¿Con qué practica Walpurgis en el manuscrito I.33?",
+    "opts": [
+     "Con lanza y escudo",
+     "Con arco y flechas",
+     "Con espada y broquel",
+     "Con una maza"
+    ],
+    "a": 2
+   },
+   "en": {
+    "q": "What does Walpurgis practise with in Manuscript I.33?",
+    "opts": [
+     "Lance and shield",
+     "Bow and arrows",
+     "Sword and buckler",
+     "A mace"
+    ],
+    "a": 2
+   }
+  }
+ }
+]
